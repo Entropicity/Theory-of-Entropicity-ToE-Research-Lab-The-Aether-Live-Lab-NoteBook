@@ -42,10 +42,14 @@ Differential equations describing the natural trajectories of systems moving alo
 To connect microscopic probabilities to macroscopic fields, Obidi incorporates multiple entropy formalisms beyond standard Boltzmann–Gibbs statistics: [1](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [2](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5)
 
 ### • Classical & Quantum Entropies: 
-Uses Clausius, Boltzmann, Gibbs, Shannon, and von Neumann ($\(S = -\text{Tr}(\rho \ln \rho)\)$) entropies depending on whether the regime is thermodynamic, informational, or quantum. [1](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [2](https://johnobidi.substack.com/p/an-introduction-to-the-theory-of)
+Uses Clausius, Boltzmann, Gibbs, Shannon, and von Neumann 
+
+$\(S = -\text{Tr}(\rho \ln \rho)\)$
+
+entropies depending on whether the regime is thermodynamic, informational, or quantum. [1](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [2](https://johnobidi.substack.com/p/an-introduction-to-the-theory-of)
 
 ### • Rényi and Tsallis Entropies: 
-Incorporates these non-extensive, generalized entropies to model complex correlations and deform physical space via an entropic order index ($\(\alpha \)$). [1](https://osf.io/d7pky/overview), [2](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5)
+Incorporates these non-extensive, generalized entropies to model complex correlations and deform physical space via an entropic order index $\(\alpha \)$. [1](https://osf.io/d7pky/overview), [2](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5)
 
 ### • Jaynes' Maximum Entropy (MaxEnt) Principle: 
 Generalizes MaxEnt as a dynamic constraint governing how physical systems select their evolutionary paths. [1](https://johnobidi.substack.com/p/an-introduction-to-the-theory-of)
@@ -55,14 +59,20 @@ Generalizes MaxEnt as a dynamic constraint governing how physical systems select
 To recover standard 4D general relativity from an underlying informational space, Obidi uses tensor calculus and coarse-graining projections: [1](https://medium.com/@jonimisiobidi/the-obidi-transformation-and-the-obidi-metric-in-modern-theoretical-physics-from-innovations-of-the-b9219bd51149)
 
 ### • The Obidi Metric & Curvature Transfer Theorem (CTT): 
-Uses explicit mapping operators and pushforward projections to translate a multidimensional informational Riemann tensor ($\(R_{I}\)$) into the physical 4D spacetime Riemann curvature tensor ($\(R_{S}\)$) and spacetime metric ($\(g_{\mu \nu }\)$). [1](https://medium.com/@jonimisiobidi/the-obidi-transformation-and-the-obidi-metric-in-modern-theoretical-physics-from-innovations-of-the-b9219bd51149), [2](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5)
+Uses explicit mapping operators and pushforward projections to translate a multidimensional informational Riemann tensor $\(R_{I}\)$ into the physical 4D spacetime Riemann curvature tensor $\(R_{S}\)$ and spacetime metric $\(g_{\mu \nu }\)$. [1](https://medium.com/@jonimisiobidi/the-obidi-transformation-and-the-obidi-metric-in-modern-theoretical-physics-from-innovations-of-the-b9219bd51149), [2](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5)
 
 ## 5. Modified Quantum Path Integrals
 
-### • The Vuli–Ndlela Integral: 
+### • The Vuli–Ndlela Integral (VNI): 
 An entropy-weighted reformulation of Richard Feynman's path integral. Instead of weighting quantum histories strictly by classical action, it weights paths by gravitational entropy and irreversible entropy flow to build the arrow of time directly into quantum mechanics. [1](https://osf.io/d7pky/overview), [2](https://medium.com/@jonimisiobidi/what-is-the-theory-of-entropicity-toe-ab87621f4f88)
 
-You can review Obidi's full breakdowns of these equations in his Mathematical Foundations overview on Medium, his Methodological Statement on Substack, and the ToE Canonical Archive. [1](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5), [2](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9), [3](https://entropicity.github.io/Theory-of-Entropicity-ToE/)
+You can review Obidi's full breakdowns of these equations in 
+
+* his Mathematical Foundations overview on Medium,
+  
+* his Methodological Statement on Substack, and
+
+* the ToE Canonical Archive. [1](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5), [2](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9), [3](https://entropicity.github.io/Theory-of-Entropicity-ToE/)
 
 Would you like to walk through the explicit math of one of these tools—such as: 
 
