@@ -12,9 +12,16 @@ A-Brief-Introduction-to-Fiber-Bundle-Integrals-and-the-Mathematical-Methods-of-O
 
 We ask: What Mathematical tools has Obidi used in formulating his Theory of Entropicity (ToE)
 
+---
+---
+
+## Part I: Information Geometry, Fisher–Rao Metric, Fubini–Study Metric, Amari–Čencov $\(\alpha \)$-Connections, Variational Calculus & Field Equations, The Obidi Action (Local & Spectral), Master Entropic Equation (MEE)/Obidi Field Equations (OFE), Entropic Geodesics, Generalized Entropy & Thermodynamics, Classical & Quantum Entropies, Rényi and Tsallis Entropies, Jaynes' Maximum Entropy (MaxEnt) Principle, Differential Geometry & Pushforward Mappings, The Obidi Metric & Curvature Transfer Theorem (CTT), Modified Quantum Path Integrals, The Vuli–Ndlela Integral (VNI)
+
+
+
 To formulate the Theory of Entropicity (ToE), [John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=What+Mathematical+tools+has+Obidi+used+in+formulating+his+Theory+of+Entropicity+ToE++john+onimisi+obidi) synthesizes tools from information geometry, variational calculus, generalized statistical mechanics, and differential geometry. [1](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [2](https://medium.com/@jonimisiobidi/on-the-complexity-and-intricacy-of-the-mathematical-foundations-of-the-theory-of-entropicity-toe-e0beec50ba1a), [3](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5)
 
-Rather than starting with a pre-existing spacetime metric as in general relativity, his mathematical architecture elevates a continuous scalar entropy field \(S(x)\) to the primary variable and builds physical laws out of it: [1](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5)
+Rather than starting with a pre-existing spacetime metric as in general relativity, his mathematical architecture elevates a continuous scalar entropy field $\(S(x)\)$ to the primary variable and builds physical laws out of it: [1](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5)
 
 ## 1. Information Geometry
 
@@ -90,6 +97,8 @@ Would you like to walk through the explicit math of one of these tools—such as
 
 ----
 ----
+
+## Part II: Tangent Spaces & Tangent Bundles, Cotangent Spaces, Covectors & Cotangent Bundles, Fiber Bundles & Internal Structure, Gauge Sector via $\(\alpha \)$-Connections, Fiber Integrals & The Emergence of Mass–Energy, Lorentzian Lift and the Obidi Transformation
 
 In his mid-2026 monographs and Living Review Letters (specifically Letter IV and his technical treatises on the emergence of mass), [John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=You+have+omitted+and+didn%27t+discuss+many+other+advanced+tools+and+Mathematical+methods+and+apparatuses+Obidi+has+utilized+the+cotangent+vectors%2C+tangent+bundles%2C+fiber+Integrals+and+fiber+bundles%2C+tangent+bundles%2C+tangent+fibers%2C+etc.etc.+john+onimisi+obidi) builds his derivation of spacetime, matter, and gravity on differential-geometric bundle structures and fiber integration. [1](https://medium.com/@jonimisiobidi/fiber-bundles-fiber-integrals-tangent-spaces-cotangent-spaces-tangent-bundles-and-cotangent-e57b6915aa1c), [2](https://medium.com/@jonimisiobidi/toe-living-review-letters-series-letter-iv-monograph-edition-82a15126f659), [3](https://osf.io/d7pky/overview), [4](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3)
 
