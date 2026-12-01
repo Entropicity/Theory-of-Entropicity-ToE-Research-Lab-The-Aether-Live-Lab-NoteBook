@@ -1,3 +1,8 @@
+# A Brief Introduction to Fiber Bundle Integrals and the Mathematical Methods of Obidi's Theory of Entropicity (ToE)
+
+A-Brief-Introduction-to-Fiber-Bundle-Integrals-and-the-Mathematical-Methods-of-Obidi's-Theory-of-Entropicity-(ToE).md
+
+
 # A Brief Introduction to the Mathematical Methods of Obidi's Theory of Entropicity (ToE)
 
 
