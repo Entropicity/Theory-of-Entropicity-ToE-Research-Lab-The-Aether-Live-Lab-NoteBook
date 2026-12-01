@@ -81,3 +81,85 @@ Would you like to walk through the explicit math of one of these tools—such as
 # * how the Vuli–Ndlela Integral modifies Feynman's path integral, or 
 
 # * how information geometry maps to spacetime curvature?
+
+
+----
+----
+
+In his mid-2026 monographs and Living Review Letters (specifically Letter IV and his technical treatises on the emergence of mass), [John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=You+have+omitted+and+didn%27t+discuss+many+other+advanced+tools+and+Mathematical+methods+and+apparatuses+Obidi+has+utilized+the+cotangent+vectors%2C+tangent+bundles%2C+fiber+Integrals+and+fiber+bundles%2C+tangent+bundles%2C+tangent+fibers%2C+etc.etc.+john+onimisi+obidi) builds his derivation of spacetime, matter, and gravity on differential-geometric bundle structures and fiber integration. [1](https://medium.com/@jonimisiobidi/fiber-bundles-fiber-integrals-tangent-spaces-cotangent-spaces-tangent-bundles-and-cotangent-e57b6915aa1c), [2](https://medium.com/@jonimisiobidi/toe-living-review-letters-series-letter-iv-monograph-edition-82a15126f659), [3](https://osf.io/d7pky/overview), [4](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3)
+
+In Obidi’s formulation, these advanced geometric tools serve as the bridge that converts microscopic informational states into macroscopic physical quantities like momentum, mass, and the stress–energy tensor: [1](https://osf.io/x5j6f/overview), [2](https://osf.io/d7pky/overview), [3](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3)
+
+## 1. Tangent Spaces & Tangent Bundles $\(TM\)$
+
+### • Tangent Spaces $\(T_{x}M\)$ & Fibers: 
+At every point $\(x\)$ on the base entropic manifold $\(M\)$, Obidi attaches a local tangent space $\(T_{x}M\)$ (a "tangent fiber") representing the admissible infinitesimal directions of entropic evolution, velocities, and directional gradients at that point. [1](https://medium.com/@jonimisiobidi/an-overview-of-the-logical-motivation-and-mathematical-construction-of-obidis-theory-of-3ff24a844944), [2](https://medium.com/@jonimisiobidi/fiber-bundles-fiber-integrals-tangent-spaces-cotangent-spaces-tangent-bundles-and-cotangent-e57b6915aa1c)
+
+### • The Tangent Bundle $\(TM = \bigcup_{x \in M} T_xM\)$: 
+By collecting all tangent spaces across the manifold into a single total space with points $\((x, v)\)$, Obidi organizes trajectories, dynamical flows, and entropic geodesics. [1](https://medium.com/@jonimisiobidi/fiber-bundles-fiber-integrals-tangent-spaces-cotangent-spaces-tangent-bundles-and-cotangent-e57b6915aa1c)
+
+### • Complexified Tangent Bundle: 
+In his extensions comparing ToE to holographic pseudo-entropy (such as in $\(\text{dS}_{3}\)$, Obidi also analytically continues length functionals onto the complexified tangent bundle to treat spacetime geometry and quantum wave mechanics as orthogonal quadratures (real and imaginary components) of a single manifold state. [1](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_fiber-bundles-fiber-integrals-tangent-activity-7485585541720133632-lQ6-), [2](https://www.authorea.com/doi/pdf/10.22541/au.176340906.62496480)
+
+## 2. Cotangent Spaces, Covectors & Cotangent Bundles $\(T^{*}M\)$
+
+### • Cotangent Vectors (1-Forms): 
+Dual to tangent vectors, cotangent vectors in $\(T_{x}^{*}M\)$ map directional entropic velocities to scalar rates of change, naturally representing momentum covectors $\(p_{\mu }\)$ and the differential gradient of the entropy field $\(dS\)$. [1](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [2](https://osf.io/x5j6f/overview)
+
+### • The Cotangent Bundle $\(T^{*}M\)$ as Information Phase Space: 
+Whereas standard Hamiltonian mechanics uses
+
+$\(T^{*}M\)$ 
+
+as the phase space for particles and radiation, Obidi defines
+
+$\(T^{*}M\)$ 
+
+which pairs every base point 
+
+$\(x\)$ 
+
+with every possible momentum covector 
+
+$\(p\)$ 
+
+as the home of information itself. Physical states are modeled as an entropic information distribution function 
+
+$\(f_{\text{ent}}(x, p)\)$ 
+
+living directly on 
+
+$\(T^{*}M\)$. [1](https://osf.io/5crh3/), [2](https://osf.io/x5j6f/overview), [3](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3)
+
+## 3. Fiber Bundles & Internal Structure
+
+### • Entropic Fiber Bundles: 
+Obidi generalizes the base manifold $\(M\)$ into fiber bundles $\(\pi: E \to M\)$, where each base point carries an internal fiber $\(\Omega \)$ encoding microscopic informational degrees of freedom, internal states, and gauge-like symmetries.
+
+### • Gauge Sector via $\(\alpha \)$ -Connections: 
+Within this bundle architecture, Amari–Čencov $\(\alpha \)$-connections act as affine connections governing parallel transport and gauge-like interactions across the fibers, alongside the Fisher–Rao metric (spacetime sector) and Fubini–Study metric (matter–energy sector). [1](https://osf.io/d7pky/overview), [2](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [3](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
+
+## 4. Fiber Integrals & The Emergence of Mass–Energy
+
+### • Fiber Integration (Coarse-Graining Over Fibers): 
+To move from the higher-dimensional bundle space down to 4D observable spacetime, Obidi integrates out the fiber variables $\(\Omega \)$ (momentum/internal informational states) at each base point $\(x\)$.
+
+### • Deriving the Stress–Energy Tensor $\(T_{\mu \nu }^{(S)}\)$: 
+Using the mathematics of relativistic kinetic theory on the cotangent bundle, Obidi defines the effective entropic stress–energy tensor as the second fiber moment of the entropic distribution:
+
+$\(T_{\mu \nu }^{(S)}(x)=\int p_{\mu }p_{\nu }\,f_{\text{ent}}(x,\Omega )\,d\Omega \)$
+
+Through this fiber integral, microscopic entropic fluctuations are coarse-grained into macroscopic rest mass, energy density, pressure, momentum flux, and shear stress—effectively generating the right-hand side of Einstein's field equations directly out of the entropy field. [1](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [2](https://osf.io/5crh3/), [3](https://osf.io/d7pky/overview)
+
+## 5. Lorentzian Lift (The Obidi Transformation)
+
+### • From Timeless Information to Spacetime: 
+Because a pure statistical manifold is timeless and **Riemannian**, Obidi uses the steepest-ascent gradient of the entropy field $\(dS\)$ to execute a **Lorentzian Lift**. This transformation (called the **Obidi Transformation** in the literature) **lifts the timeless information geometry** into a **time-oriented Lorentzian spacetime manifold,** establishing a built-in arrow of time and causal light-cone structure. [1](https://osf.io/x5j6f/overview)
+
+You can find Obidi’s dedicated breakdown of these bundle mechanisms in his essay ***Fiber Bundles, Fiber Integrals, Tangent Spaces, Cotangent Spaces, Tangent Bundles, and Cotangent Bundles in the Theory of Entropicity (ToE)***, his paper on ***Creation and Generation of Mass and Matter from the Fiber Integrals of the Obidi Action***, and ***his OSF technical monograph.*** [1](https://medium.com/@jonimisiobidi/fiber-bundles-fiber-integrals-tangent-spaces-cotangent-spaces-tangent-bundles-and-cotangent-e57b6915aa1c), [2](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [3](https://osf.io/d7pky/overview)
+
+Would you like to look more closely at one of these specific derivations—such as: 
+
+# * how the second fiber moment integral generates mass and $\(T_{\mu \nu }^{(S)}\)$, or 
+
+# * how the Lorentzian Lift (Obidi Transformation — OT) converts a Riemannian information metric into a Lorentzian spacetime signature?
