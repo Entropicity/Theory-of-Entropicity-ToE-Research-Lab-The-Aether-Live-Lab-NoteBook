@@ -51,7 +51,7 @@ Differential equations describing the natural trajectories of systems moving alo
 
 ## 3. Generalized Entropy & Thermodynamics
 
-To connect microscopic probabilities to macroscopic fields, Obidi incorporates multiple entropy formalisms beyond standard Boltzmann–Gibbs statistics: [1](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [2](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5)
+To connect microscopic probabilities to macroscopic fields, Obidi incorporates the following multiple entropy formalisms beyond standard Boltzmann–Gibbs statistics: [1](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [2](https://medium.com/@jonimisiobidi/the-foundational-mathematical-theory-of-the-theory-of-entropicity-toe-e662509322f5)
 
 ### • Classical & Quantum Entropies: 
 Uses Clausius, Boltzmann, Gibbs, Shannon, and von Neumann 
@@ -274,12 +274,45 @@ $\(f_{\text{ent}}(x, p)\)$ measures the density of accessible microstates or inf
 ### • Connection to Entropy: 
 The local macroscopic entropy scalar field $\(S(x)\)$ on the base manifold $\(M\)$ is governed by the differential entropy functional over the fiber: 
 
-$$\(T_{x}^{*}M\):
-\(S(x)=-k_{B}\int _{T_{x}^{*}M}f_{\text{ent}}(x,p)\ln f_{\text{ent}}(x,p)\,\mathrm{d}\Omega _{p}\)$$
+$$\(T_{x}^{*}M\):\(S(x)=-k_{B}\int_{T_{x}^{*}M}f_{\text{ent}}(x,p)\ln f_{\text{ent}}(x,p)\,\mathrm{d}\Omega_{p}\)$$
+
+
+$$
+T_{x}^{*}M:\quad
+S(x)=-k_{B}\int_{T_{x}^{*}M}
+f_{\text{ent}}(x,p)\ln f_{\text{ent}}(x,p)\,\mathrm{d}\Omega_{p}
+$$
+
+
+
+$$
+S:T_x^{*}M \to \mathbb{R},\qquad
+S(x)=-k_{B}\int_{T_x^{*}M} f_{\mathrm{ent}}(x,p)\,\ln f_{\mathrm{ent}}(x,p)\,\mathrm{d}\Omega_{p}.
+$$
+
+$$
+T_x^{*}M:\quad
+S(x)=-k_B\int_{T_x^{*}M}
+f_{\mathrm{ent}}(x,p)\ln f_{\mathrm{ent}}(x,p)\,\mathrm{d}\Omega_p
+$$
+
+
+$$
+S(x)=
+-k_B
+\int_{T_x^*M}
+f_{\mathrm{ent}}(x,p)
+\ln f_{\mathrm{ent}}(x,p)\,
+d\Omega_p,
+\qquad p\in T_x^*M.
+$$
+
+
+
 
 where $\(\mathrm{d}\Omega_p\)$ is the invariant Liouville/covariant volume measure on the cotangent fiber:
 
-$\(\mathrm{d}\Omega _{p}=\frac{\sqrt{-\det g(x)}}{p^{0}}\,\mathrm{d}^{4}p\quad (\text{or\ }\sqrt{\det G_{I}(x)}\,\mathrm{d}^{n}p\text{\ prior\ to\ Lorentzian\ signature\ emergence})\)$
+$$\(\mathrm{d}\Omega _{p}=\frac{\sqrt{-\det g(x)}}{p^{0}}\,\mathrm{d}^{4}p\quad (\text{or\ }\sqrt{\det G_{I}(x)}\,\mathrm{d}^{n}p\text{\ prior\ to\ Lorentzian\ signature\ emergence})\)$$
 
 ## 3. The Lorentzian Lift: Deriving Causal Time from Information Gradients
 
