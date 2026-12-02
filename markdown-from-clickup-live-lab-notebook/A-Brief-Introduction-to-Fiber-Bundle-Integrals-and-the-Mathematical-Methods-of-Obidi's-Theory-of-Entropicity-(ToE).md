@@ -243,23 +243,45 @@ Dual to $\(TM\)$ is the cotangent bundle
 
 $\(\pi: T^*M \to M\)$. 
 
+$\pi: T^*M \to M$
+
 Each fiber $\(T_{x}^{*}M\)$ over a point $\(x\)$ is the space of linear functionals (1-forms or covectors) 
 
 $\(p = p_\mu dx^\mu\)$.
 
-3. Ontological Shift: While classical relativistic kinetic theory treats \(T^{*}M\) as the phase space of physical particles, Obidi defines \(T^{*}M\) as the Information Phase Space. Here, \(p_{\mu }\) represents generalized informational momentum—the spectral or conjugate dual to spatial/informational separation.
+#### 3. Ontological Shift: 
+While classical relativistic kinetic theory treats $\(T^{*}M\)$ as the phase space of physical particles, Obidi defines 
 
-2. The Information Distribution Function \(f_{\text{ent}}(x, p)\)
+$\(T^{*}M\)$ 
 
-Over the 8-dimensional (in the 4D base limit) cotangent bundle \(T^{*}M\), Obidi defines a scalar entropic information distribution function:
-\(f_{\text{ent}}:T^{*}M\longrightarrow \mathbb{R}_{\ge 0},\qquad (x^{\mu },p_{\mu })\longmapsto f_{\text{ent}}(x,p)\)
-• Physical Meaning: \(f_{\text{ent}}(x, p)\) measures the density of accessible microstates or informational degrees of freedom localized around base configuration \(x\) carrying conjugate momentum covector \(p\).
-• Connection to Entropy: The local macroscopic entropy scalar field \(S(x)\) on the base manifold \(M\) is governed by the differential entropy functional over the fiber \(T_{x}^{*}M\):
-\(S(x)=-k_{B}\int _{T_{x}^{*}M}f_{\text{ent}}(x,p)\ln f_{\text{ent}}(x,p)\,\mathrm{d}\Omega _{p}\)
-where \(\mathrm{d}\Omega_p\) is the invariant Liouville/covariant volume measure on the cotangent fiber:
-\(\mathrm{d}\Omega _{p}=\frac{\sqrt{-\det g(x)}}{p^{0}}\,\mathrm{d}^{4}p\quad (\text{or\ }\sqrt{\det G_{I}(x)}\,\mathrm{d}^{n}p\text{\ prior\ to\ Lorentzian\ signature\ emergence})\)
+as the Information Phase Space. 
 
-3. The Lorentzian Lift: Deriving Causal Time from Information Gradients
+Here, 
+
+$\(p_{\mu }\)$ 
+
+represents generalized informational momentum—the spectral or conjugate dual to spatial/informational separation.
+
+## 2. The Information Distribution Function $\(f_{\text{ent}}(x, p)\)$
+
+Over the 8-dimensional (in the 4D base limit) cotangent bundle $\(T^{*}M\)$, Obidi defines a scalar entropic information distribution function:
+
+$$\(f_{\text{ent}}:T^{*}M\longrightarrow \mathbb{R}_{\ge 0},\qquad (x^{\mu },p_{\mu})\longmapsto f_{\text{ent}}(x,p)\)$$
+
+### • Physical Meaning: 
+$\(f_{\text{ent}}(x, p)\)$ measures the density of accessible microstates or informational degrees of freedom localized around base configuration $\(x\)$ carrying conjugate momentum covector $\(p\)$.
+
+### • Connection to Entropy: 
+The local macroscopic entropy scalar field $\(S(x)\)$ on the base manifold $\(M\)$ is governed by the differential entropy functional over the fiber: 
+
+$$\(T_{x}^{*}M\):
+\(S(x)=-k_{B}\int _{T_{x}^{*}M}f_{\text{ent}}(x,p)\ln f_{\text{ent}}(x,p)\,\mathrm{d}\Omega _{p}\)$$
+
+where $\(\mathrm{d}\Omega_p\)$ is the invariant Liouville/covariant volume measure on the cotangent fiber:
+
+$\(\mathrm{d}\Omega _{p}=\frac{\sqrt{-\det g(x)}}{p^{0}}\,\mathrm{d}^{4}p\quad (\text{or\ }\sqrt{\det G_{I}(x)}\,\mathrm{d}^{n}p\text{\ prior\ to\ Lorentzian\ signature\ emergence})\)$
+
+## 3. The Lorentzian Lift: Deriving Causal Time from Information Gradients
 
 A purely statistical manifold equipped with a Fisher–Rao metric \(G_{ij}^{\text{FR}}(x)\) is Riemannian (positive-definite signature \((+,+,+,+)\)) and therefore timeless—it has no light cones and no causal arrow of time.
 To generate causal time out of information gradients, Obidi applies a geometric operation he terms the Lorentzian Lift (or Obidi Transformation):
