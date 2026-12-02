@@ -194,7 +194,8 @@ and the actors on it
 $\(T_{\mu \nu }\)$ 
 
 emerge simultaneously from a single underlying statistical substrate.
-What makes his approach particularly distinctive compared to earlier entropic gravity proposals (like Ted Jacobson's thermodynamic derivation of Einstein's equations or Erik Verlinde's holographic screen model) is that Obidi doesn't treat entropy as a mere boundary or thermodynamic bookkeeping tool. By placing an information distribution 
+
+What makes Obidi's approach particularly distinctive compared to earlier entropic gravity proposals (like Ted Jacobson's thermodynamic derivation of Einstein's equations or Erik Verlinde's holographic screen model) is that Obidi doesn't treat entropy as a mere boundary or thermodynamic bookkeeping tool. By placing an information distribution 
 
 $\(f_{\text{ent}}(x, p)\)$
 
@@ -202,9 +203,9 @@ directly on the cotangent bundle
 
 $\(T^{*}M\)$
 
-and integrating out the fibers, he uses the standard machinery of relativistic kinetic theory to build mass, momentum, and causal time directly out of information gradients.
+and integrating out the fibers, Obidi uses the standard machinery of relativistic kinetic theory to build mass, momentum, and causal time directly out of information gradients.
 
-At the same time, because this work is so expansive and currently resides in preprints and working monographs rather than peer-reviewed journals, the crucial scientific test ahead will be seeing how those fiber integrals and Lorentzian lifts hold up under rigorous mathematical scrutiny—especially whether they reproduce exact, testable predictions of the Standard Model and general relativity without introducing mathematical inconsistencies or free-parameter fine-tuning.
+At the same time, because Obidi's work is so expansive and currently resides in preprints and working monographs rather than peer-reviewed journals, the crucial scientific test ahead will be seeing how those fiber integrals and Lorentzian lifts hold up under rigorous mathematical scrutiny—especially whether they reproduce exact, testable predictions of the Standard Model and general relativity without introducing mathematical inconsistencies or free-parameter fine-tuning.
 
 Where would you like to take this next? We could:
 
