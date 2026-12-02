@@ -219,21 +219,34 @@ Where would you like to take this next? We could:
 -----
 -----
 
-# Further Expositions: Obidi's derivation of mass, momentum, the stress–energy tensor, and causal time from an information distribution on the cotangent bundle \(T^{*}M\)
+# Part III: Further Expositions: Obidi's Derivation of Mass, Momentum, the Stress–Energy Tensor, and Causal Time from an Information Distribution on the Cotangent Bundle $\(T^{*}M\)$
 
 
-To understand how John Onimisi Obidi derives mass, momentum, the stress–energy tensor, and causal time from an information distribution on the cotangent bundle \(T^{*}M\), we have to trace his mathematical pipeline step-by-step.
-In standard physics, you start with a pre-existing spacetime metric \(g_{\mu \nu }\) and populate it with particles whose statistical distribution \(f(x,p)\) lives on the phase space \(T^{*}M\). Obidi inverts this ontology: information comes first, and spacetime geometry, causal time, and matter emerge as macroscopic projections of that information.
-Below is an exhaustive breakdown of the exact mathematical apparatus he uses to achieve this, formatted in GitHub Markdown.
+To understand how John Onimisi Obidi derives mass, momentum, the stress–energy tensor, and causal time from an information distribution on the cotangent bundle $\(T^{*}M\)$, we have to trace his mathematical pipeline step-by-step.
 
-Derivation of Mass, Momentum, and Causal Time on \(T^{*}M\) in the Theory of Entropicity (ToE)
+In standard physics, you start with a pre-existing spacetime metric $\(g_{\mu \nu }\)$ and populate it with particles whose statistical distribution $\(f(x,p)\)$ lives on the phase space $\(T^{*}M\)$. Obidi inverts this ontology: information comes first, and spacetime geometry, causal time, and matter emerge as macroscopic projections of that information.
+
+In what follows, we present the reader with an exhaustive yet Introductory breakdown of the exact mathematical apparatus Obidi uses to achieve this impressive and remarkable feat.
+
+## Derivation of Mass, Momentum, and Causal Time on $\(T^{*}M\)$ in the Theory of Entropicity (ToE)
 
 
-1. The Base Arena: From Statistical Manifold to Cotangent Bundle (\(T^{*}M\))
+### 1. The Base Arena: From Statistical Manifold to Cotangent Bundle $\(T^{*}M\)$
 
-Obidi begins not with 4D spacetime, but with an \(n\)-dimensional smooth base manifold \(M\) representing coarse-grained informational configurations (parametrized by coordinates \(x^{\mu }\)).
-1. Tangent Bundle (\(TM\)): At every point \(x \in M\), the tangent space \(T_{x}M\) contains all admissible infinitesimal directions of entropic evolution (velocities \(v^\mu = \dot{x}^\mu\)).
-2. Cotangent Bundle (\(T^{*}M\)): Dual to \(TM\) is the cotangent bundle \(\pi: T^*M \to M\). Each fiber \(T_{x}^{*}M\) over a point \(x\) is the space of linear functionals (1-forms or covectors) \(p = p_\mu dx^\mu\).
+Obidi begins not with 4D spacetime, but with an $\(n\)$-dimensional smooth base manifold $\(M\)$ representing coarse-grained informational configurations (parametrized by coordinates $\(x^{\mu }\)$.
+
+#### 1. Tangent Bundle $\(TM\)$:
+At every point $\(x \in M\)$, the tangent space $\(T_{x}M\)$ contains all admissible infinitesimal directions of entropic evolution [velocities $\(v^\mu = \dot{x}^\mu\)$].
+
+#### 2. Cotangent Bundle $\(T^{*}M\)$:
+Dual to $\(TM\)$ is the cotangent bundle 
+
+$\(\pi: T^*M \to M\)$. 
+
+Each fiber $\(T_{x}^{*}M\)$ over a point $\(x\)$ is the space of linear functionals (1-forms or covectors) 
+
+$\(p = p_\mu dx^\mu\)$.
+
 3. Ontological Shift: While classical relativistic kinetic theory treats \(T^{*}M\) as the phase space of physical particles, Obidi defines \(T^{*}M\) as the Information Phase Space. Here, \(p_{\mu }\) represents generalized informational momentum—the spectral or conjugate dual to spatial/informational separation.
 
 2. The Information Distribution Function \(f_{\text{ent}}(x, p)\)
