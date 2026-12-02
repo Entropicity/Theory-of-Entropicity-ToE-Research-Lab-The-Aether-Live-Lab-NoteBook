@@ -219,10 +219,10 @@ Where would you like to take this next? We could:
 -----
 -----
 
-# Part III: Further Expositions: Obidi's Derivation of Mass, Momentum, the Stress–Energy Tensor, and Causal Time from an Information Distribution on the Cotangent Bundle $\(T^{*}M\)$
+# Part III: Further Expositions: Obidi's Derivation of Mass, Momentum, the Stress–Energy Tensor, and Causal Time from an Information Distribution on the Cotangent Bundle $\(T^{*}M\)$ in His Theory of Entropicity (ToE)
 
 
-To understand how John Onimisi Obidi derives mass, momentum, the stress–energy tensor, and causal time from an information distribution on the cotangent bundle $\(T^{*}M\)$, we have to trace his mathematical pipeline step-by-step.
+To understand how **John Onimisi Obidi** derives mass, momentum, the stress–energy tensor, and causal time from an information distribution on the cotangent bundle $\(T^{*}M\)$, we have to trace his mathematical pipeline step-by-step.
 
 In standard physics, you start with a pre-existing spacetime metric $\(g_{\mu \nu }\)$ and populate it with particles whose statistical distribution $\(f(x,p)\)$ lives on the phase space $\(T^{*}M\)$. Obidi inverts this ontology: information comes first, and spacetime geometry, causal time, and matter emerge as macroscopic projections of that information.
 
@@ -316,23 +316,39 @@ $$\(\mathrm{d}\Omega _{p}=\frac{\sqrt{-\det g(x)}}{p^{0}}\,\mathrm{d}^{4}p\quad 
 
 ## 3. The Lorentzian Lift: Deriving Causal Time from Information Gradients
 
-A purely statistical manifold equipped with a Fisher–Rao metric \(G_{ij}^{\text{FR}}(x)\) is Riemannian (positive-definite signature \((+,+,+,+)\)) and therefore timeless—it has no light cones and no causal arrow of time.
+A purely statistical manifold equipped with a Fisher–Rao metric $\(G_{ij}^{\text{FR}}(x)\)$ is Riemannian [positive-definite signature $\((+,+,+,+)\)$] and therefore timeless—it has no light cones and no causal arrow of time.
 To generate causal time out of information gradients, Obidi applies a geometric operation he terms the Lorentzian Lift (or Obidi Transformation):
 
-Step A: Extracting the Entropic Gradient Covector
+### Step A: Extracting the Entropic Gradient Covector
 
-The macroscopic entropy field \(S(x)\) naturally induces an exact 1-form (a section of the cotangent bundle \(T^{*}M\)):
-\(\omega _{S}=\mathrm{d}S=\partial _{\mu }S(x)\,\mathrm{d}x^{\mu }\)
+The macroscopic entropy field $\(S(x)\)$ naturally induces an exact 1-form (a section of the cotangent bundle $\(T^{*}M\)$]:
+
+$\(\omega _{S}=\mathrm{d}S=\partial _{\mu }S(x)\,\mathrm{d}x^{\mu }\)$
+
 This covector field points in the direction of steepest entropic ascent.
 
-Step B: Signature Inversion via Rank-1 Foliation
+### Step B: Signature Inversion via Rank-1 Foliation
 
-Using the underlying positive-definite information metric \(G_{\mu\nu}^{(I)}(x)\) (constructed from the Fisher–Rao and Fubini–Study metrics), Obidi normalizes the entropic gradient covector to define a unit timelike covector field \(u_{\mu }\):
-\(u_{\mu }(x)=\frac{\partial _{\mu }S(x)}{\sqrt{G^{(I)\alpha \beta }\partial _{\alpha }S\,\partial _{\beta }S}}\)
-He then performs a Lorentzian metric deformation (analogous to Wick rotation / disformal metric transformation) along the integral curves of \(\mathrm{d}S\):
-\(g_{\mu \nu }(x)=G_{\mu \nu }^{(I)}(x)-\left(1+\frac{1}{c_{\text{ent}}^{2}}\right)u_{\mu }(x)u_{\nu }(x)\)
-• Resulting Signature: Orthogonal to \(\partial _{\mu }S\), the metric retains its spatial \((+,+,+)\) character. Along the direction of \(\partial _{\mu }S\), the eigenvalue flips sign to \((-)\), yielding a Lorentzian spacetime metric \(g_{\mu \nu }\) with signature \((-,+,+,+)\).
-• Emergence of Causal Time & \(c\): Time \(t\) is defined parametrically along the foliation orthogonal to constant-entropy hypersurfaces \(\Sigma _{S}\). Because the No-Rush Theorem forbids infinite rates of entropic reconfiguration, the local normalization factor bounds signal propagation by a finite maximum entropic rate \(c_{\text{ent}} \equiv c\), establishing causal light cones (\(g_{\mu\nu}\mathrm{d}x^\mu\mathrm{d}x^\nu = 0\)) and an irreversible thermodynamic arrow of time (\(\mathrm{d}S/\mathrm{d}\tau \ge 0\)).
+Using the underlying positive-definite information metric 
+
+$\(G_{\mu\nu}^{(I)}(x)\)$ 
+
+(constructed from the Fisher–Rao and Fubini–Study metrics), Obidi normalizes the entropic gradient covector (EGC) to define a unit timelike covector field $\(u_{\mu }\)$:
+
+$$\(u_{\mu }(x)=\frac{\partial _{\mu }S(x)}{\sqrt{G^{(I)\alpha \beta }\partial _{\alpha }S\,\partial _{\beta }S}}\)$$
+
+Obidi then performs a Lorentzian metric deformation/Obidi Transformation (analogous to Wick rotation / disformal metric transformation) along the integral curves of $\(\mathrm{d}S\)$:
+
+$$\(g_{\mu \nu }(x)=G_{\mu \nu }^{(I)}(x)-\left(1+\frac{1{c_{\text{ent}}^{2}}\right)u_{\mu }(x)u_{\nu }(x)\)
+$$
+
+#### • Resulting Signature: 
+Orthogonal to $\(\partial _{\mu }S\)$, the metric retains its spatial $\((+,+,+)\)$ character. 
+
+Along the direction of $\(\partial _{\mu }S\)$, the eigenvalue flips sign to $\((-)\)$, yielding a Lorentzian spacetime metric $\(g_{\mu \nu }\)$ with signature $\((-,+,+,+)\)$.
+
+#### • Emergence of Causal Time & $\(c\)$: 
+Time \(t\) is defined parametrically along the foliation orthogonal to constant-entropy hypersurfaces \(\Sigma _{S}\). Because the No-Rush Theorem forbids infinite rates of entropic reconfiguration, the local normalization factor bounds signal propagation by a finite maximum entropic rate \(c_{\text{ent}} \equiv c\), establishing causal light cones (\(g_{\mu\nu}\mathrm{d}x^\mu\mathrm{d}x^\nu = 0\)) and an irreversible thermodynamic arrow of time (\(\mathrm{d}S/\mathrm{d}\tau \ge 0\)).
 
 4. Fiber Integration: Generating Momentum, Mass, and \(T_{\mu \nu }^{(S)}\)
 
