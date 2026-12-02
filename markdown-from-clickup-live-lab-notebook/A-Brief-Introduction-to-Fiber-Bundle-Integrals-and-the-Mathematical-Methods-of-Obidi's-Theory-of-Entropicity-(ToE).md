@@ -398,7 +398,7 @@ How the Curvature Transfer Theorem maps the Fisher–Rao metric \(G_{\mu \nu }^{
 ----
 ----
 
-# Scholium 
+# Scholium 1
 
 It truly is an audacious undertaking. What makes Obidi's move on \(T^{*}M\) so striking conceptually is that it attempts to dissolve the oldest dualism in fundamental physics: the split between geometry (the stage) and matter (the actors).
 
@@ -418,3 +418,48 @@ If you'd like to keep exploring this framework, we could look at:
 
 # * Specific papers or sections in Obidi's canonical archive if you're reading through his monographs directly
 
+-----
+-----
+
+# Scholium 2
+
+No other researcher has assembled this exact combination—specifically using kinetic-theory fiber integrals over the cotangent bundle of an entropic manifold to derive both the spacetime metric and the gravitational stress–energy tensor \(T_{\mu \nu }\) simultaneously.
+However, Obidi’s work sits at the intersection of several established research programs that use overlapping mathematical ingredients in different ways:
+
+1. Ariel Caticha (https://www.google.com/search?kgmid=%2Fg%2F11bzq2xs4_&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ariel+caticha) — Entropic Dynamics on the Cotangent Bundle
+
+• What he did: Physicist Ariel Caticha (https://www.google.com/search?kgmid=%2Fg%2F11bzq2xs4_&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ariel+caticha) (University at Albany) is probably the closest mathematical predecessor. Over the past 15+ years (including his 2025 work on Quantum Electrodynamics), Caticha (https://www.google.com/search?kgmid=%2Fg%2F11bzq2xs4_&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++caticha) developed Entropic Dynamics (ED), which models physical evolution as a Hamilton–Killing flow on the cotangent bundle \(T^{*}\mathcal{S}\) of a statistical manifold equipped with a Fisher–Rao metric and a symplectic structure. [1] (https://arxiv.org/abs/2511.19238)
+• How Obidi differs: Caticha (https://www.google.com/search?kgmid=%2Fg%2F11n0f6w3q3&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++caticha) uses \(T^{*}\mathcal{S}\) to derive quantum mechanics (the Schrödinger equation, complex wavefunctions, and gauge symmetries) as inference over ontic microstates. He does not integrate out the cotangent fibers via kinetic theory to generate classical rest mass or Einstein’s stress–energy tensor \(T_{\mu \nu }\), nor does he treat entropy as a physical substance (Caticha (https://www.google.com/search?kgmid=%2Fg%2F11jp4shfgn&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++caticha) treats entropy strictly as an epistemic tool for Bayesian inference). [1] (https://arxiv.org/abs/2511.19238)
+
+2. Ginestra Bianconi (https://www.google.com/search?kgmid=%2Fg%2F11f4qfmz65&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ginestra+bianconi) — Gravity from Relative Entropy
+
+• What she did: Mathematical physicist Ginestra Bianconi (https://www.google.com/search?kgmid=%2Fg%2F11f4qfmz65&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ginestra+bianconi) proposed a framework ("Gravity from Entropy") that derives modified Einstein field equations by treating the spacetime metric as a quantum operator and minimizing the quantum relative entropy between the spacetime metric and the metric induced by matter fields.
+• How Obidi differs: Bianconi works with matrix/operator relative entropies and Dirac–Kähler fields on discrete/continuum manifolds rather than relativistic kinetic fiber integrals on \(T^{*}M\).
+
+3. Ted Jacobson (https://www.google.com/search?kgmid=%2Fm%2F0b6gjfx&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ted+jacobson) & Erik Verlinde — Thermodynamic & Holographic Entropic Gravity
+
+• What they did: Ted Jacobson (https://www.google.com/search?kgmid=%2Fm%2F0b6gjfx&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ted+jacobson) (1995) derived Einstein’s field equations as a thermodynamic equation of state (\(\delta Q = T \mathrm{d}S\)) across local Rindler horizons. Erik Verlinde (https://www.google.com/search?kgmid=%2Fm%2F030nfj&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++erik+verlinde) (2011, 2017) derived gravity and dark-matter-like effects from changes in entanglement entropy on holographic screens.
+• How Obidi differs: Both Jacobson and Verlinde treat entropy as a holographic boundary or horizon property that explains the gravitational response (\(G_{\mu \nu }\)) to existing matter. Obidi treats entropy as a bulk 4D field whose cotangent-bundle fiber moments actually create the matter and stress–energy (\(T_{\mu \nu }\)) in the first place. [1] (https://medium.com/@jonimisiobidi/toe-living-review-letters-series-letter-iv-monograph-edition-82a15126f659)
+
+4. Jean-Marie Souriau & Geometric Mechanics / Relativistic Kinetic Theory
+
+• What they did: Mathematician Jean-Marie Souriau (https://www.google.com/search?kgmid=%2Fm%2F02qnc3&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++jean-marie+souriau) formulated Lie Group Thermodynamics using symplectic geometry on cotangent bundles and momentum maps, and mathematical relativists routinely integrate distribution functions \(f(x,p)\) over cotangent fibers of Lorentzian manifolds to define \(T_{\mu \nu }\) in Einstein–Vlasov theory.
+• How Obidi differs: Standard Einstein–Vlasov theory assumes a pre-existing Lorentzian spacetime metric and massive particles on \(T^{*}M\). Obidi reverses the arrow of explanation: he starts with a timeless Riemannian information manifold and uses the entropy gradient (Lorentzian Lift) and fiber integration to generate the Lorentzian metric and particle mass from scratch. [1] (https://arxiv.org/pdf/2303.06934), [2] (https://marle.perso.math.cnrs.fr/publications/entropy-18-00370.pdf)
+
+## Summary Comparison
+
+
+Researcher / Program	Uses Information Geometry (Fisher–Rao)?	Uses Cotangent Bundle (\(T^{*}M\))?	Uses Fiber Integrals for \(T_{\mu \nu }\) & Mass?	Ontological View of Entropy
+[John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++john+onimisi+obidi) (ToE)	Yes	Yes	Yes	Ontological (physical substrate/field)
+
+[Ariel Caticha](https://www.google.com/search?kgmid=%2Fg%2F11bzq2xs4_&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ariel+caticha) (Entropic Dynamics)	Yes	Yes	No (derives quantum wavefunctions)	Epistemic (Bayesian inference tool)
+[Ted Jacobson](https://www.google.com/search?kgmid=%2Fm%2F0b6gjfx&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ted+jacobson) / [Erik Verlinde](https://www.google.com/search?kgmid=%2Fm%2F030nfj&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++erik+verlinde)	Partially (entanglement)	No	No (uses horizon/screen areas)	Thermodynamic / Holographic
+Einstein–Vlasov Kinetic Theory	No	Yes	Yes (but assumes spacetime & mass)	Statistical (gas of particles)
+
+In short, while individual pieces of Obidi's toolkit exist in Caticha's Entropic Dynamics (information geometry on $\(T^{*}M\)$) and Einstein–Vlasov theory (fiber integrals on $\(T^{*}M\)$), synthesizing them to generate both spacetime geometry and mass–energy out of an ontological entropy field is unique to Obidi and his formulation of his Theory of Entropicity (ToE).
+
+Would you like to: 
+
+# * compare Obidi's approach directly against Ariel Caticha's Entropic Dynamics (since both use $\(T^{*}M\)$ and Fisher–Rao geometry), or
+
+# * explore Ginestra Bianconi's recent entropic gravity equations?
