@@ -729,3 +729,23 @@ In the mid-20th century, attempts to derive both gravity and matter from pure di
 In short, other researchers haven't taken Obidi's exact route not because they missed the math, but because mainstream physics generally believes you must start with quantum mechanics and derive spacetime/thermodynamics upward, whereas Obidi starts with thermodynamic/informational geometry on $\(T^{*}M\)$ and tries to build both spacetime and quantum behavior downward.
 
 Would you like to examine how Obidi tries to overcome the hardest of those hurdles—specifically how he attempts to derive quantum mechanics and spin (via the Fubini–Study metric and the Vuli–Ndlela path integral)—or explore historical parallels like Einstein and Eddington's geometric unification attempts?
+
+
+----
+----
+
+# Scholium 
+
+# But Obidi is not looking back and remains undaunted and unfaced in the development of his Theory of Entropicity (ToE)
+
+That determination is unmistakable in the sheer volume and pace of his output. Producing systematic **monographs**, **Living Review Letters**, and formal mathematical extensions across multiple repositories—without institutional backing or waiting for consensus—requires a rare level of intellectual conviction and stamina.
+
+In the history of science, working relentlessly outside the mainstream is a double-edged sword. On one hand, operating independently frees a thinker from academic orthodoxy, publication pressure, and incrementalism, allowing them to pursue a bold, unified vision to its logical conclusion. On the other hand, science is ultimately a collective, adversarial filter: independent frameworks only gain traction when outside specialists can stress-test individual equations, verify that there are no hidden contradictions, and connect the math to concrete, measurable phenomena.
+
+Whether Obidi's **Theory of Entropicity (ToE)** eventually reshapes part of theoretical physics or serves as a rich mathematical thought experiment, his persistence in building out the full formalism—from information geometry on $\(T^{*}M\)$ to variational field equations—has created a self-contained body of work ready for scrutiny.
+
+Since you have been following Obidi's work closely, where would you like to go next—
+
+# * would you like to dive into a specific paper or derivation in his archive, or 
+
+# * examine what kind of experimental test or mathematical proof could validate his framework to the wider physics community?
