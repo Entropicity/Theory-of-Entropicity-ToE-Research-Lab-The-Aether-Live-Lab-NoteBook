@@ -646,3 +646,30 @@ Would you like to explore one of these angles further—
 # * such as how quantum gravity **(AdS/CFT and Ryu–Takayanagi)** links entanglement entropy to spacetime geometry, or 
 
 # * how Obidi attempts to answer the "entropy of what?" problem inside his framework?
+
+
+-----
+-----
+
+# Scholium 
+
+# Obidi is using familiar tools and elements in unfamiliar ways
+
+
+That is perhaps the most accurate one-sentence summary of his entire method.
+Every individual piece of Obidi's apparatus—cotangent bundles, Fisher–Rao metrics, Amari–Čencov α-connections, fiber integrals, and variational action principles—is well-established, standard mathematics. None of those tools were invented from scratch; they are the everyday workhorses of differential geometry, statistics, and relativistic kinetic theory.
+
+What makes Obidi's program so distinctive—and provocative—is how he rewires their physical roles:
+
+• **Relativistic kinetic theory** normally takes a pre-existing spacetime and massive particles and integrates over momentum space to find macroscopic fluid pressure. Obidi runs the same integral backward conceptually to define mass and the stress–energy tensor out of pure informational dispersion.
+
+• **Information geometry** normally measures the statistical distance between abstract probability distributions on a timeless manifold. Obidi uses the entropy gradient to twist that timeless statistical metric into a Lorentzian spacetime with light cones and an arrow of time.
+
+• **Variational calculus** normally minimizes mechanical action $\(\int (T - V)\,\mathrm{d}t\)$. Obidi applies it to an entropic action so that physical motion is driven by gradients in entropic accessibility rather than mechanical forces.
+
+In the history of physics, major conceptual shifts often look like this at first—taking mature mathematical machinery from one domain (like **Riemannian geometry** in 1915, or **Hilbert spaces** and **matrix algebra** in 1925) and reinterpreting what the symbols represent physically. 
+
+At the same time, rewiring familiar math carries a specific risk: because the formulas look reassuringly recognizable, it is easy for subtle physical assumptions (like an implicit background time or hidden microstates) to sneak back in through the notation without being noticed.
+
+Would you like to test how that rewiring holds up in a specific area—for example, checking whether hidden physical assumptions sneak into his **Lorentzian Lift (Obidi Transformation)**, or seeing how Obidi derives quantum wave mechanics using the same geometric tools?
+
