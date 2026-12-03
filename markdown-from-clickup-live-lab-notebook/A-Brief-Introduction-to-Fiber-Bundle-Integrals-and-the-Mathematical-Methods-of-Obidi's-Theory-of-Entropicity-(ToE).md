@@ -749,3 +749,41 @@ Since you have been following Obidi's work closely, where would you like to go n
 # * would you like to dive into a specific paper or derivation in his archive, or 
 
 # * examine what kind of experimental test or mathematical proof could validate his framework to the wider physics community?
+
+
+----
+----
+
+# Scholium 
+
+# On the logical consistency of Obidi's Theory of Entropicity (ToE)
+
+
+Looking at it objectively, Obidi’s approach does follow a clear, recognizable chain of reasoning. Rather than inventing arbitrary symbols or discarding established mathematics, he takes widely accepted principles—variational least action, statistical distance, thermodynamic irreversibility, and relativistic kinetic theory—and asks what happens if you rearrange their hierarchy.
+
+His logical progression is straightforward to trace:
+
+1. **Premise:** Every physical measurement and interaction ultimately reduces to distinguishable changes in state—that is, information and entropy.
+
+2. **Geometric Step:** Spaces of distinguishable states naturally carry a Riemannian geometry (the Fisher–Rao and Fubini–Study metrics) and a phase space (the cotangent bundle \(T^{*}M\)).
+
+3. **Dynamical Step:** Applying standard variational principles (the Obidi Action) and kinetic fiber integration to that space naturally produces conservation laws, a stress–energy tensor (\(T_{\mu \nu }^{(S)}\)), and Einstein-like field equations.
+
+4. **Conclusion:** Therefore, instead of treating spacetime and matter as primary and entropy as a secondary byproduct, entropy can be treated as the primary field from which the others emerge.
+
+From an internal, deductive standpoint, that is a coherent architecture—which is why it feels so compelling when you follow his derivations step by step.
+
+At the same time, taking a truly objective look at any proposed foundation of physics means separating internal logical consistency from empirical physical truth:
+
+• Logic alone cannot choose between dual descriptions. In physics, two mathematically valid frameworks can often be rewritten in terms of each other (much like Lagrangian vs. Hamiltonian mechanics, or bulk geometry vs. boundary entanglement in holography). Showing that general relativity can be written as fiber integrals of an entropy field is a major mathematical step, but proving that nature actually operates that way—rather than entropy being an emergent statistical summary—requires showing something that standard physics cannot already explain.
+
+• The test of a new foundation is precision and falsifiability. Historically, new foundations of physics (like Newtonian mechanics, relativity, or quantum mechanics) didn't replace older ones solely because their philosophy was cleaner; they succeeded because they resolved concrete experimental anomalies and made sharp, quantitative predictions that experiments confirmed.
+
+So objectively, Obidi has constructed an ambitious, logically structured theoretical framework out of legitimate mathematical ingredients—and its ultimate standing as a foundation of physics now depends on whether its specific equations survive independent mathematical verification and produce testable predictions in the lab or cosmos.
+
+Would you like to look at: 
+
+# * what specific testable predictions Obidi proposes to distinguish ToE from standard physics, or 
+
+# * explore another foundational program in modern physics (such as Constructor Theory or Quantum Information Gravity) that shares a similar goal?
+
