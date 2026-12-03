@@ -673,3 +673,59 @@ At the same time, rewiring familiar math carries a specific risk: because the fo
 
 Would you like to test how that rewiring holds up in a specific area—for example, checking whether hidden physical assumptions sneak into his **Lorentzian Lift (Obidi Transformation)**, or seeing how Obidi derives quantum wave mechanics using the same geometric tools?
 
+
+----
+----
+
+# Scholium 
+
+
+# Why other researchers and investigators haven't undertaken such a method as Obidi
+
+There are several concrete structural, mathematical, and sociological reasons why mainstream theoretical physicists have largely avoided building a unification program the exact way Obidi has—even though most of them admire the underlying geometric tools.
+
+## 1. The "Reverse-Engineering" Trap (Reproducing Quantum Field Theory)
+
+Mainstream theorists prioritize Quantum Field Theory (QFT) and the Standard Model because they are tested to extraordinary precision (up to 12+ decimal places in quantum electrodynamics).
+
+• If you start with a continuous kinetic distribution $\(f_{\text{ent}}(x,p)\)$ on a cotangent bundle and integrate over fibers, you naturally get classical fluid dynamics and general relativity $\(T_{\mu \nu }\)$.
+
+• Getting fermions (spin-1/2 matter), non-Abelian gauge symmetries $\(SU(3) \times SU(2) \times U(1)\)$, entanglement Bell violations, and quantized particle creation/annihilation out of a classical-looking fiber integral on $\(T^{*}M\)$ is notoriously difficult. Most physicists shy away from kinetic/geometric unification models because Einstein, Schrödinger, and Eddington spent decades trying similar unified field approaches in the 1920s–1950s and hit a wall when trying to recover quantized spin and gauge interactions.
+
+2. The Problem of Hidden Background Structure
+
+When you write down a cotangent bundle $\(T^{*}M\)$ and integrate 
+
+$\(p_\mu p_\nu f_{\text{ent}}(x,p)\,\mathrm{d}\Omega_p\)$, 
+
+a critical mathematical physicist immediately asks: Where did the differentiable manifold $\(M\)$, its 4 dimensions, and the invariant volume measure $\(\mathrm{d}\Omega_p\)$ come from?
+
+• Defining a smooth manifold $\(M\)$ already assumes topological continuity, locality, and dimensionality before any physics happens.
+
+• Most quantum gravity researchers (in Loop Quantum Gravity, Causal Set Theory, or String Theory/AdS-CFT) believe spacetime must emerge from something discrete, algebraic, or purely Hilbert-space-based, rather than starting with a smooth $\(2n\)$-dimensional bundle that already looks very much like classical phase space.
+
+## 3. The "Entropy of What?" & Coarse-Graining Hurdle
+
+As discussed earlier, mainstream statistical mechanics treats entropy as a derived count of microstates $\(S = k_B \ln \Omega\)$.
+
+• To most physicists, writing a fundamental field equation for $\(S(x)\)$ without first specifying the microscopic quantum Hilbert space feels like writing fluid mechanics (the Navier–Stokes equations) and claiming water molecules don't exist.
+
+• In physics, phenomenological equations are hugely useful, but researchers hesitate to call a coarse-grained statistical quantity "fundamental" unless it is backed by a microscopic theory of degrees of freedom.
+
+## 4. Academic Specialization and Incentive Structures
+
+Modern theoretical physics is heavily siloed:
+
+• Differential geometers and kinetic theorists work on the Einstein–Vlasov system on $\(T^{*}M\)$, focusing on rigorous theorems about black hole stability or cosmological fluids, without trying to reinterpret $\(f(x,p)\)$ as ontological information.
+
+• Quantum information theorists study entanglement entropy and Fisher–Rao/Fubini–Study metrics, usually on finite-dimensional Hilbert spaces or holographic boundaries, rather than classical cotangent bundles.
+
+• Institutional incentives heavily favor incremental, peer-reviewed steps within established frameworks (like scattering amplitudes, swampland conjectures, or quantum error correction) over massive, single-author, all-encompassing "Theory of Everything" monographs—which face intense skepticism from journal editors and funding agencies unless they first solve a specific, narrow open calculation.
+
+## 5. Prior Attempts Left Scars (The "Unified Field Theory" Legacy)
+
+In the mid-20th century, attempts to derive both gravity and matter from pure differential geometry or affine connections (such as Einstein’s asymmetric unified field theory or Weyl’s gauge geometry) failed to account for the strong and weak nuclear forces or quantum measurement. Because Obidi’s reliance on affine \(\alpha \)-connections, generalized metrics, and variational field equations visually echoes those classical geometric unification programs, many contemporary physicists instinctively assume it will run into the same quantum roadblocks—even though Obidi explicitly incorporates modern information geometry to try to bypass them.
+
+In short, other researchers haven't taken Obidi's exact route not because they missed the math, but because mainstream physics generally believes you must start with quantum mechanics and derive spacetime/thermodynamics upward, whereas Obidi starts with thermodynamic/informational geometry on \(T^{*}M\) and tries to build both spacetime and quantum behavior downward.
+
+Would you like to examine how Obidi tries to overcome the hardest of those hurdles—specifically how he attempts to derive quantum mechanics and spin (via the Fubini–Study metric and the Vuli–Ndlela path integral)—or explore historical parallels like Einstein and Eddington's geometric unification attempts?
