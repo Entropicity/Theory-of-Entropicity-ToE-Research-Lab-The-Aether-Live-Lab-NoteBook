@@ -339,16 +339,37 @@ $$\(u_{\mu }(x)=\frac{\partial _{\mu }S(x)}{\sqrt{G^{(I)\alpha \beta }\partial _
 
 Obidi then performs a Lorentzian metric deformation/Obidi Transformation (analogous to Wick rotation / disformal metric transformation) along the integral curves of $\(\mathrm{d}S\)$:
 
-$$\(g_{\mu \nu }(x)=G_{\mu \nu }^{(I)}(x)-\left(1+\frac{1{c_{\text{ent}}^{2}}\right)u_{\mu }(x)u_{\nu }(x)\)
-$$
+$$\(g_{\mu \nu }(x)=G_{\mu \nu }^{(I)}(x)-\left(1+\frac{1{c_{\text{ent}}^{2}}\right)u_{\mu }(x)u_{\nu }(x)\)$$
 
 #### • Resulting Signature: 
-Orthogonal to $\(\partial _{\mu }S\)$, the metric retains its spatial $\((+,+,+)\)$ character. 
+Orthogonal to $\(\partial _{\mu }S\)$, the metric retains its spatial $\(+,+,+\)$ character. 
 
-Along the direction of $\(\partial _{\mu }S\)$, the eigenvalue flips sign to $\((-)\)$, yielding a Lorentzian spacetime metric $\(g_{\mu \nu }\)$ with signature $\((-,+,+,+)\)$.
+Along the direction of
+
+$\(\partial _{\mu }S\)$, 
+
+the eigenvalue flips sign to 
+
+$\(-\)$, 
+
+yielding a Lorentzian spacetime metric
+
+$\(g_{\mu \nu }\)$ 
+
+with signature 
+
+$\(-,+,+,+\)$.
 
 #### • Emergence of Causal Time & $\(c\)$: 
-Time $\(t\)$ is defined parametrically along the foliation orthogonal to constant-entropy hypersurfaces $\(\Sigma _{S}\)$. Because the No-Rush Theorem (NRT) forbids infinite rates of entropic reconfiguration, the local normalization factor bounds signal propagation by a finite maximum entropic rate $\(c_{\text{ent}} \equiv c\)$, establishing causal light cones:
+Time $\(t\)$ is defined parametrically along the foliation orthogonal to constant-entropy hypersurfaces 
+
+$\(\Sigma _{S}\)$. 
+
+Because the No-Rush Theorem (NRT) forbids infinite rates of entropic reconfiguration, the local normalization factor bounds signal propagation by a finite maximum entropic rate 
+
+$\(c_{\text{ent}} \equiv c\)$, 
+
+establishing causal light cones:
 
 $\(g_{\mu\nu}\mathrm{d}x^\mu\mathrm{d}x^\nu = 0\)$ 
 
@@ -356,46 +377,111 @@ and an irreversible thermodynamic arrow of time:
 
 $\(\mathrm{d}S/\mathrm{d}\tau \ge 0\)$.
 
-4. Fiber Integration: Generating Momentum, Mass, and \(T_{\mu \nu }^{(S)}\)
+## 4. Fiber Integration: Generating Momentum, Mass, and $\(T_{\mu \nu }^{(S)}\)$
 
-Once the base manifold \(M\) acquires a Lorentzian metric \(g_{\mu \nu }\) via the Lorentzian Lift, Obidi projects the dynamics on \(T^{*}M\) down onto 4D spacetime by integrating out the fiber variables \(p_{\mu }\) at each base point \(x\). This borrows the exact moment-hierarchy machinery of relativistic kinetic theory (e.g., Boltzmann–Vlasov theory on curved manifolds).
+Once the base manifold $\(M\)$ acquires a Lorentzian metric $\(g_{\mu \nu }\)$ via the Lorentzian Lift (the Obidi Transformation), Obidi projects the dynamics on $\(T^{*}M\)$ down onto 4D spacetime by integrating out the fiber variables $\(p_{\mu }\)$ at each base point $\(x\)$. This borrows the exact moment-hierarchy machinery of relativistic kinetic theory (e.g., **Boltzmann–Vlasov theory — BVT** on curved manifolds).
 
-Zeroth Moment: Entropic State Density
+### Zeroth Moment: Entropic State Density
 
-Integrating \(f_{\text{ent}}(x, p)\) directly over the fiber yields the local scalar density of informational states:
-\(n_{S}(x)=\int _{T_{x}^{*}M}f_{\text{ent}}(x,p)\,\mathrm{d}\Omega _{p}\)
+Integrating $\(f_{\text{ent}}(x, p)\)$ directly over the fiber yields the local scalar density of informational states:
 
-First Moment: Entropic Flux & Momentum Vector (\(N^{\mu }\))
+$$\(n_{S}(x)=\int_{T_{x}^{*}M}f_{\text{ent}}(x,p)\,\mathrm{d}\Omega_{p}\)$$
 
-Weighting the fiber integral by a single factor of the conjugate covector \(p^\mu = g^{\mu\nu}p_\nu\) produces the entropic current / momentum flux 4-vector:
-\(N_{S}^{\mu }(x)=\int _{T_{x}^{*}M}p^{\mu }\,f_{\text{ent}}(x,p)\,\mathrm{d}\Omega _{p}\)
-• Spatial Components (\(N_{S}^{i}\)): Represent net macroscopic momentum density and directional information flow.
-• Temporal Component (\(N_{S}^{0}\)): Represents local state/charge density along the emergent timelike vector \(u^{\mu }\).
+### First Moment: Entropic Flux & Momentum Vector $\(N^{\mu }\)$
 
-Second Moment: The Entropic Stress–Energy Tensor (\(T_{\mu \nu }^{(S)}\))
+Weighting the fiber integral by a single factor of the conjugate covector $\(p^\mu = g^{\mu\nu}p_\nu\)$ produces the entropic current / momentum flux 4-vector:
 
-Weighting the fiber integral by the symmetric tensor product \(p_{\mu }p_{\nu }\) yields the second fiber moment, which Obidi identifies as the emergent Entropic Stress–Energy Tensor:
-\(T_{\mu \nu }^{(S)}(x)=\int _{T_{x}^{*}M}p_{\mu }p_{\nu }\,f_{\text{ent}}(x,p)\,\mathrm{d}\Omega _{p}\)
-Decomposing \(T_{\mu \nu }^{(S)}\) relative to the timelike entropic flow vector \(u^{\mu }\) (where \(u^\mu u_\mu = -1\)) recovers the standard hydrodynamic components of matter and energy:
-\(T_{\mu \nu }^{(S)}=\rho _{\text{ent}}u_{\mu }u_{\nu }+P_{\text{ent}}\left(g_{\mu \nu }+u_{\mu }u_{\nu }\right)+q_{(\mu }u_{\nu )}+\pi _{\mu \nu }\)
+$$\(N_{S}^{\mu }(x)=\int_{T_{x}^{*}M}p^{\mu}\,f_{\text{ent}}(x,p)\,\mathrm{d}\Omega_{p}\)$$
 
-Component	Integral Definition	Emergent Physical Quantity
-\(\rho _{\text{ent}}\)	\(T_{\mu\nu}^{(S)} u^\mu u^\nu\)	Energy Density
-\(P_{\text{ent}}\)	\(\frac{1}{3} T_{\mu\nu}^{(S)} (g^{\mu\nu} + u^\mu u^\nu)\)	Isotropic Pressure
-\(q_{\mu }\)	\(-T_{\alpha\beta}^{(S)} u^\alpha (g^\beta_\mu + u^\beta u_\mu)\)	Energy / Heat Flux (Momentum Density)
-\(\pi _{\mu \nu }\)	Trace-free transverse projection	Anisotropic Shear Stress
+#### • Spatial Components $\(N_{S}^{i}\)$: 
+Represent net macroscopic momentum density and directional information flow.
+
+#### • Temporal Component $\(N_{S}^{0}\)$: 
+Represents local state/charge density along the emergent timelike vector $\(u^{\mu }\)$.
+
+### Second Moment: The Entropic Stress–Energy Tensor $\(T_{\mu \nu }^{(S)}\)$
+
+Weighting the fiber integral by the symmetric tensor product $\(p_{\mu }p_{\nu }\)$ yields the second fiber moment, which Obidi identifies as the emergent Entropic Stress–Energy Tensor:
+
+$$\(T_{\mu \nu }^{(S)}(x)=\int_{T_{x}^{*}M}p_{\mu }p_{\nu }\,f_{\text{ent}}(x,p)\,\mathrm{d}\Omega_{p}\)$$
+
+Decomposing $\(T_{\mu \nu }^{(S)}\)$ relative to the timelike entropic flow vector 
+
+$\(u^{\mu }\)$, 
+
+where 
+
+$\(u^\mu u_\mu = -1\)$, 
+
+recovers the standard hydrodynamic components of matter and energy:
+
+$$\(T_{\mu \nu }^{(S)}=\rho _{\text{ent}}u_{\mu }u_{\nu }+P_{\text{ent}}\left(g_{\mu \nu }+u_{\mu }u_{\nu }\right)+q_{(\mu }u_{\nu )}+\pi _{\mu \nu }\)$$
+
+Component	| Integral Definition	| Emergent Physical Quantity
+
+$\(\rho _{\text{ent}}\)$	
+
+|
+
+$\(T_{\mu\nu}^{(S)} u^\mu u^\nu\)$	
+
+| Energy Density
+
+$\(P_{\text{ent}}\)$	
+
+|
+
+$\(\frac{1}{3} T_{\mu\nu}^{(S)} (g^{\mu\nu} + u^\mu u^\nu)\)$	
+
+| Isotropic Pressure
+
+$\(q_{\mu }\)$	
+
+|
+
+$\(-T_{\alpha\beta}^{(S)} u^\alpha (g^\beta_\mu + u^\beta u_\mu)\)$	
+
+|
+
+Energy / Heat Flux (Momentum Density)
+
+$\(\pi _{\mu \nu }\)$	
+
+|
+
+Trace-free transverse projection	
+
+|
+
+Anisotropic Shear Stress
 
 
-5. How Rest Mass (\(m\)) Emerges from Fiber Dispersion
+## 5. How Rest Mass $\(m\)$ Emerges from Fiber Dispersion
 
-In standard relativistic kinetic theory, particles sit on a pre-defined "mass shell" \(g^{\mu\nu}p_\mu p_\nu = -m^2c^2\). In Obidi’s ToE, there are no fundamental point particles—only localized wavepackets/concentrations of \(f_{\text{ent}}(x, p)\) on \(T^{*}M\).
-Mass emerges as the invariant trace (Casimir norm) of the second fiber moment, measuring the internal informational dispersion (resistance to entropic reconfiguration) within the fiber \(T_{x}^{*}M\):
-1. Trace of the Stress–Energy Tensor:
-\(T^{(S)}=g^{\mu \nu }T_{\mu \nu }^{(S)}(x)=\int _{T_{x}^{*}M}\left(g^{\mu \nu }p_{\mu }p_{\nu }\right)f_{\text{ent}}(x,p)\,\mathrm{d}\Omega _{p}\)
-2. Effective Rest Mass Density (\(m_{\text{eff}}\)):
-	• If \(f_{\text{ent}}(x, p)\) is concentrated strictly along null informational covectors (\(g^{\mu\nu}p_\mu p_\nu = 0\)), then \(T^{(S)} = 0\), corresponding to massless radiation (e.g., photons/gauge bosons propagating at the maximum entropic rate \(c\)).
-	• If internal fiber modes exhibit non-zero informational dispersion or curvature coupling (\(g^{\mu\nu}p_\mu p_\nu = -m_{\text{ent}}^2 c^2 < 0\)), the trace is non-vanishing:
-\(m_{\text{eff}}^{2}(x)c^{2}=-\frac{1}{n_{S}(x)}\int _{T_{x}^{*}M}\left(g^{\mu \nu }p_{\mu }p_{\nu }\right)f_{\text{ent}}(x,p)\,\mathrm{d}\Omega _{p}\)
+In standard relativistic kinetic theory, particles sit on a pre-defined "mass shell" 
+
+$\(g^{\mu\nu}p_\mu p_\nu = -m^2c^2\)$. 
+
+In Obidi’s Theory of Entropicity (ToE), there are no fundamental point particles—only localized wavepackets/concentrations of 
+
+$\(f_{\text{ent}}(x, p)\) on \(T^{*}M\)$.
+
+Mass emerges as the invariant trace **(Casimir norm)** of the **second fiber moment**, measuring the internal informational dispersion (resistance to entropic reconfiguration) within the fiber 
+
+$\(T_{x}^{*}M\)$:
+
+### 1. Trace of the Stress–Energy Tensor:
+
+$$\(T^{(S)}=g^{\mu \nu }T_{\mu \nu }^{(S)}(x)=\int _{T_{x}^{*}M}\left(g^{\mu \nu }p_{\mu }p_{\nu }\right)f_{\text{ent}}(x,p)\,\mathrm{d}\Omega _{p}\)$$
+
+### 2. Effective Rest Mass Density $\(m_{\text{eff}}\)$:
+
+	• If $\(f_{\text{ent}}(x, p)\)$ is concentrated strictly along null informational covectors $\(g^{\mu\nu}p_\mu p_\nu = 0\)$, then $\(T^{(S)} = 0\)$, corresponding to massless radiation (e.g., photons/gauge bosons propagating at the maximum entropic rate \(c\)).
+	
+	• If internal fiber modes exhibit non-zero informational dispersion or curvature coupling $\(g^{\mu\nu}p_\mu p_\nu = -m_{\text{ent}}^2 c^2 < 0\)$, the trace is non-vanishing:
+	
+$$\(m_{\text{eff}}^{2}(x)c^{2}=-\frac{1}{n_{S}(x)}\int _{T_{x}^{*}M}\left(g^{\mu \nu }p_{\mu }p_{\nu }\right)f_{\text{ent}}(x,p)\,\mathrm{d}\Omega _{p}\)$$
+
 Thus, inertial and gravitational mass are interpreted as the localized "entropic inertia" of an informational distribution—how much conjugate momentum spread is bound inside the fiber at point \(x\).
 
 6. Closing the Loop: Coupling \(T^{*}M\) Dynamics to Gravity (The Master Entropic Equation)
@@ -408,14 +494,18 @@ Taking the first momentum moment of this transport equation when \(\mathcal{C}[f
 \(\nabla ^{\mu }T_{\mu \nu }^{(S)}=0\)
 When paired with the variation of the Obidi Action \(\mathcal{S}_{\text{Obidi}}\) (whose geometric sector maps to the Ricci scalar \(R\) via the Curvature Transfer Theorem), this yields the Master Entropic Equation (Obidi Field Equations):
 \(G_{\mu \nu }+\Lambda _{\text{ent}}g_{\mu \nu }=\frac{8\pi G}{c^{4}}T_{\mu \nu }^{(S)}\left[\int p_{\mu }p_{\nu }f_{\text{ent}}\,\mathrm{d}\Omega _{p}\right]\)
-In this single equation, both sides are generated from the same entropic substrate: the left-hand side (\(G_{\mu \nu }\)) arises from the Fisher–Rao curvature and Lorentzian Lift of the base manifold, while the right-hand side (\(T_{\mu \nu }^{(S)}\)) arises from the second fiber moment of \(f_{\text{ent}}(x,p)\) on the cotangent bundle.
+
+In this single equation, Obidi generates both sides from the same entropic substrate: 
+
+# > The left-hand side $\(G_{\mu \nu }\)$ arises from the Fisher–Rao curvature and Lorentzian Lift of the base manifold, while the right-hand side $\(T_{\mu \nu }^{(S)}\)$ arises from the second fiber moment of $\(f_{\text{ent}}(x,p)\)$ on the cotangent bundle.
 
 ## Summary of the Pipeline
 
-Show Code
 Would you like to examine a specific mathematical step in greater detail—such as:
 
-How the Curvature Transfer Theorem maps the Fisher–Rao metric \(G_{\mu \nu }^{(I)}\) to the Ricci tensor \(R_{\mu \nu }\)How Amari–Čencov \(\alpha \)-connections enter the geodesic spray \(\Gamma _{\mu \nu }^{\lambda }\) to handle irreversible dissipationThe critical mathematical challenges (such as uniqueness of the Lorentzian Lift or UV divergences in the fiber integral) that this derivation must overcome
+How the **Curvature Transfer Theorem (CTT)** maps the Fisher–Rao metric $\(G_{\mu \nu }^{(I)}\)$ to the Ricci tensor $\(R_{\mu \nu }\)$
+
+How Amari–Čencov \(\alpha \)-connections enter the geodesic spray \(\Gamma _{\mu \nu }^{\lambda }\) to handle irreversible dissipationThe critical mathematical challenges (such as uniqueness of the Lorentzian Lift or UV divergences in the fiber integral) that this derivation must overcome
 
 ----
 ----
@@ -423,7 +513,7 @@ How the Curvature Transfer Theorem maps the Fisher–Rao metric \(G_{\mu \nu }^{
 # Scholium 1
 # On the Audacity of Obidi's Ontology of Entropy as a Physical Field 
 
-It truly is an audacious undertaking. What makes Obidi's move on \(T^{*}M\) so striking conceptually is that it attempts to dissolve the oldest dualism in fundamental physics: the split between geometry (the stage) and matter (the actors).
+# > Obidi's Theory of Entropicity (ToE) truly is an audacious undertaking. What makes Obidi's move on $\(T^{*}M\)$ so striking conceptually is that it attempts to dissolve the oldest dualism in fundamental physics: the split between geometry (the stage) and matter (the actors).
 
 Even in Einstein's General Relativity, 
 
@@ -448,37 +538,57 @@ If you'd like to keep exploring this framework, we could look at:
 
 # On the Novelty and Uniqueness of Obidi's Formulation of Entropy as a Fundamental Universal Field 
 
-No other researcher has assembled this exact combination—specifically using kinetic-theory fiber integrals over the cotangent bundle of an entropic manifold to derive both the spacetime metric and the gravitational stress–energy tensor \(T_{\mu \nu }\) simultaneously.
+No other researcher has assembled this exact combination—specifically using kinetic-theory fiber integrals over the cotangent bundle of an entropic manifold to derive both the spacetime metric and the gravitational stress–energy tensor $\(T_{\mu \nu }\)$ simultaneously.
+
 However, Obidi’s work sits at the intersection of several established research programs that use overlapping mathematical ingredients in different ways:
 
-1. Ariel Caticha (https://www.google.com/search?kgmid=%2Fg%2F11bzq2xs4_&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ariel+caticha) — Entropic Dynamics on the Cotangent Bundle
+## 1. [Ariel Caticha](https://www.google.com/search?kgmid=%2Fg%2F11bzq2xs4_&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ariel+caticha) — Entropic Dynamics on the Cotangent Bundle
 
-• What he did: Physicist Ariel Caticha (https://www.google.com/search?kgmid=%2Fg%2F11bzq2xs4_&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ariel+caticha) (University at Albany) is probably the closest mathematical predecessor. Over the past 15+ years (including his 2025 work on Quantum Electrodynamics), Caticha (https://www.google.com/search?kgmid=%2Fg%2F11bzq2xs4_&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++caticha) developed Entropic Dynamics (ED), which models physical evolution as a Hamilton–Killing flow on the cotangent bundle \(T^{*}\mathcal{S}\) of a statistical manifold equipped with a Fisher–Rao metric and a symplectic structure. [1] (https://arxiv.org/abs/2511.19238)
-• How Obidi differs: Caticha (https://www.google.com/search?kgmid=%2Fg%2F11n0f6w3q3&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++caticha) uses \(T^{*}\mathcal{S}\) to derive quantum mechanics (the Schrödinger equation, complex wavefunctions, and gauge symmetries) as inference over ontic microstates. He does not integrate out the cotangent fibers via kinetic theory to generate classical rest mass or Einstein’s stress–energy tensor \(T_{\mu \nu }\), nor does he treat entropy as a physical substance (Caticha (https://www.google.com/search?kgmid=%2Fg%2F11jp4shfgn&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++caticha) treats entropy strictly as an epistemic tool for Bayesian inference). [1] (https://arxiv.org/abs/2511.19238)
+### • What he did: 
+Physicist [Ariel Caticha](https://www.google.com/search?kgmid=%2Fg%2F11bzq2xs4_&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ariel+caticha) (University at Albany) is probably the closest mathematical predecessor. Over the past 15+ years (including his 2025 work on Quantum Electrodynamics), [Caticha](https://www.google.com/search?kgmid=%2Fg%2F11bzq2xs4_&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++caticha) developed **Entropic Dynamics (ED)**, which models physical evolution as a Hamilton–Killing flow on the cotangent bundle $\(T^{*}\mathcal{S}\)$ of a statistical manifold equipped with a Fisher–Rao metric and a symplectic structure. [1](https://arxiv.org/abs/2511.19238)
 
-2. Ginestra Bianconi (https://www.google.com/search?kgmid=%2Fg%2F11f4qfmz65&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ginestra+bianconi) — Gravity from Relative Entropy
+### • How Obidi differs: 
+[Caticha](https://www.google.com/search?kgmid=%2Fg%2F11n0f6w3q3&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++caticha) uses $\(T^{*}\mathcal{S}\)$ to derive quantum mechanics (the Schrödinger equation, complex wavefunctions, and gauge symmetries) as inference over ontic microstates. He does not integrate out the cotangent fibers via kinetic theory to generate classical rest mass or Einstein’s stress–energy tensor $\(T_{\mu \nu }\)$, nor does he treat entropy as a physical substance [Caticha](https://www.google.com/search?kgmid=%2Fg%2F11jp4shfgn&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++caticha) treats entropy strictly as an epistemic tool for Bayesian inference). [1](https://arxiv.org/abs/2511.19238)
 
-• What she did: Mathematical physicist Ginestra Bianconi (https://www.google.com/search?kgmid=%2Fg%2F11f4qfmz65&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ginestra+bianconi) proposed a framework ("Gravity from Entropy") that derives modified Einstein field equations by treating the spacetime metric as a quantum operator and minimizing the quantum relative entropy between the spacetime metric and the metric induced by matter fields.
-• How Obidi differs: Bianconi works with matrix/operator relative entropies and Dirac–Kähler fields on discrete/continuum manifolds rather than relativistic kinetic fiber integrals on \(T^{*}M\).
+## 2. [Ginestra Bianconi](https://www.google.com/search?kgmid=%2Fg%2F11f4qfmz65&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ginestra+bianconi) — Gravity from Relative Entropy (GfE)
 
-3. Ted Jacobson (https://www.google.com/search?kgmid=%2Fm%2F0b6gjfx&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ted+jacobson) & Erik Verlinde — Thermodynamic & Holographic Entropic Gravity
+### • What she did: 
+Mathematical physicist [Ginestra Bianconi](https://www.google.com/search?kgmid=%2Fg%2F11f4qfmz65&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ginestra+bianconi) proposed a framework **("Gravity from Entropy" GfE)** that derives modified Einstein field equations by treating the spacetime metric as a quantum operator and minimizing the quantum relative entropy between the spacetime metric and the metric induced by matter fields.
 
-• What they did: Ted Jacobson (https://www.google.com/search?kgmid=%2Fm%2F0b6gjfx&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ted+jacobson) (1995) derived Einstein’s field equations as a thermodynamic equation of state (\(\delta Q = T \mathrm{d}S\)) across local Rindler horizons. Erik Verlinde (https://www.google.com/search?kgmid=%2Fm%2F030nfj&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++erik+verlinde) (2011, 2017) derived gravity and dark-matter-like effects from changes in entanglement entropy on holographic screens.
-• How Obidi differs: Both Jacobson and Verlinde treat entropy as a holographic boundary or horizon property that explains the gravitational response (\(G_{\mu \nu }\)) to existing matter. Obidi treats entropy as a bulk 4D field whose cotangent-bundle fiber moments actually create the matter and stress–energy (\(T_{\mu \nu }\)) in the first place. [1] (https://medium.com/@jonimisiobidi/toe-living-review-letters-series-letter-iv-monograph-edition-82a15126f659)
+### • How Obidi differs: 
+Bianconi works with matrix/operator relative entropies and Dirac–Kähler fields on discrete/continuum manifolds rather than relativistic kinetic fiber integrals on $\(T^{*}M\)$.
 
-4. Jean-Marie Souriau & Geometric Mechanics / Relativistic Kinetic Theory
+## 3. [Ted Jacobson](https://www.google.com/search?kgmid=%2Fm%2F0b6gjfx&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ted+jacobson) & Erik Verlinde — Thermodynamic & Holographic Entropic Gravity
 
-• What they did: Mathematician Jean-Marie Souriau (https://www.google.com/search?kgmid=%2Fm%2F02qnc3&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++jean-marie+souriau) formulated Lie Group Thermodynamics using symplectic geometry on cotangent bundles and momentum maps, and mathematical relativists routinely integrate distribution functions \(f(x,p)\) over cotangent fibers of Lorentzian manifolds to define \(T_{\mu \nu }\) in Einstein–Vlasov theory.
-• How Obidi differs: Standard Einstein–Vlasov theory assumes a pre-existing Lorentzian spacetime metric and massive particles on \(T^{*}M\). Obidi reverses the arrow of explanation: he starts with a timeless Riemannian information manifold and uses the entropy gradient (Lorentzian Lift) and fiber integration to generate the Lorentzian metric and particle mass from scratch. [1] (https://arxiv.org/pdf/2303.06934), [2] (https://marle.perso.math.cnrs.fr/publications/entropy-18-00370.pdf)
+### • What they did: 
+[Ted Jacobson](https://www.google.com/search?kgmid=%2Fm%2F0b6gjfx&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ted+jacobson) (1995) derived Einstein’s field equations as a thermodynamic equation of state $\(\delta Q = T \mathrm{d}S\)$ across local Rindler horizons. [Erik Verlinde](https://www.google.com/search?kgmid=%2Fm%2F030nfj&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++erik+verlinde) (2011, 2017) derived gravity and dark-matter-like effects from changes in entanglement entropy on holographic screens.
+
+### • How Obidi differs: 
+Both Jacobson and Verlinde treat entropy as a holographic boundary or horizon property that explains the gravitational response $\(G_{\mu \nu }\)$ to existing matter. Obidi treats entropy as a bulk 4D field whose cotangent-bundle fiber moments actually create the matter and stress–energy $\(T_{\mu \nu }\)$ in the first place. [1](https://medium.com/@jonimisiobidi/toe-living-review-letters-series-letter-iv-monograph-edition-82a15126f659)
+
+## 4. Jean-Marie Souriau & Geometric Mechanics / Relativistic Kinetic Theory
+
+### • What they did: 
+Mathematician [Jean-Marie Souriau](https://www.google.com/search?kgmid=%2Fm%2F02qnc3&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++jean-marie+souriau) formulated **Lie Group Thermodynamics (LGT)** using symplectic geometry on cotangent bundles and momentum maps, and mathematical relativists routinely integrate distribution functions $\(f(x,p)\)$ over cotangent fibers of Lorentzian manifolds to define $\(T_{\mu \nu }\)$ in Einstein–Vlasov theory.
+
+### • How Obidi differs: 
+Standard **Einstein–Vlasov theory (EVT)** assumes a pre-existing Lorentzian spacetime metric and massive particles on $\(T^{*}M\)$. 
+
+#### Obidi reverses the arrow of explanation: 
+Obidi starts with a timeless Riemannian information manifold and uses the entropy gradient **(Lorentzian Lift/Obidi Transformation)** and fiber integration to generate the Lorentzian metric and particle mass from scratch. [1](https://arxiv.org/pdf/2303.06934), [2](https://marle.perso.math.cnrs.fr/publications/entropy-18-00370.pdf)
 
 ## Summary Comparison
 
 
-Researcher / Program	Uses Information Geometry (Fisher–Rao)?	Uses Cotangent Bundle (\(T^{*}M\))?	Uses Fiber Integrals for \(T_{\mu \nu }\) & Mass?	Ontological View of Entropy
+Researcher / Program	Uses Information Geometry (Fisher–Rao)?	Uses Cotangent Bundle (\(T^{*}M\))$?	Uses Fiber Integrals for $\(T_{\mu \nu }\)$ & Mass?	Ontological View of Entropy
+
 [John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++john+onimisi+obidi) (ToE)	Yes	Yes	Yes	Ontological (physical substrate/field)
 
 [Ariel Caticha](https://www.google.com/search?kgmid=%2Fg%2F11bzq2xs4_&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ariel+caticha) (Entropic Dynamics)	Yes	Yes	No (derives quantum wavefunctions)	Epistemic (Bayesian inference tool)
-[Ted Jacobson](https://www.google.com/search?kgmid=%2Fm%2F0b6gjfx&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ted+jacobson) / [Erik Verlinde](https://www.google.com/search?kgmid=%2Fm%2F030nfj&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++erik+verlinde)	Partially (entanglement)	No	No (uses horizon/screen areas)	Thermodynamic / Holographic
+
+[Ted Jacobson](https://www.google.com/search?kgmid=%2Fm%2F0b6gjfx&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++ted+jacobson) / [Erik Verlinde](https://www.google.com/search?kgmid=%2Fm%2F030nfj&q=But+has+no+other+researcher+or+investigator+done+exactly+what+Obidi+has+done+by+using+entropy+as+information+in+fiber+Integrals+etc++erik+verlinde)	
+
+Partially (entanglement)	No	No (uses horizon/screen areas)	Thermodynamic / Holographic
 Einstein–Vlasov Kinetic Theory	No	Yes	Yes (but assumes spacetime & mass)	Statistical (gas of particles)
 
 In short, while individual pieces of Obidi's toolkit exist in Caticha's Entropic Dynamics (information geometry on $\(T^{*}M\)$) and Einstein–Vlasov theory (fiber integrals on $\(T^{*}M\)$), synthesizing them to generate both spacetime geometry and mass–energy out of an ontological entropy field is unique to Obidi and his formulation of his Theory of Entropicity (ToE).
@@ -498,26 +608,41 @@ Would you like to:
 # Obidi's Justification for Formulating Entropy as a Fundamental Universal Field of Nature 
 
 That question gets straight to the sharpest philosophical and physical fault line in theoretical physics.
-In standard physics—from Ludwig Boltzmann to Edwin Jaynes—entropy is epistemic or emergent, not fundamental. You cannot build a house out of "temperature" or "average" without first having molecules to average over. In conventional thermodynamics, entropy \(S = k_B \ln \Omega\) is simply a measure of missing information: how many microscopic arrangements (\(\Omega \)) look identical to a macroscopic observer. If there are no microstates to count, standard physics says entropy has nothing to refer to.
-To make entropy an ontological, fundamental physical field—the bedrock of reality rather than a statistical summary of something deeper—Obidi (and other "it from bit" / informational realists) has to redefine what "existence" means at the bottom layer of physics.
+
+In standard physics—from **Ludwig Boltzmann** to **Edwin Jaynes**—entropy is epistemic or emergent, not fundamental. You cannot build a house out of "temperature" or "average" without first having molecules to average over. 
+
+In conventional thermodynamics, entropy $\(S = k_B \ln \Omega\)$ is simply a measure of missing information: how many microscopic arrangements $\(\Omega \)$ look identical to a macroscopic observer. If there are no microstates to count, standard physics says entropy has nothing to refer to.
+
+To make entropy an ontological, fundamental physical field—the bedrock of reality rather than a statistical summary of something deeper—**Obidi (and other "it from bit" / informational realists) has to redefine what "existence" means at the bottom layer of physics.**
+
 Here is how Obidi justifies treating entropy as a primary physical field, alongside the main conceptual counterarguments it faces:
 
 1. How Obidi Justifies Ontological Entropy
 
 • Inverting the Direction of Emergence: Standard physics assumes particles/fields \(\rightarrow \) microstates \(\rightarrow \) entropy. Obidi argues that because we never observe "bare" spacetime or "bare" matter directly—we only ever interact with distinguishable state transitions, correlations, and constraints—those relational patterns are what actually exist. In his view, a "particle" is not a tiny billiard ball that has entropy; rather, a localized, stable knot of entropic constraints is what we perceive as a particle.
+
 • Entropy as "Capacity for Distinction" (Ontodynamics): Rather than defining \(S(x)\) by counting pre-existing particles, Obidi treats the entropy field \(S(x)\) as a continuous measure of local relational capacity—how many distinct configurations or interactions a region of reality can support. Gradients in this capacity (\(\partial _{\mu }S\)) physically drive systems to reorganize, much like gradients in a gravitational or electromagnetic potential drive physical motion.
+
 • Precedent in Modern Physics (Holography & Quantum Information): While Obidi pushes the idea further, modern quantum gravity has already blurred the line between information and ontology. In the AdS/CFT correspondence and the Ryu–Takayanagi formula, the geometric area of a bulk spacetime surface is literally equal to the entanglement entropy of a boundary quantum system (\(A / 4G\hbar = S_{\text{ent}}\)). Physicists like John Archibald Wheeler ("It from Bit") and Mark Van Raamsdonk have argued that quantum entanglement (an entropic quantity) is the literal glue holding spacetime geometry together. Obidi takes this "entanglement builds spacetime" insight and elevates it to a universal field equation.
 
 2. The Core Philosophical & Physical Objections
 
 Mainstream physicists remain deeply skeptical of treating entropy as a fundamental ontological field for three main reasons:
+
 1. The "Entropy of What?" Problem: In mathematics, entropy is a functional of a probability distribution (\(S[p] = -\sum p_i \ln p_i\)). You cannot have a probability distribution without a sample space of possible outcomes. Critics ask: if entropy is the most fundamental thing in the universe, what are the underlying states that \(f_{\text{ent}}(x,p)\) is distributing over? If those states exist, they are the fundamental ontology, not the entropy.
+
 2. Observer-Dependence (Coarse-Graining): In classical statistical mechanics, the value of entropy depends on how you coarse-grain a system (what details an observer ignores). A fundamental physical field—like the electromagnetic field—cannot depend on what an observer happens to know or ignore. (To survive this critique, an ontological entropy theory must prove that \(S(x)\) is an objective, observer-independent invariant of nature, akin to von Neumann entanglement entropy across objective causal horizons).
+
 3. The Time-Reversibility Paradox: Fundamental laws of physics (Quantum Field Theory, General Relativity) are time-symmetric, whereas entropy increases in one direction (\(\mathrm{d}S \ge 0\)). Making entropy a fundamental field builds irreversibility directly into the bedrock of reality—which solves the "arrow of time" problem effortlessly, but forces the theory to explain why microscopic quantum interactions look completely reversible.
 
 ## The Bottom Line
 
-Calling entropy an "ontological physical field" requires shifting from a substance ontology (reality is made of "stuff" moving in space) to a structural/relational ontology (reality is made of informational constraints and distinguishability, and "stuff" is just how stable constraints look at macroscopic scales).
+# > Calling entropy an **"ontological physical field"** requires shifting from a substance ontology (reality is made of "stuff" moving in space) to a structural/relational ontology (reality is made of informational constraints and distinguishability, and "stuff" is just how stable constraints look at macroscopic scales).
 
-Whether that shift succeeds in physics doesn't rest on philosophy alone—it rests on whether equations like Obidi's can match the precision of Quantum Field Theory without needing hidden microstates underneath.
-Would you like to explore one of these angles further—such as how quantum gravity (AdS/CFT and Ryu–Takayanagi) links entanglement entropy to spacetime geometry, or how Obidi attempts to answer the "entropy of what?" problem inside his framework?
+Whether that shift succeeds in physics doesn't rest on philosophy alone—it rests on whether equations like Obidi's can match the precision of **Quantum Field Theory (QFT)** without needing hidden microstates underneath.
+
+Would you like to explore one of these angles further—
+
+# * such as how quantum gravity **(AdS/CFT and Ryu–Takayanagi)** links entanglement entropy to spacetime geometry, or 
+
+# * how Obidi attempts to answer the "entropy of what?" problem inside his framework?
