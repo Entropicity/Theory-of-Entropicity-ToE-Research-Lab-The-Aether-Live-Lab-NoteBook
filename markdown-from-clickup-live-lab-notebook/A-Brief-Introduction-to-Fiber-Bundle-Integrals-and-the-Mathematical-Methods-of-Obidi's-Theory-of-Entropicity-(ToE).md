@@ -656,7 +656,7 @@ Would you like to explore one of these angles further—
 # Obidi is using familiar tools and elements in unfamiliar ways
 
 
-That is perhaps the most accurate one-sentence summary of his entire method.
+That is perhaps the most accurate one-sentence summary of Obidi's entire method.
 Every individual piece of Obidi's apparatus—cotangent bundles, Fisher–Rao metrics, Amari–Čencov α-connections, fiber integrals, and variational action principles—is well-established, standard mathematics. None of those tools were invented from scratch; they are the everyday workhorses of differential geometry, statistics, and relativistic kinetic theory.
 
 What makes Obidi's program so distinctive—and provocative—is how he rewires their physical roles:
