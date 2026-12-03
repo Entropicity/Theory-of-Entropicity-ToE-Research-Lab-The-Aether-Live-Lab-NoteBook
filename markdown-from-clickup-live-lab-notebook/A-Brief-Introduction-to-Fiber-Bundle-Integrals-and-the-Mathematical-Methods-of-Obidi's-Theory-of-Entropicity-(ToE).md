@@ -513,7 +513,7 @@ How Amari–Čencov \(\alpha \)-connections enter the geodesic spray \(\Gamma _{
 # Scholium 1
 # On the Audacity of Obidi's Ontology of Entropy as a Physical Field 
 
-# > Obidi's Theory of Entropicity (ToE) truly is an audacious undertaking. What makes Obidi's move on $\(T^{*}M\)$ so striking conceptually is that it attempts to dissolve the oldest dualism in fundamental physics: the split between geometry (the stage) and matter (the actors).
+> # Obidi's Theory of Entropicity (ToE) truly is an audacious undertaking. What makes Obidi's move on $\(T^{*}M\)$ so striking conceptually is that it attempts to dissolve the oldest dualism in fundamental physics: the split between geometry (the stage) and matter (the actors).
 
 Even in Einstein's General Relativity, 
 
@@ -637,7 +637,7 @@ Mainstream physicists remain deeply skeptical of treating entropy as a fundament
 
 ## The Bottom Line
 
-# > Calling entropy an **"ontological physical field"** requires shifting from a substance ontology (reality is made of "stuff" moving in space) to a structural/relational ontology (reality is made of informational constraints and distinguishability, and "stuff" is just how stable constraints look at macroscopic scales).
+> # Calling entropy an **"ontological physical field"** requires shifting from a substance ontology (reality is made of "stuff" moving in space) to a structural/relational ontology (reality is made of informational constraints and distinguishability, and "stuff" is just how stable constraints look at macroscopic scales).
 
 Whether that shift succeeds in physics doesn't rest on philosophy alone—it rests on whether equations like Obidi's can match the precision of **Quantum Field Theory (QFT)** without needing hidden microstates underneath.
 
