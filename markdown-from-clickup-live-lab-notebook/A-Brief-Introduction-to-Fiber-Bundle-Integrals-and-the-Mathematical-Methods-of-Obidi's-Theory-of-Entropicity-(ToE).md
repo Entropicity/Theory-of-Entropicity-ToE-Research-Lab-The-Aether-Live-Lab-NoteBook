@@ -348,7 +348,13 @@ Orthogonal to $\(\partial _{\mu }S\)$, the metric retains its spatial $\((+,+,+)
 Along the direction of $\(\partial _{\mu }S\)$, the eigenvalue flips sign to $\((-)\)$, yielding a Lorentzian spacetime metric $\(g_{\mu \nu }\)$ with signature $\((-,+,+,+)\)$.
 
 #### • Emergence of Causal Time & $\(c\)$: 
-Time \(t\) is defined parametrically along the foliation orthogonal to constant-entropy hypersurfaces \(\Sigma _{S}\). Because the No-Rush Theorem forbids infinite rates of entropic reconfiguration, the local normalization factor bounds signal propagation by a finite maximum entropic rate \(c_{\text{ent}} \equiv c\), establishing causal light cones (\(g_{\mu\nu}\mathrm{d}x^\mu\mathrm{d}x^\nu = 0\)) and an irreversible thermodynamic arrow of time (\(\mathrm{d}S/\mathrm{d}\tau \ge 0\)).
+Time $\(t\)$ is defined parametrically along the foliation orthogonal to constant-entropy hypersurfaces $\(\Sigma _{S}\)$. Because the No-Rush Theorem (NRT) forbids infinite rates of entropic reconfiguration, the local normalization factor bounds signal propagation by a finite maximum entropic rate $\(c_{\text{ent}} \equiv c\)$, establishing causal light cones:
+
+$\(g_{\mu\nu}\mathrm{d}x^\mu\mathrm{d}x^\nu = 0\)$ 
+
+and an irreversible thermodynamic arrow of time:
+
+$\(\mathrm{d}S/\mathrm{d}\tau \ge 0\)$.
 
 4. Fiber Integration: Generating Momentum, Mass, and \(T_{\mu \nu }^{(S)}\)
 
