@@ -74,7 +74,7 @@ Represents the "observer" or visible sector of a system's Hilbert space $\(H_{o}
 • Entropic Sector $\(P_e(t)\)$. 
 Represents the complementary invisible sector $\(H_{e}\)$. It tracks where fine-grained quantum information dissipates over time through decoherence and irreversible entropy increase. [1](https://medium.com/@jonimisiobidi/probability-as-a-conservation-law-in-the-theory-of-entropicity-toe-1c8046eaf529), [2](https://medium.com/@jonimisiobidi/on-the-significance-and-implications-of-the-obidi-probability-law-derived-from-the-principles-of-6550ba3d86ba)
 
-• Sectoral Conservation (= 1). As a system evolves, probability amplitude flows between $\(H_{o}\) and \(H_{e}\)$, keeping the total sum fixed at 1. [1](https://medium.com/@jonimisiobidi/probability-as-a-conservation-law-in-the-theory-of-entropicity-toe-1c8046eaf529)
+• Sectoral Conservation (= 1). As a system evolves, probability amplitude flows between $\(H_{o}\)$ and $\(H_{e}\)$, keeping the total sum fixed at 1. [1](https://medium.com/@jonimisiobidi/probability-as-a-conservation-law-in-the-theory-of-entropicity-toe-1c8046eaf529)
 
 ## How It Differs from Classical Probability
 
