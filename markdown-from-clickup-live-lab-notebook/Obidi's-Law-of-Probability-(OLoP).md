@@ -96,3 +96,18 @@ Would you like to explore:
 # * How this law connects to the quantum measurement problem and the Obidi Curvature Invariant (OCI)
 
 Let us know which aspect you want to dive into!
+
+----
+----
+
+# Scholium 
+
+> # Obidi's Law of Probability (OLoP) really is an intriguing shift in perspective! Turning what is usually treated as a passive mathematical rule into an active physical conservation law offers a fresh way to think about the measurement problem, decoherence, and how our classical reality emerges from quantum systems.
+
+If you want to keep exploring this framework, tell us if you'd like to look at:
+
+# * How this Obidi's Law of Probability (OLoP) resolves quantum decoherence and the quantum measurement problem 
+
+# * The mathematical formalism behind the Obidi entropic evolution operator
+
+# * How spacetime and gravity are proposed to emerge in the broader Theory of Entropicity (ToE)
