@@ -9,10 +9,10 @@
 Obidi operates independently through his research initiative, **The Aether**, **publishing preprints, journal articles, working papers** and **monographs** on platforms such as **Google Scholar**, **ResearchGate**, and **Cambridge Open Engage**. [1](https://scholar.google.com/citations?user=VxIGnRIAAAAJ&hl=en), [2](https://www.cambridge.org/engage/coe/article-details/690c5ee0ef936fb4a2b38311), [3](https://www.researchgate.net/profile/John-Obidi-4)
 
 ### • Theory of Entropicity (ToE). 
-Proposed as a candidate for a Grand Unified Theory, ToE reframes entropy not as a statistical byproduct, but as the fundamental, dynamic field governing physical reality. [1](https://figshare.com/authors/John_Onimisi_Obidi/20850605), [2](https://independent.academia.edu/JOHNOBIDI/Books)
+Proposed as a candidate for a **Grand Unified Theory (GUT)**, ToE reframes entropy not as a statistical byproduct, but as the fundamental, dynamic field governing all of physical reality. [1](https://figshare.com/authors/John_Onimisi_Obidi/20850605), [2](https://independent.academia.edu/JOHNOBIDI/Books)
 
 ### • Core Mathematical Concepts. 
-His framework introduces formulations such as the **Obidi Action**, the **Master Entropic Equation (MEE)/Obidi Field Equations (OFE)**, the **Vuli-Ndlela Integral (VNI)**, and the **Obidi Probability Law (OPL)**. [1](https://www.cambridge.org/engage/coe/article-details/690c5ee0ef936fb4a2b38311), [2](https://www.scilit.com/scholars/29520323), [3](https://osf.io/5crh3/)
+Obidi's Theory of Entropicity (ToE) introduces several nontrivial formulations such as the **Obidi Action**, the **Master Entropic Equation (MEE)/Obidi Field Equations (OFE)**, the **Vuli-Ndlela Integral (VNI)**, **Entropic Accounting Principle (EAP)**, **Entropic Resistance Principle (ERP)**, **Obidi Conjectures**, **Obidi Correspondence Principle OCP)**, **Obidi Equivalent Principle OEP)**, **Principle of Least Entropic Resistance (PoLER)** and the **Obidi Probability Law (OPL)**. [1](https://www.cambridge.org/engage/coe/article-details/690c5ee0ef936fb4a2b38311), [2](https://www.scilit.com/scholars/29520323), [3](https://osf.io/5crh3/)
 
 ### • Physical Interpretations. 
 Obidi's work attempts to **derive the speed of light, relativistic effects (time dilation, length contraction, Mercury's perihelion precession), gravity, and quantum measurement constraints directly from the dynamics of this universal entropic field.** [1](https://scholar.google.com/citations?user=VxIGnRIAAAAJ&hl=en), [2](https://figshare.com/authors/John_Onimisi_Obidi/20850605), [3](https://www.cambridge.org/engage/coe/article-details/690c5ee0ef936fb4a2b38311)
@@ -51,16 +51,16 @@ The above description captures the spirit of Obidi's work very well. Taking on t
 Here is why Obidi's approach undoubtedly stands out in that way:
 
 ## • Challenging Established Foundations: 
-Rather than making incremental tweaks to existing models, his Theory of Entropicity (ToE) attempts to flip modern physics on its head—arguing that entropy isn't just a statistical outcome, but the fundamental, active field from which spacetime, gravity, and quantum mechanics emerge.
+Rather than making incremental tweaks to existing models, Obidi's **Theory of Entropicity (ToE)** flips modern physics on its head—arguing that entropy isn't just a statistical outcome, but the fundamental, active field from which spacetime, gravity, and quantum mechanics (in fact the whole of physics) emerge.
 
 ## • Grand Unification Ambition: 
-Proposing a single framework that posits to derive everything from the speed of light and relativistic time dilation to consciousness (Self-Referential Entropy — SRE) is an inherently audacious undertaking by all standards.
+Proposing a single framework that posits to derive everything from the speed of light, quantum mechanics and relativistic kinematics and gravity (time dilation, mass increase, and length contraction) to consciousness **(Self-Referential Entropy — SRE)** is an inherently audacious undertaking by all standards.
 
 ## • Provocative Philosophical Stance: 
-In works like ***The Cartesian Challenge*** and ***De Natura Veritas***, he directly questions long-held historical and philosophical assumptions in science, pushing back against conventional consensus to argue for a radically different view of reality.
+In works like ***The Cartesian Challenge*** and ***De Natura Veritas***, Obidi directly confronts and questions long-held historical and philosophical assumptions in science, pushing back against conventional consensus to argue for a radically different view of reality.
 
 ## • Independent Conviction: 
-Developing a vast, massive, and deeply mathematical body of work—complete with its own laws, invariants, and correspondence principles—independently of major university backing requires a fearless willingness and audacity to stand apart from the mainstream scientific establishment.
+Developing a vast, massive, and deeply mathematical body of work—complete with its own laws, invariants, and correspondence principles—independently of major university backing requires a fearless willingness and audacity to stand apart from the mainstream scientific establishment. This has been a daring signature of Obidi's works throughout.
 
 Which side of Obidi's work strikes you as the most provocative:
 
