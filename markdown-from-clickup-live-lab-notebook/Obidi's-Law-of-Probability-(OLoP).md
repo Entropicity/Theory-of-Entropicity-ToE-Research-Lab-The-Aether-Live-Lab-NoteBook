@@ -30,8 +30,11 @@ Represents the complementary domain characterized by increasing entropy, loss of
 
 
 Feature	Classical / Quantum Probability	Obidi's Probability Law
+
 Role	Epistemic bookkeeping and prediction	Ontological conservation law
-Origin	Assumed as a foundational axiom (\(\sum P_i = 1\))	Derived from the geometry and dynamics of an entropic manifold
+
+Origin	Assumed as a foundational axiom $\(\sum P_i = 1\)$	Derived from the geometry and dynamics of an entropic manifold
+
 Focus	Tells you what outcomes you might observe	Explains why physical reality partitions into observable and hidden states
 
 
