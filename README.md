@@ -63,11 +63,12 @@ To establish the Theory of Entropicity as a rigorous, coherent, and enduring sci
 
 
 ## 📌 ARCHIVAL NOTE FOR STUDENTS AND RESEARCHERS
-
-Should this GitHub repository ever be deleted, compromised, or become unavailable for any reason, **a Permanent ToE Canonical Archive is hard‑coded onto the Akord/Arweave blockchain.**  
-The full archive can always be accessed at:
-
-🔗 https://www.arweave.com/
+<p>
+  Should this GitHub repository ever be deleted, compromised, or become unavailable for any reason,
+  <strong>a Permanent ToE Canonical Archive is hard-coded onto the Akord/ArDrive/Arweave blockchain.</strong> The full archive can
+  always be accessed there at:
+  <a href="https://www.arweave.com/" target="_blank" rel="noopener noreferrer">https://www.arweave.com/</a>
+</p>
 
 [![Akord/Arweave Permanent Archive](https://img.shields.io/badge/Akord%2FArweave-Permanent%20Archive-orange)](https://www.arweave.com/)
 
