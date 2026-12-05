@@ -7,7 +7,7 @@ Author’s-Preface-and-Methodological-Statement-for-the-Theory-of-Entropicity-(T
 ### Guiding Quote
 > # "It is enough for me to contemplate the mystery of conscious life perpetuating itself through all eternity, to reflect upon the marvelous structure of the universe which we dimly perceive, and to try humbly to comprehend an infinitesimal part of the intelligence manifested in nature. [This, then, is my own infinitesimal role in eternity.]”
 
-— Albert Einstein, Mein Weltbild (My World‑View), 1931
+— **Albert Einstein**, *Mein Weltbild* (My World‑View), 1931
 
 
 
