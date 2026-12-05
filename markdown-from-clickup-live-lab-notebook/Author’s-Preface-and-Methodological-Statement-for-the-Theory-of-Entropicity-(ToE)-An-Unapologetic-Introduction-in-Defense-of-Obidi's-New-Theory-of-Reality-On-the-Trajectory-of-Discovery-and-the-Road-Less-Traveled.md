@@ -49,8 +49,7 @@ It starts as a quiet intuition, a pattern sensed before it is articulated, a coh
 ## Preamble
 This work begins from a simple but unavoidable recognition: every scientific revolution has required someone to articulate, without apology, the structure they alone could see before others could. The **Theory of Entropicity (ToE)**, as first formulated and further developed by **John Onimisi Obidi**, is presented here in that spirit—not as a finished edifice, nor as a challenge to the achievements of modern physics, but as a sincere attempt to reveal a deeper substrate beneath them. I make no pretense of neutrality about the value of this framework; neutrality is the stance of the distant observer, not the architect. In this instance, I am the latter, not the former. What I offer instead is clarity, rigor, and intellectual honesty. I defend this theory because I have watched it grow from **first principles** into a coherent ontology, because I have tested its **internal logic**, and because I believe it deserves a place in the ongoing conversation about the foundations of reality. **This preamble is therefore not an act of self‑promotion, nor, on the contrary, an exercise in self‑abnegation, subjugation, effacement, or servility, but an affirmation of responsibility and a testament to the triumph of the human spirit:**
 
-> # **If a new idea has taken shape in my hands, it is my duty to present it with conviction, to expose it to scrutiny, and to let it stand or fall on the strength of its own logic and structure.
-**
+> # **If a new idea has taken shape in my hands, it is my duty to present it with conviction, to expose it to scrutiny, and to let it stand or fall on the strength of its own logic and structure.**
 
 ## Dedication
 To the thinkers who refuse to inherit the world as it is, and to those who sense, even before the mathematics is written, that reality is deeper, stranger, and more unified than we have yet imagined.
