@@ -69,7 +69,9 @@ To establish the Theory of Entropicity as a rigorous, coherent, and enduring sci
   always be accessed there at:
   <a href="https://www.arweave.com/" target="_blank" rel="noopener noreferrer">https://www.arweave.com/</a>
 </p>
+
 🔗 https://www.arweave.com/
+
 
 [![Akord/Arweave Permanent Archive](https://img.shields.io/badge/Akord%2FArweave-Permanent%20Archive-orange)](https://www.arweave.com/)
 
