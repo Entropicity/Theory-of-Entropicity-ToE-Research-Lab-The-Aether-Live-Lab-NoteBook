@@ -1,4 +1,6 @@
-# A Brief and Fascinating Historical Introduction to the Laws of Motion: From Thales of Miletus to Joseph Louis Lagrange
+# A Brief and Fascinating Historical Introduction to the Laws of Motion: From Thales of Miletus to Joseph Louis Lagrange: Background to the Entropic Foundation of the Principles and Mathematical Mechanics of Obidi's Theory of Entropicity (ToE)
+
+ A-Brief-and-Fascinating-Historical-Introduction-to-the-Laws-of-Motion-From-Thales-of-Miletus-to-Joseph-Louis-Lagrange-Background-to-the-Entropic-Foundation-of-the-Principles-and-Mathematical-Mechanics-of-Obidi's-Theory-of-Entropicity-(ToE).md
 
 A-Brief-and-Fascinating-Historical-Introduction-to-the-Laws-of Motion-From-Thales-of-Miletus-to-Joseph-Louis-Lagrange.md
 
