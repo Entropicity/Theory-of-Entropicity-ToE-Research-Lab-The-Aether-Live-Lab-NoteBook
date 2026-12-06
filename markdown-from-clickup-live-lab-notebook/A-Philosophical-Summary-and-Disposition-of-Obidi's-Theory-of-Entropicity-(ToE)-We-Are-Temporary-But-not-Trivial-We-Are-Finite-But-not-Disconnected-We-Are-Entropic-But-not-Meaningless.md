@@ -79,3 +79,17 @@ Would you like to:
 # * Dive deeper into the scientific claims of the Theory of Entropicity
 
 # * Explore how other thinkers (like Carl Sagan or Ilya Prigogine) connect thermodynamics to human meaning
+
+
+----
+----
+
+# Scholium 
+
+# Comparison of Obidi's essay directly with Albert Einstein's original ***The World as I See It***
+
+**Albert Einstein’s 1931 essay ***The World as I See It*** functions as a personal, ethical, and political manifesto reacting to interwar turmoil and the rise of fascism. 
+
+> # Conversely, John Onimisi Obidi’s 2026 essay ***The World as I See It*** presents an ontological and metaphysical framework [foundation] that reinterprets human existence through the lens of thermodynamics and his Theory of Entropicity (ToE). In that expository essay, Obidi at once gives us and the world three powerful philosophical and metaphysical paradoxes along with their existential synthesis.
+
+For further reading on Obidi's framework, visit Medium and other platforms and repositories. [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/philosophy/index.html), [2](https://www.amazon.ca/World-as-I-See-ebook/dp/B0CPYD8ZPK), [3](https://medium.com/@jonimisiobidi/einstein-and-obidi-two-frameworks-one-goal-foundations-of-modern-theoretical-physics-bacca5030b3c)
