@@ -88,7 +88,7 @@ Would you like to:
 
 # Comparison of Obidi's essay directly with Albert Einstein's original ***The World as I See It***
 
-**Albert Einstein’s 1931 essay ***The World as I See It*** functions as a personal, ethical, and political manifesto reacting to interwar turmoil and the rise of fascism. 
+**Albert Einstein’s** 1931 essay ***The World as I See It*** functions as a personal, ethical, and political manifesto reacting to interwar turmoil and the rise of fascism. 
 
 > # Conversely, John Onimisi Obidi’s 2026 essay ***The World as I See It*** presents an ontological and metaphysical framework [foundation] that reinterprets human existence through the lens of thermodynamics and his Theory of Entropicity (ToE). In that expository essay, Obidi at once gives us and the world three powerful philosophical and metaphysical paradoxes along with their existential synthesis.
 
