@@ -17,7 +17,7 @@ From a strictly materialist or nihilistic viewpoint, duration equals significanc
 #### • Classical Existentialism. 
 Thinkers like **Albert Camus** and **Jean-Paul Sartre** accepted that the universe is **indifferent to human brevity.** In Camus's **The Myth of Sisyphus,** human life is **"absurd"** precisely because our desire for lasting meaning collides with a silent, temporary reality. Value exists only through personal rebellion against this absurdity.
 
-### How Obidi Challenges It [*Albert Camus** and **Jean-Paul Sartre**]
+### How Obidi Challenges It [**Albert Camus** and **Jean-Paul Sartre**]
 
 #### • Irreversibility Creates Weight. 
 In Obidi’s entropic framework, time is not an empty container in which things passively decay; time is the irreversible flow of entropy. Because no thermodynamic state can ever be exactly repeated, every moment and every action permanently alters the trajectory of the universe.
