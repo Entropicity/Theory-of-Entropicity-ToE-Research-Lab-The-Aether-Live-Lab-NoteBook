@@ -42,7 +42,7 @@ Unlike standard physics, which treats spacetime and mass-energy as fundamental i
 
 ## 1. The Geometric Setup: Base Space vs. Fibers
 
-In differential geometry, a fiber bundle attaches an internal space (a "fiber") to every point of a larger "base space". ToE adapts this architecture to map information into physical reality: [1](https://osf.io/d7pky/overview), [2](https://www.youtube.com/watch?v=2ywOsJ50Gmc&t=1512), [3](https://www.linkedin.com/posts/theory-of-entropicity-toe_fiber-bundles-fiber-integrals-tangent-activity-7485585515899973632-iC3-)
+In differential geometry, a fiber bundle attaches an **internal space (a "fiber")** to every point of a larger "base space". ToE adapts this architecture to map information into physical reality: [1](https://osf.io/d7pky/overview), [2](https://www.youtube.com/watch?v=2ywOsJ50Gmc&t=1512), [3](https://www.linkedin.com/posts/theory-of-entropicity-toe_fiber-bundles-fiber-integrals-tangent-activity-7485585515899973632-iC3-)
 
 ### • The Base Space: 
 Represents the underlying entropic-information manifold (which eventually projects into physical spacetime).
@@ -94,7 +94,7 @@ A broader class of theories (including Erik Verlinde's) proposing that gravity i
 
 Would you like to dive deeper into a specific aspect of this framework, such as:
 
-# * The mathematical details of the Obidi Action and Vuli–Ndlela path integral
+# * The mathematical details of the Obidi Action and Vuli–Ndlela path integral 
 
 # * How ToE compares to mainstream entropic gravity (like Verlinde's model)
 
