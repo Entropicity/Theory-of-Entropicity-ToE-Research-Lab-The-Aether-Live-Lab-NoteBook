@@ -71,7 +71,7 @@ From this tensor, effective mass scales emerge as quadratic invariants of the in
 
 This use of fiber integration reverses the standard cause-and-effect relationship in Einstein's General Relativity: [1](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3)
 
-## Feature |	Standard General | Relativity	| Theory of Entropicity (ToE)
+## Feature |	Standard General Relativity (GR)	| Theory of Entropicity (ToE)
 
 **Fundamental Input**	| Mass-energy and a pre-existing spacetime manifold.	| A primordial, dynamic entropic field.
 
