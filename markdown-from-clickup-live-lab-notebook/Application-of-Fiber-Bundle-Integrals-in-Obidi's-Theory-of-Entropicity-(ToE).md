@@ -36,7 +36,7 @@ Would you like to focus on:
 
 # Scholium 
 
-In the Theory of Entropicity (ToE)—an alternative theoretical framework developed by John Onimisi Obidi—fiber bundle integrals are the mathematical mechanism used to coarse-grain microscopic informational states into macroscopic physical quantities like mass, matter, and stress-energy. [1](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_how-obidi-created-mass-and-matter-from-activity-7512587800421273600-Jjyh), [3](https://medium.com/@jonimisiobidi/toe-living-review-letters-series-letter-iv-monograph-edition-82a15126f659)
+In the **Theory of Entropicity (ToE)**—an alternative theoretical framework developed by **John Onimisi Obidi**—**fiber bundle integrals** are the mathematical mechanism used to coarse-grain microscopic informational states into macroscopic physical quantities like mass, matter, and stress-energy. [1](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_how-obidi-created-mass-and-matter-from-activity-7512587800421273600-Jjyh), [3](https://medium.com/@jonimisiobidi/toe-living-review-letters-series-letter-iv-monograph-edition-82a15126f659)
 
 Unlike standard physics, which treats spacetime and mass-energy as fundamental inputs, ToE treats a continuous, dynamic entropic field \(S(x)\) as the primary substrate of reality. [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/), [2](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3)
 
@@ -48,22 +48,22 @@ In differential geometry, a fiber bundle attaches an internal space (a "fiber") 
 Represents the underlying entropic-information manifold (which eventually projects into physical spacetime).
 
 ### • The Fiber: 
-Attached to every point \(x\) on the manifold is a fiber containing internal entropic degrees of freedom (often denoted by variables like \(\xi ^{A}\) or state space \(\Omega \)), analogous to how relativistic kinetic theory uses a "momentum fiber" over spacetime. [1](https://osf.io/d7pky/overview), [2](https://www.linkedin.com/posts/theory-of-entropicity-toe_fiber-bundles-fiber-integrals-tangent-activity-7485585515899973632-iC3-), [3](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [4](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_how-obidi-created-mass-and-matter-from-activity-7512587800421273600-Jjyh)
+Attached to every point $\(x\)$ on the manifold is a fiber containing internal entropic degrees of freedom (often denoted by variables like $\(\xi ^{A}\)$ or state space $\(\Omega \)$, analogous to how relativistic kinetic theory uses a "momentum fiber" over spacetime. [1](https://osf.io/d7pky/overview), [2](https://www.linkedin.com/posts/theory-of-entropicity-toe_fiber-bundles-fiber-integrals-tangent-activity-7485585515899973632-iC3-), [3](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [4](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_how-obidi-created-mass-and-matter-from-activity-7512587800421273600-Jjyh)
 
 ## 2. How Fiber Integrals Generate Mass and Matter
 
 In standard kinetic theory, macroscopic properties (like fluid pressure or energy density) are found by integrating a particle distribution function over all possible momenta in a fiber. ToE keeps this mathematical structure but changes what is being integrated: [1](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_how-obidi-created-mass-and-matter-from-activity-7512587800421273600-Jjyh)
 
-### • Informational Distribution (\(f_{\text{ent}}\)): 
-Instead of tracking physical particles, ToE defines a probability distribution over microscopic informational configurations of the entropic field. This measure is governed by the Obidi Action, which weights configurations exponentially by entropy (\(\exp(S/k_B)\)). [1](https://osf.io/d7pky/overview), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_how-obidi-created-mass-and-matter-from-activity-7512587800421273600-Jjyh), [3](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3)
+### • Informational Distribution $\(f_{\text{ent}}\)$: 
+Instead of tracking physical particles, ToE defines a probability distribution over microscopic informational configurations of the entropic field. This measure is governed by the Obidi Action, which weights configurations exponentially by entropy $\(\exp(S/k_B)\)$. [1](https://osf.io/d7pky/overview), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_how-obidi-created-mass-and-matter-from-activity-7512587800421273600-Jjyh), [3](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3)
 
 ### • Integrating Over the Fiber: 
 By integrating across the internal fiber degrees of freedom at each point, the microscopic entropic fluctuations are averaged out (coarse-grained). [1](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [2](https://medium.com/@jonimisiobidi/toe-living-review-letters-series-letter-iv-monograph-edition-82a15126f659)
 
 ### • The Second Fiber Moment: 
-Taking the second covariant moment of this fiber integral produces the entropic stress-energy tensor (\(T_{\mu \nu }^{(S)}\)):
+Taking the second covariant moment of this fiber integral produces the entropic stress-energy tensor $\(T_{\mu \nu }^{(S)}\)$:
 
-\(T_{\mu \nu }^{(S)}(x)=\int p_{\mu }p_{\nu }\cdot f_{\text{ent}}(x,\Omega )\,d\Omega \)
+$\(T_{\mu \nu }^{(S)}(x)=\int p_{\mu }p_{\nu }\cdot f_{\text{ent}}(x,\Omega )\,d\Omega \)$
 
 From this tensor, effective mass scales emerge as quadratic invariants of the internal entropic fluctuations. [1](https://osf.io/d7pky/overview), [2](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [3](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_how-obidi-created-mass-and-matter-from-activity-7512587800421273600-Jjyh)
 
