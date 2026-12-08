@@ -3,7 +3,9 @@
 Erik-Verlinde-and-John-Onimisi-Obidi-on-Entropic-Gravity-and-the-Theory-of-Entropicity-(ToE).md
 
 
-| | **Verlinde (2010)** | **ToE (Obidi)** |
+## A Concise Table on the Comparison Between Erik Verlinde's Entropic Gravity and John Onimisi Obidi's Broader and More Inclusive Theory of Entropicity (ToE)
+
+| | **Verlinde (2010)** | **Theory of Entropicity (ToE) (John Onimisi Obidi)** |
 |---|---|---|
 | Entropy's role | Derived, bookkeeping | Fundamental ontic field |
 | Spacetime | Emerges from holographic screens | Replaced entirely by entropic field |
