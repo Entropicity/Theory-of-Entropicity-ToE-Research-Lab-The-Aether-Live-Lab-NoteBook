@@ -49,5 +49,5 @@ The **Vuli–Ndlela Integral (VNI)** (an entropy-weighted Feynman path integral)
 ### - **Obidi Curvature Invariant OCI (ln 2)**: 
 A proposed minimum threshold for distinguishable states, used to explain quantum discreteness and measurement collapse geometrically.
 
-Note: the theory is widely self-published (Medium, SSRN preprints, Cambridge Open Engage) and undergoing peer-reviewed; a critical review exists examining its mathematical foundations.
+Note: the theory is widely self-published (Medium, SSRN preprints, Cambridge Open Engage) and undergoing peer-review; a critical review exists examining its mathematical foundations.
 
