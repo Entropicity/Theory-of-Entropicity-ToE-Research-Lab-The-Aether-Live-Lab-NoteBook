@@ -43,7 +43,7 @@ Obidi builds a variational principle (the "Obidi Action") that unifies the Fishe
 
 - The physics community is cautious: without a **testable prediction** that distinguishes ToE from GR/QFT, it risks being "mathematically elegant but not physically meaningful."
 
-**Note:** ToE remains **outside mainstream physics**. As of mid-2026 it has not been fully peer-reviewed by the wider community and has not yet produced a quantitatively verified prediction that existing theories cannot already explain **[but it is noteworthy to remember and remark that in the perihelion precession of planet Mercury, Obidi's Theory of Entropicity (ToE) has produced extra correction factors beyond Einstein's classical 1915 result].*$ Independent mathematical verification by external researchers "has not yet been extensively documented."
+**Note:** ToE remains **outside mainstream physics**. As of mid-2026 it has not been fully peer-reviewed by the wider community and has not yet produced a quantitatively verified prediction that existing theories cannot already explain **[but it is noteworthy to remember and remark that in the perihelion precession of planet Mercury, Obidi's Theory of Entropicity (ToE) has produced extra correction factors beyond Einstein's classical 1915 result].** Independent mathematical verification by external researchers "has not yet been extensively documented."
 
 
 ## This is bold and novel at once!
