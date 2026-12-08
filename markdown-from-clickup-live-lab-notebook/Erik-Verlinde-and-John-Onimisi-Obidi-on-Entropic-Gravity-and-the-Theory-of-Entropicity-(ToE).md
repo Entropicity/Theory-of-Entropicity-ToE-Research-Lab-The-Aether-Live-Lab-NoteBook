@@ -11,8 +11,8 @@ Erik-Verlinde-and-John-Onimisi-Obidi-on-Entropic-Gravity-and-the-Theory-of-Entro
 | Spacetime | Emerges from holographic screens | Replaced entirely by entropic field |
 | Gravity | Entropic force (screen info change) | Curvature of the entropic field |
 | Action principle | None for entropy | Obidi Action |
-| *c* | Assumed constant | Derived from entropic dynamics |
-| Geodesics | Standard metric | Entropic (minimize resistance) |
+| Speed of Light *c* | Assumed constant | Derived from entropic dynamics |
+| Geodesics and Metrics| Standard metric: Classical Mechanics and the Principle of Least Action (PoLA)| Entropic (minimize resistance): **New Principle of Least Entropic Resistance (PoLER)**|
 
 ## **The core distinction:** 
 Verlinde starts with spacetime and a holographic boundary, then shows that a force resembling gravity emerges when you track entropy changes on that boundary. Entropy is a *tool* you apply to an already-existing geometric structure.
