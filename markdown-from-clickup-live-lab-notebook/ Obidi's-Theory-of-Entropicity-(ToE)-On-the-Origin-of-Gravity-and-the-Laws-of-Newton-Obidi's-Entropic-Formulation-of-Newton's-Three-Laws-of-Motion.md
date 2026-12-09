@@ -1,6 +1,6 @@
-# Obidi's Theory of Entropicity (ToE) On the Origin of Gravity and the Laws of Newton 
+# Obidi's Theory of Entropicity (ToE) On the Origin of Gravity and the Laws of Newton: Obidi's Entropic Formulation of Newton's Three Laws of Motion 
 
-Obidi's-Theory-of-Entropicity-(ToE)-On-the-Origin-of-Gravity-and-the-Laws-of-Newton.md 
+Obidi's-Theory-of-Entropicity-(ToE)-On-the-Origin-of-Gravity-and-the-Laws-of-Newton-Obidi's-Entropic-Formulation-of-Newton's-Three-Laws-of-Motion.md 
 
 In his Theory of Entropicity (ToE), [John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=I+mean+how+has+Obidi+restated+Newton%27s+Three+Laws+of+Motion+as+special+cases+of+the+principle+of+the+Entropic+Field++john+onimisi+obidi) restates Newton’s Three Laws of Motion not as independent mechanical axioms, but as special cases of how objects move and interact within a continuous, dynamic Entropic Field $\(S(x)\)$. [1](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f), [2](https://handwiki.org/wiki/Physics:Newton%27s_First_Law_Explained_by_the_Theory_of_Entropicity(ToE)), [3](https://handwiki.org/wiki/Physics:Newton%27s_Laws_of_Motion_Recast_in_the_Theory_of_Entropicity(ToE))
 
