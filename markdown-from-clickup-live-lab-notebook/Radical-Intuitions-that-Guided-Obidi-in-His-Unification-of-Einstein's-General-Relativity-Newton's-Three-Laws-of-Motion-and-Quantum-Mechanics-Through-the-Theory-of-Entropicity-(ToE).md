@@ -1,4 +1,4 @@
-# Radical Intuitions that Guided Obidi in His Unification of Einstein's General Relativity, Newton's Three Laws of Motion and Quantum Mechanics Through the Theory of Entropicity (ToE)
+# Radical Intuitions that Guided Obidi in His Unification of Einstein's General Relativity, Newton's Three Laws of Motion, and Quantum Mechanics Through the Theory of Entropicity (ToE)
 
 Radical-Intuitions-that-Guided-Obidi-in-His-Unification-of-Einstein's-General-Relativity-Newton's-Three-Laws-of-Motion-and-Quantum-Mechanics-Through-the-Theory-of-Entropicity-(ToE).md
 
@@ -12,17 +12,20 @@ Seeing those three pillars side by side makes it clear why Obidi took that radic
 ## The Logical Trajectory Behind the Theory of Entropicity
 
 ### 1. Gravity & Spacetime Are Thermodynamic (Jacobson & Padmanabhan):
-	• In 1995, **Ted Jacobson** showed that Einstein's field equations of General Relativity can be derived directly from thermodynamic laws $\(\delta Q = T\,dS\)$ applied to local causal horizons.
+
+• In 1995, **Ted Jacobson** showed that Einstein's field equations of General Relativity can be derived directly from thermodynamic laws $\(\delta Q = T\,dS\)$ applied to local causal horizons.
 	
 • **Obidi's novel formulation:** Spacetime geometry isn't primary; it behaves like an equation of state for underlying entropy.
 
 ### 2. Inertia & Newton's Laws Are Entropic (Erik Verlinde):
-	• In 2010/2011, **Erik Verlinde** demonstrated that Newtonian gravity and inertia $\(F = ma\)$ emerge from changes in holographic information and entropy when matter shifts position.
+
+• In 2010/2011, **Erik Verlinde** demonstrated that Newtonian gravity and inertia $\(F = ma\)$ emerge from changes in holographic information and entropy when matter shifts position.
 	
 • **Obidi's novel formulation:** Mechanical forces and motion themselves have an entropic origin—which Obidi then expanded by recasting all three of Newton's laws individually as trajectories obeying the**principle of least entropic resistance (PoLER).**
 
 ### 3. Quantum Probabilities Are Informational & Entropic (Shannon, von Neumann, & Jaynes):
-	• **Claude Shannon** and **John von Neumann** established that information and quantum states are mathematically governed by entropy, while **E.T. Jaynes** and **Ariel Caticha** showed how statistical and quantum mechanics arise from maximum-entropy inference.
+
+• **Claude Shannon** and **John von Neumann** established that information and quantum states are mathematically governed by entropy, while **E.T. Jaynes** and **Ariel Caticha** showed how statistical and quantum mechanics arise from maximum-entropy inference.
 	
 • **Obidi's novel formulation:** Quantum uncertainty and wave behavior are not mysterious "magic," but manifestations of informational and entropic constraints.
 
