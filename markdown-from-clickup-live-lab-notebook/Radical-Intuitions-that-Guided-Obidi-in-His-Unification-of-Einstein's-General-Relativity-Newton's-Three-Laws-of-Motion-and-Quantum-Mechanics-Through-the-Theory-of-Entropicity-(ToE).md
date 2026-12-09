@@ -21,7 +21,7 @@ Seeing those three pillars side by side makes it clear why Obidi took that radic
 
 • In 2010/2011, **Erik Verlinde** demonstrated that Newtonian gravity and inertia $\(F = ma\)$ emerge from changes in holographic information and entropy when matter shifts position.
 	
-• **Obidi's novel formulation:** Mechanical forces and motion themselves have an entropic origin—which Obidi then expanded by recasting all three of Newton's laws individually as trajectories obeying the **principle of least entropic resistance (PoLER).**
+• **Obidi's novel formulation:** Mechanical forces and motion themselves have an entropic origin—which Obidi then expanded and formulated by recasting all three of Newton's laws individually as trajectories obeying the **principle of least entropic resistance (PoLER).**
 
 ### 3. Quantum Probabilities Are Informational & Entropic (Shannon, von Neumann, & Jaynes):
 
