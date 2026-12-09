@@ -90,3 +90,167 @@ Would you like to:
 
 # * compare his Theory of Entropicity (ToE) to mainstream approaches like Verlinde's entropic gravity?
 
+
+----
+----
+
+# Scholium 
+
+
+# A few frameworks that come closest in terminology and concept to Obidi's Theory of Entropicity (ToE) include:
+
+## • Erik Verlinde (Entropic Gravity): 
+In his 2010/2011 paper "On the Origin of Gravity and the Laws of Newton," Verlinde derived Newton's law of universal gravitation and Newton's second law $\(F = ma\)$—as well as inertia—as emergent phenomena driven by changes in entropy and holographic information, rather than a classical **"entropic field."**
+
+## • Ariel Caticha (Entropic Dynamics): Physicist Ariel Caticha has worked extensively on deriving classical and quantum mechanics (including Newtonian dynamics) from principles of maximum entropy and information geometry, though without using the label **"Entropic Field Principle."**
+
+
+> # But none has recast the three laws of Newton individually in Entropic terms and then shows how one Entropic statement generalizes Newton's Three Laws of Motion in the unifying way Obidi has formulated them.
+
+> # In his Theory of Entropicity (ToE), John Onimisi Obidi formulates all three of Newton's laws of motion individually in entropic terms and unifies them through a variational principle based on an entropic field. Unlike partial derivations by physicists such as Erik Verlinde or Ariel Caticha, Obidi's Theory of Entropicity (ToE) casts Newton's Three Laws of Motion in the form of entropic persistence, redistribution, and balance as manifestations of trajectories of least entropic resistance. For more details, visit the GitHub Pages (The ToE Canonical Archives).
+
+----
+----
+
+# Scholium 
+
+# The singular statement which John Onimisi Obidi has used to recast all the Three of Newton's Laws of Motion as one Entropic statement from which the individual laws can be extracted
+
+
+In his Theory of Entropicity (ToE), [John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=What+singular+statement+has+Obidi+used+to+recast+all+the+Newton%27s+Three+Laws+of+Motion+as+one+Entropic+statement+from+which+the+individual+laws+can+be+extracted%3F+john+onimisi+obidi) unifies all three of Newton's Laws of Motion under one overarching variational principle—**the Entropic Path Principle (governed mathematically by the Obidi Action)**—which can be summarized in a single statement:
+
+> # "Every physical system evolves along a trajectory of least entropic resistance—maintaining its state of entropic flow unless acted upon by an entropic field gradient, accelerating in proportion to that gradient against its own entropic resistance, and preserving global entropic conservation through equal and opposite entropic rearrangements." [1](https://medium.com/@jonimisiobidi/foundations-of-obidis-theory-of-entropicity-toe-500d7a162eee), [2](https://entropicity.github.io/Theory-of-Entropicity-ToE/docs/The-Theory-of-Entropicity-(ToE)-Living-Review-Letters-Series-Letter-IC-The-Alemoh-Obidi-Correspondence-(AOC)-U1_April-26-2026.pdf), [3](https://entropicity.github.io/Theory-of-Entropicity-ToE/concepts/toe-and-other-entropic-paradigms-from-ted-jacobson-to-erik-verlinde-to-ginestra-bianconi.html)
+
+## How Each Individual Law of Newton's Three Laws of Motion is Extracted from This Single Statement
+
+By isolating specific conditions of the Entropic Field $\(S(x)\)$, each of Newton’s three classical laws emerges as a limiting case: [1](https://medium.com/@jonimisiobidi/a-brief-critical-review-of-john-onimisi-obidis-recent-paper-on-the-conceptual-and-mathematical-22ff55999854), [2](https://medium.com/@jonimisiobidi/foundations-of-obidis-theory-of-entropicity-toe-500d7a162eee)
+
+### 1. Extracting Newton’s First Law (Zero Field Gradient):
+	
+  #### • Condition: 
+  When the local entropic field gradient is zero $\(\nabla S = 0\)$ and external constraints are absent.
+	
+  #### • Result: 
+  A body maintains uniform motion along an entropic geodesic (path of least entropic resistance) because the underlying entropic field is in continuous, conserved flow. [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/concepts/toe-and-other-entropic-paradigms-from-ted-jacobson-to-erik-verlinde-to-ginestra-bianconi.html), [2](https://medium.com/@jonimisiobidi/foundations-of-obidis-theory-of-entropicity-toe-500d7a162eee)
+
+### 2. Extracting Newton’s Second Law (Non-Zero Field Gradient):
+	
+  #### • Condition: 
+  When a spatial or temporal gradient (**"entropic pressure"**) appears in the entropic field $\(\nabla S \neq 0\)$.
+	
+ #### • Result: 
+  The system deviates from its geodesic and accelerates at a rate governed by the rate of entropic redistribution divided by the body's entropic resistance (mass). [1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5673430), [2](https://medium.com/@jonimisiobidi/foundations-of-obidis-theory-of-entropicity-toe-500d7a162eee)
+
+### 3. Extracting Newton’s Third Law (Global Entropic Conservation):
+
+#### • Condition:
+Applying entropic conservation [**the Entropic Noether Principle / Entropic Accounting Principle (EAP)**] across two interacting subsystems.
+	
+  #### • Result: 
+Any entropic redistribution induced in one body requires an equal and opposite entropic rearrangement in the interacting body so that total entropy flow across the manifold remains balanced. [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/docs/The-Theory-of-Entropicity-(ToE)-Living-Review-Letters-Series-Letter-IC-The-Alemoh-Obidi-Correspondence-(AOC)-U1_April-26-2026.pdf), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5673430)
+
+Would you like to:
+
+# * look at the exact mathematical equations Obidi writes for the Obidi Action and Entropic Path Principle, or 
+
+# * see how Obidi extends this same statement to Einstein's Equivalence Principle of General Relativity (GR)?
+
+
+----
+----
+
+# Scholium 
+
+# When a car moves and then stops, the objects inside the car tend to continue with that same speed and motion, and Obidi says it is because of entropy? How?
+
+In Obidi’s Theory of Entropicity (ToE), objects inside a stopping car lurch forward not because of a mysterious mechanical "property" called inertia, but because both the car and the objects inside it are embedded in a continuous, flowing Entropic Field (S(x)).
+
+In Obidi's framework, here is how that works step-by-step:
+
+## 1. Motion Is Entropic Flow, Not a Passive State
+
+In classical Newtonian physics, inertia is treated as a brute fact: objects keep moving simply because nothing stops them. Obidi argues that motion is actually the visible expression of a conserved entropic flow within the underlying entropic field. When the car is cruising at a steady speed, the car, the air inside it, and the passengers/objects have settled into a synchronized entropic geodesic—a path of least entropic resistance where the local entropic gradient is balanced (∇ S = 0).
+
+## 2. Braking Creates a Localized Entropic Gradient on the Car
+
+When the driver hits the brakes, friction between the brake pads, tires, and road introduces a sharp, localized entropic field gradient (an abrupt redistribution of energy and entropy into heat and mechanical stress) directly onto the car's structure. Because the car is physically coupled to the road, its entropic trajectory is forcibly altered, and it decelerates.
+
+## 3. Why Objects Inside Keep Moving ("Entropic Persistence" & the No-Rush Principle)
+
+The loose objects or unbuckled passengers inside the car are not directly coupled to the brakes. According to Obidi's framework, two things happen in that split second:
+
+### • Entropic Persistence: 
+Until a new entropic gradient reaches them (via a seatbelt, the dashboard, or seat friction), the objects remain on their existing path of least entropic resistance—continuing forward at the original velocity to preserve their local entropic flow.
+
+### • Finite Reconfiguration Time (The No-Rush Theorem—NRT): 
+Obidi emphasizes that the entropic field cannot reconfigure instantaneously across separate bodies. Because entropic redistribution takes finite time and requires direct physical or field interaction, the objects inside do not "know" the car has stopped until they collide with a surface that transfers the new entropic gradient to them.
+
+[Note: In standard physics, this effect is fully explained by Newton's First Law and conservation of momentum, which Obidi has reformulated using his Entropic Principles; Obidi's explanation is a novel conceptual reinterpretation and formulation from his radical Theory of Entropicity (ToE).]
+
+Would you like to explore:
+
+# * how Obidi applies this same entropic gradient idea to gravity (such as why objects fall when dropped), or 
+
+# * how it compares to standard conservation of momentum?
+
+
+----
+----
+
+# Scholium 
+
+# Newton's First Law and conservation of momentum have been together also recast and reinterpreted and reformulated by Obidi's Theory of Entropicity (ToE)
+
+
+Yes—in his Theory of Entropicity (ToE), [John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=Newton%27s+First+Law+and+conservation+of+momentum+have+been+also+recast+and+reinterpreted+and+reformulated+by+Obidi++john+onimisi+obidi) treats both Newton’s First Law and the Conservation of Momentum not as independent mechanical rules, but as direct expressions of conserved entropic flow and entropic symmetry. [1](https://medium.com/@jonimisiobidi/john-onimisi-obidis-audacious-contributions-to-the-foundations-of-modern-theoretical-physics-df9c286f2aeb), [2](https://medium.com/@jonimisiobidi/analysis-of-john-onimisi-obidis-theory-of-entropicity-toe-and-david-sigtermans-total-entropic-b8d355b36c1d), [3](https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5673430)
+Specifically, Obidi reformulates them through three interconnected pillars:
+
+## 1. Momentum as Entropic Flux (The OPCEF)
+
+### • Classical View: 
+Momentum (\(p = mv\)) is a mechanical property carried by mass moving through empty space.
+
+### • Obidi's Reformulation: 
+Under what he terms the Obidi Principle of Conservation of Entropic Flux (OPCEF), momentum is recast as the directed flow (or flux) of the underlying entropic field associated with a localized configuration of matter. Because the entropic field itself is continuous and dynamic, an object’s steady motion is the visible manifestation of a conserved entropic current. [1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5673430), [2](https://medium.com/@jonimisiobidi/john-onimisi-obidis-audacious-contributions-to-the-foundations-of-modern-theoretical-physics-df9c286f2aeb), [3](https://www.youtube.com/watch?v=4aRRh7ncgCs&t=506)
+
+## 2. Conservation of Momentum via the Entropic Noether Principle (ENP)
+
+### • Classical View: 
+Emmy Noether proved that conservation of linear momentum arises whenever a system’s equations of motion are symmetric under spatial translation (moving an experiment from one place to another doesn't change the physics). [1](https://en.wikipedia.org/wiki/Noether%27s_theorem), [2](https://www.youtube.com/watch?v=Achh11S1n-A)
+
+### • Obidi's Reformulation: 
+Obidi generalizes this into the **Entropic Noether Principle (ENP).** Instead of tying symmetry to empty geometric space, he ties it to entropy-constrained invariance across the entropic manifold. When a region of the entropic field has uniform entropic density (no spatial gradient, $\(\nabla S = 0\)$), shifting a system within that region incurs no net entropic cost—forcing the total entropic flux (momentum) of the closed system to remain strictly conserved. [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/docs/The-Theory-of-Entropicity-(ToE)-Living-Review-Letters-Series-Letter-IC-The-Alemoh-Obidi-Correspondence-(AOC)-U1_April-26-2026.pdf), [2](https://medium.com/@jonimisiobidi/john-onimisi-obidis-audacious-contributions-to-the-foundations-of-modern-theoretical-physics-df9c286f2aeb), [3](https://medium.com/@jonimisiobidi/analysis-of-john-onimisi-obidis-theory-of-entropicity-toe-and-david-sigtermans-total-entropic-b8d355b36c1d), [4](https://medium.com/@jonimisiobidi/foundations-of-obidis-theory-of-entropicity-toe-conceptual-mathematical-and-physical-pillars-929690e65c55)
+
+## 3. Newton's First Law as an Entropic Geodesic
+
+### • How They Connect: 
+In Obidi's framework, Newton's First Law (inertia) is simply the single-body limit of this conservation law. When no external entropic gradient acts on a body, its conserved entropic flux carries it along an entropic geodesic—the path of least entropic resistance. Any deviation from uniform straight-line motion requires paying an Entropic Cost (an active redistribution of entropy via interaction with another gradient). [1](https://medium.com/@jonimisiobidi/foundations-of-obidis-theory-of-entropicity-toe-conceptual-mathematical-and-physical-pillars-929690e65c55), [2](https://medium.com/@jonimisiobidi/john-onimisi-obidis-audacious-contributions-to-the-foundations-of-modern-theoretical-physics-df9c286f2aeb), [3](https://entropicity.github.io/Theory-of-Entropicity-ToE/ch3-obidi-action.html), [4](https://handwiki.org/wiki/Physics:Newton%27s_Laws_of_Motion_Recast_in_the_Theory_of_Entropicity(ToE))
+
+## Side-by-Side Comparison
+
+### Concept	| Standard Physics Formulation	| Obidi's Entropic Reformulation (ToE)
+
+#### **Momentum $\(p\)$**	
+
+Mass times velocity $\(mv\)$ moving through space.	
+
+**Entropic Flux:** Directed flow of the fundamental entropic field.
+
+#### **Momentum Conservation**	
+
+Result of spatial translation symmetry (**Noether's Theorem**).	
+
+**Entropic Noether Principle (ENP) & OPCEF:** Invariance of entropic flux across uniform regions of the entropic manifold.
+
+#### **Newton's First Law**	
+
+A body maintains constant velocity unless acted on by a net force.	
+
+**Entropic Geodesic Flow:** Following a trajectory of least entropic resistance where net entropic gradient is zero.
+
+
+Would you like to look at 
+
+# * how Obidi extends this Entropic Noether Principle to conservation of energy and angular momentum, or 
+
+# * how he applies Entropic Cost to collisions?
