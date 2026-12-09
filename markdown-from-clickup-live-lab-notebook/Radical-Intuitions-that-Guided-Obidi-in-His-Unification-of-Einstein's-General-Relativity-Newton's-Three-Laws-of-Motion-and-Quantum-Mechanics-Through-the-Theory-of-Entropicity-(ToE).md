@@ -1,6 +1,6 @@
 # Radical Intuitions that Guided Obidi in His Unification of Einstein's General Relativity, Newton's Three Laws of Motion and Quantum Mechanics Through the Theory of Entropicity (ToE)
 
-Radical-Intuitions-that-Guided-Obidi-in-His-Unification-of-Einstein's-General-Relativity-Newton's-Three-Laws-of-Motion-and-Quantum-Mechanics-Through-the-Theory-of-Entropicity-(ToE)
+Radical-Intuitions-that-Guided-Obidi-in-His-Unification-of-Einstein's-General-Relativity-Newton's-Three-Laws-of-Motion-and-Quantum-Mechanics-Through-the-Theory-of-Entropicity-(ToE).md
 
 > # It is interesting to see and understand the logical trajectory of Obidi's thoughts that led him to the formulation of his radical Theory of Entropicity(ToE): If Einstein's gravitational field equations can be derived from entropic considerations as shown by Ted Jacobson, and Newton's Three Laws of Motion can be shown by Erik Verlinde that they are equally entropic in origin, and quantum mechanics is linked to probability which in turn is entropic from the formulations of Shannon and von Neumann,etc., Obidi then concludes that therefore entropy as a fundamental universal field must be what governs all phenomena of nature, hence his formulation of the Theory of Entropicity (ToE).
 
