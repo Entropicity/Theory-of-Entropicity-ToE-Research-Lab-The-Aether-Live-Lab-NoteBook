@@ -254,3 +254,14 @@ Would you like to look at
 # * how Obidi extends this Entropic Noether Principle to conservation of energy and angular momentum, or 
 
 # * how he applies Entropic Cost to collisions?
+
+
+----
+----
+
+# Scholium 
+
+# So, Obidi is saying it is obedience to the second law of thermodynamics (SLoT) via extremization / optimization of entropy?
+
+
+> # In Obidi's Theory of Entropicity (ToE), physical motion is driven by an extremization principle that optimizes entropic flow rather than functioning as a traditional mechanical force [1]. Unlike the classical Second Law of Thermodynamics (SLoT), which views entropy as a statistical measure of disorder, Obidi frames the Entropic Field as a fundamental physical driver of spacetime and motion [1].
