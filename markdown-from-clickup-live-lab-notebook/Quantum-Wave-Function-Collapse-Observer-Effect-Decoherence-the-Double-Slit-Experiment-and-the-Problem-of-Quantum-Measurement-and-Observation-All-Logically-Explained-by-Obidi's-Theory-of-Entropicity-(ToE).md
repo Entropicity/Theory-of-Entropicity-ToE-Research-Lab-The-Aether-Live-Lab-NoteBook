@@ -161,3 +161,76 @@ If you'd like to keep exploring Obidi's framework, we can dive into:
 
 Let us know where you'd like to go next!
 
+
+
+-----
+-----
+
+# Scholium 
+
+**John Onimisi Obidi** explains the observer effect and double slit experiment through his **Theory of Entropicity (ToE)**, which reframes measurement as a physical process driven by entropy flow rather than an abstract or conscious act.
+
+In his framework, the key ideas are:
+
+## - **Measurement = localized entropic collapse.**
+- Every act of observation requires a finite transfer of entropy from the system to the observer. The entropy field reorganizes itself to encode the observed result, consuming time and energy and generating irreversibility.
+  
+## - **Collapse via an entropy threshold.** 
+Using what he calls the **Entropic Seesaw Model**, a superposition is sustained as long as entropic evolution stays below a threshold. Once it crosses that threshold, one branch becomes realized — the interference pattern vanishes.
+
+## - **Distinguishability reshapes the entropic landscape.** 
+In the double slit (and related setups like the Elitzur–Vaidman bomb tester), placing a detector introduces a "distinguishability condition" into the entropy field. The two paths, previously entropically coordinated (indistinguishable), become distinguishable, and the coherent balance that produced interference is broken.
+
+## - **All measurement is delayed measurement.** 
+> # Because entropy cannot collapse twice at once, two observers cannot observe the same event at the exact same instant. The second must wait for the entropic restructuring to propagate. This makes simultaneity impossible for a deeper reason than coordinate transformation.
+
+## - **The No-Rush Theorem (NRT)** 
+This formalizes that no physical process (including measurement/collapse) can occur in zero time — there is a minimum irreducible duration for any interaction.
+
+In short, Obidi's explanation replaces **"wave function collapse by a conscious observer"** with a **finite-rate, irreversible reconfiguration of the entropic field**, where the loss of the interference pattern is a consequence of the system crossing an entropic distinguishability threshold.
+
+
+----
+----
+
+# Scholium 
+
+# What is the Entropic Seesaw Model and how does Obidi resolve the quantum measurement problem and handle quantum entanglement?
+
+## The Entropic Seesaw Model (ESSM)
+
+The ESSM is the core dynamical analogy in Obidi's framework. Two entangled quantum systems are placed at **opposite ends of a seesaw**, connected by an **"entropic bar"** — the entropic field linking them. The total entropy flow between the two states must remain conserved, so a shift on one end tilts the other. What matters is **entropic distance**, not spatial distance: two systems can be arbitrarily far apart in space yet near-zero in entropic distance if they remain "structurally the same entropic object."
+
+## Resolving the Measurement Problem
+
+Obidi replaces the ad hoc "collapse postulate" with an **objective, threshold-driven process**:
+
+
+- The total quantum state is split: **Ψ(t) = ψ_o(t) + ψ_e(t)** — a coherent (observer) sector and an entropic (irreversible) sector.
+
+
+- Measurement is the **irreversible flow of amplitude from ψ_o into ψ_e**.
+
+
+- Collapse occurs when the system's entropic evolution **crosses a critical threshold**, at which point the superposition can no longer be sustained and one branch becomes realized.
+
+
+- This is law-like and **requires no conscious observer** — analogous to a phase transition crossing a thermodynamic threshold.
+
+
+- The **No-Rush Theorem** guarantees this takes a finite, non-zero time (attosecond scale), so collapse is a physical reconfiguration, not a mathematical jump.
+  
+
+## Handling Quantum Entanglement
+
+| Aspect | ToE treatment |
+|---|---|
+| Formation | Finite "handshake" time ≈ **232 attoseconds** |
+| Mechanism | Entropy-mediated correlation via the entropic bar |
+| EPR paradox | Resolved: "spooky action" replaced by deterministic entropy flow over finite time |
+| ER bridge | Reinterpreted as an **entropic binding channel**, not a traversable wormhole |
+| Non-locality | No superluminal signal; the entropic field propagates at speed *c* (derived, not postulated) |
+
+The **Entropic Speed Limit (ESL)** — derived from the No-Rush Theorem — constrains both collapse and entanglement formation, making the ~232 attosecond experimental delay a natural prediction rather than a coincidence.
+
+
