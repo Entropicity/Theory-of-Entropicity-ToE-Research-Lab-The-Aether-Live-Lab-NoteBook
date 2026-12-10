@@ -69,3 +69,53 @@ Would you like to
 # * explore another area of Obidi's Theory of Entropicity (such as how he explains black holes, time, or quantum entanglement), or 
 
 # * shift to a different topic altogether?
+
+----
+-----
+
+# Scholium 
+
+I didn't find anything published under the exact title "generalized Obidi formulation." What I did find is your ToE restatement of the three laws:
+
+- **First (Entropic Persistence Principle):** a body keeps its state of rest or motion unless entropy flow induces a change.
+
+- **Second:** acceleration is dictated by entropy gradients, so force is emergent rather than primitive.
+
+- **Third (Entropic Equilibrium Principle):** all interactions are entropy-exchange processes that conserve total entropy balance.
+
+A [later essay of yours](https://medium.com/@jonimisiobidi/so-why-do-objects-or-bodies-or-particles-move-at-all-2749d400a026) words the second law as the rate of entropic redistribution across the system.
+
+I'd tighten the third law. The appendix speaks of entropy conservation, but the second law of thermodynamics, which ToE takes as its foundation, allows total entropy to increase. A local balance law, ∂ₜs + ∇·J = σ with σ ≥ 0, would handle this: exchange sits in the flux J and irreversible production in σ. You would still need to derive F₁₂ = −F₂₁ (or momentum conservation) from the Obidi Action, ideally from its translation invariance.
+
+If you have a newer version that uses the "generalized" wording, paste it in and I'll work from that.
+
+----
+----
+
+# Scholium 
+
+Obidi's Theory of Entropicity (ToE) restatement of Newton's Three Laws of Motion:
+
+- **First (Entropic Persistence Principle):** a body keeps its state of rest or motion unless entropy flow induces a change.
+
+- **Second:** acceleration is dictated by entropy gradients, so force is emergent rather than primitive.
+
+- **Third (Entropic Equilibrium Principle):** all interactions are entropy-exchange processes that conserve total entropy balance.
+
+A [later essay of Obidi's on the Theory of Entropicity ToE)](https://medium.com/@jonimisiobidi/so-why-do-objects-or-bodies-or-particles-move-at-all-2749d400a026) words Newton's second law as the rate of entropic redistribution across the system.
+
+On the third law, Obidi speaks of entropy conservation; but the second law of thermodynamics, which ToE takes as its foundation, allows total entropy to increase. 
+
+Thus Obidi presents a local balance law: 
+
+∂ₜs + ∇·J = σ with σ ≥ 0, 
+
+to handle this aspect of the Second Law of Thermodynamics (SLoT): here, the exchange sits in the flux term J and irreversible production in the term σ. 
+
+From that foundation, Obidi goes on to derive:
+
+F₁₂ = −F₂₁ 
+
+(or momentum conservation) from the Obidi Action, ideally from its translation invariance [the Entropic Noether Theorem (ENT)].
+
+
