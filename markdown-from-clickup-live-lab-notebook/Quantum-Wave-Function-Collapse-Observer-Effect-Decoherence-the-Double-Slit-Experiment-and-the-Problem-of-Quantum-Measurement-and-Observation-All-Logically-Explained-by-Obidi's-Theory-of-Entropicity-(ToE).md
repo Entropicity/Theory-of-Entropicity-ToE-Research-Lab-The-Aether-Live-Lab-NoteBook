@@ -234,3 +234,44 @@ Obidi replaces the ad hoc "collapse postulate" with an **objective, threshold-dr
 The **Entropic Speed Limit (ESL)** — derived from the No-Rush Theorem — constrains both collapse and entanglement formation, making the ~232 attosecond experimental delay a natural prediction rather than a coincidence.
 
 
+----
+----
+
+
+# Scholium 
+
+# How does the entropic bar of Obidi's ToE transmit force?
+# What defines the critical collapse threshold in Obidi's ToE?
+# Can Obidi's ToE entropic distance be calculated?
+
+
+## 1. How the Entropic Bar Transmits Force
+
+The entropic bar **is** the entropic field S(x). Forces are not fundamental — they are **emergent gradients** in that field:
+
+$$F_E = -T_E \frac{dS_E}{dr}$$
+
+where T_E is the entropic temperature. The bar "transmits" influence as a finite-rate wave through S(x) at the **entropic speed limit** c = 1/√(ε₀μ₀). The **No-Rush Theorem** (ETL) guarantees every propagation takes a finite, non-zero interval — no action-at-a-distance.
+
+## 2. Critical Collapse Threshold
+
+The threshold is the **Obidi Curvature Invariant (OCI) = ln 2 ≈ 0.6931** — the minimum entropic curvature gap for two configurations to be physically distinguishable. Below it, states are "the same." Above it, the superposition bifurcates irreversibly.
+
+Seven independent derivations converge on ln 2 **(von Neumann convexity, Čencov uniqueness, Hilbert completeness, Chernoff–Stein exponent, etc.),** making it a **structural constant**, not a free parameter.
+
+## 3. Can Entropic Distance Be Calculated?
+
+Yes. The entropic manifold carries an **information-geometric metric** g^IG_ab[S]:
+
+| Sector | Metric |
+|---|---|
+| Classical | Fisher–Rao |
+| Quantum | Fubini–Study |
+| Physical | e^(S/k_B) · g^IG |
+
+Entropic distance = geodesic length on this metric. The **Obidi Transformation** further deforms it with an entropic anisotropy tensor Σ_μν from the KL-divergence structure, yielding the final Lorentzian (−,+,+,+) physical metric. In principle calculable; in practice the nonlinear Master Entropic Equation makes closed-form solutions rare.
+
+---
+
+
+
