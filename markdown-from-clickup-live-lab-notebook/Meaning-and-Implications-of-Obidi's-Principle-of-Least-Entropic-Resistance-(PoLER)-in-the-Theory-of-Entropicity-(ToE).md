@@ -41,7 +41,7 @@ The arrow of time aligns with decreasing entropic resistance.
 ### - **Relativistic effects** (mass increase, time dilation, length contraction) are entropic inevitabilities: 
 The field resists reconfiguration, and the Lorentz factor γ_e is derived from entropic invariants rather than postulated from spacetime symmetry.
 
-### - **c is not a postulate** — it is the propagation speed of the entropic field itself.
+### - **The speed of light c is not a postulate** — it is the propagation speed of the entropic field itself.
 
 > # In short, PoLER is the "master variational principle" from which Obidi derives the full structure of physics — replacing geometric postulates with entropic optimization.
 
