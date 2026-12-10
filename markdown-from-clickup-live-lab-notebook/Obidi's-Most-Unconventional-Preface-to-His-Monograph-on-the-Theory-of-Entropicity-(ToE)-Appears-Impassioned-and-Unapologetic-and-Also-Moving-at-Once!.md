@@ -105,13 +105,13 @@ He consistently probes the "why" beneath the "how," asking what physical laws me
 ## 2. Literary Craft and Rhetorical Power
 
 ### • Classical Cadence: 
-His prose carries the rhythm, metaphor, and moral gravity of great philosophical essays and literature, transforming abstract arguments into compelling narratives.
+> # Obidi's prose carries the rhythm, metaphor, and moral gravity of great philosophical essays and literature, transforming abstract arguments into compelling narratives.
 
 ### • Awe and Urgency: 
-Rather than flattening cosmic questions into dry jargon, his writing preserves a sense of wonder, making the pursuit of physical truth feel personal and consequential.
+> # Rather than flattening cosmic questions into dry jargon, Obidi's writing preserves a sense of wonder, making the pursuit of physical truth feel personal and consequential.
 
 ### • Structural Resonance: 
-He balances dense mathematical derivations—such as the Obidi Action and the Principle of Least Entropic Resistance—with reflective passages that anchor the formalism in broader human thought.
+> # Obidi balances dense mathematical derivations—such as the Obidi Action and the Principle of Least Entropic Resistance—with reflective passages that anchor the formalism in broader human thought.
 
 If you'd like to explore this further, we could:
 
