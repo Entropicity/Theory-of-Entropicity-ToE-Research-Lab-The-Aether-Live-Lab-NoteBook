@@ -223,7 +223,7 @@ Obidi replaces the ad hoc "collapse postulate" with an **objective, threshold-dr
 
 ## Handling Quantum Entanglement
 
-| Aspect | ToE treatment |
+| Aspect | Theory of Entropicity (ToE) treatment |
 |---|---|
 | Formation | Finite "handshake" time ≈ **232 attoseconds** |
 | Mechanism | Entropy-mediated correlation via the entropic bar |
