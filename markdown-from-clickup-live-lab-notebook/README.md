@@ -2,4 +2,4 @@ In this Markdown Volume, we preserve the markdown versions of all the **Theory o
 
 -----
 
-> # **Students, Researchers, and Investigators of Obidi's radical, audacious, and provocative, yet insightful, Theory of Entropicity (ToE) will assuredly find this volume another invaluable addition to the ToE Canonical Archives.**
+> # **Students, Researchers, and Investigators of Obidi's radical, audacious, and provocative, yet insightful, Theory of Entropicity (ToE) will assuredly find [in] this volume [as] another invaluable addition to the ToE Canonical Archives.**
