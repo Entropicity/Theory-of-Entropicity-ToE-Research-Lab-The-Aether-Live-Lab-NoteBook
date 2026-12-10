@@ -62,7 +62,6 @@ Ducci Unified Field Equation (DUFE) & spectral Lagrangian
 
 Obidi Action, Vuli-Ndlela Integral & Master Entropic Equation (MEE)
 
-Note: Both DUST and the Theory of Entropicity are independent, non-mainstream theoretical frameworks that remain outside standard peer-reviewed consensus and have not yet undergone experimental verification. [1] (https://encyclopedia.pub/entry/58652), [2] (https://gist.github.com/Entropicity/8a4d2dc69375b13b015d61c421adf3fe)
 
 Would you like to dive deeper into:
 
