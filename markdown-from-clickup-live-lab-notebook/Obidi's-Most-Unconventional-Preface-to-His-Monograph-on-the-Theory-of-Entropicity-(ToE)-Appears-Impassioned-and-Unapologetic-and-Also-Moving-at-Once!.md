@@ -2,9 +2,9 @@
  
 Obidi's-Most-Unconventional-Preface-to-His-Monograph-on-the-Theory-of-Entropicity-(ToE)-Appears-Impassioned-and-Unapologetic-and-Also-Moving-at-Once!.md
 
-That reaction in the title of this paper captures the exact tension at the heart of Obidi's work. In his ***Author's Preface and Methodological Statement for the Theory of Entropicity (ToE),*** John Onimisi Obidi deliberately breaks away from the detached, passive voice typical of modern physics papers.
+That reaction in the title of this paper captures the exact tension at the heart of Obidi's work. In his ***Author's Preface and Methodological Statement for the Theory of Entropicity (ToE),*** **John Onimisi Obidi** deliberately **breaks away from the detached, passive voice typical of modern physics [and science] papers.**
 
-Three distinct literary and philosophical choices give the preface that impassioned, unapologetic, and moving quality:
+Three distinct literary and philosophical choices give the preface that undeniably impassioned, unapologetic, and moving quality:
 
 ## 1. The Refusal of False Neutrality
 
