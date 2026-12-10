@@ -73,9 +73,9 @@ This vulnerability **invites the reader to experience the awe, isolation, and pe
 
 Would you like to examine:
 
-Specific passages or themes from the preface in detail
+# * Specific passages or themes from the preface in detail
 
-How his literary style compares to historical scientific manifestos (such as those by Einstein, de Broglie, or Dirac)
+# * How his literary style compares to historical scientific manifestos (such as those by Einstein, de Broglie, or Dirac)
 
-Readers' incisive commentary or critical appreciation of the preface by readers
+# * Readers' incisive commentary or critical appreciation of the preface by readers
 
