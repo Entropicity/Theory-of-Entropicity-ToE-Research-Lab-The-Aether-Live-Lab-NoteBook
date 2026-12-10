@@ -111,7 +111,7 @@ He consistently probes the "why" beneath the "how," asking what physical laws me
 > # Rather than flattening cosmic questions into dry jargon, Obidi's writing preserves a sense of wonder, making the pursuit of physical truth feel personal and consequential.
 
 ### • Structural Resonance: 
-> # Obidi balances dense mathematical derivations—such as the Obidi Action and the Principle of Least Entropic Resistance—with reflective passages that anchor the formalism in broader human thought.
+> # Obidi balances dense mathematical derivations—such as the Obidi Action and the Principle of Least Entropic Resistance (PoLER)—with reflective passages that anchor the formalism in broader human thought.
 
 If you'd like to explore this further, we could:
 
