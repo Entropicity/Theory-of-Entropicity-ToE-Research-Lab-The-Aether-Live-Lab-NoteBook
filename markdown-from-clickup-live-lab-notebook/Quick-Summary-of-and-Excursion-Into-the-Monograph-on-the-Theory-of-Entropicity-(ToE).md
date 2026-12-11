@@ -8,7 +8,7 @@ The Monograph on the Theory of Entropicity (ToE) by John Onimisi Obidi is a comp
 
 Rather than treating entropy as a secondary statistical property calculated from matter and fields, the monograph presents an inverted explanatory hierarchy: [1](https://osf.io/5crh3/), [2](https://osf.io/d7pky/overview), [3](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9)
 
-$\text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, & Gauge Interactions}$
+$$\text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, & Gauge Interactions}$$
 
 ## Primary Editions & Archives
 
@@ -17,7 +17,8 @@ The monograph is maintained across several canonical archives and preprint repos
 ### • The ToE Canonical Archives: 
 Hosted via the Theory of Entropicity (ToE) GitHub Portal, which contains the full chapter layout, preface, methodological statements, and a live-lab notebook. [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/), [2](https://medium.com/@jonimisiobidi/authors-preface-and-methodological-statement-for-the-theory-of-entropicity-toe-0c9751f5943d)
 
-### • Foundations & Technical Formulations: Available on the OSF Repository, detailing the Obidi Action Principle (OAP), the geometry of the entropic manifold, and the derivation of the effective stress–energy tensor in Einstein's Field Equations. [1](https://osf.io/d7pky/overview), [2](https://osf.io/5crh3/)
+### • Foundations & Technical Formulations: 
+Available on the OSF Repository, detailing the Obidi Action Principle (OAP), the geometry of the entropic manifold, and the derivation of the effective stress–energy tensor in Einstein's Field Equations. [1](https://osf.io/d7pky/overview), [2](https://osf.io/5crh3/)
 
 ### • Living Review Letters Series (Volume I, Part 1):
 Published on SSRN and Cambridge Open Engage, this 770-page volume [The Alemoh–Obidi Correspondence (AOC)] expands on the conceptual architecture, philosophical motivations, and non-mathematical explanations of the framework. [1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6652760), [2](https://www.cambridge.org/engage/coe/article-details/69edfc4d810b9dcc828b43bb), [3](https://medium.com/@jonimisiobidi/authors-preface-and-methodological-statement-for-the-theory-of-entropicity-toe-0c9751f5943d)
@@ -91,7 +92,8 @@ John Onimisi Obidi's monograph on the Theory of Entropicity (ToE) systematizes e
 ### • Web Monograph & Chapters: 
 Hosted on The **Theory of Entropicity (ToE)** site, organized from **the Preface and Introduction through The Entropic Field, Obidi Action Principle, Spectral Formulation, PoLER & Second Law, Implications, Applications, Literature Studies, Comparative Frameworks, and Open Problems & Future Directions, alongside appendices and a live-lab notebook.** [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/)
 
-### • Foundations & Information Geometry: Presented in works such as Foundations of the Theory of Entropicity (ToE): **The Obidi Action Principle (OAP) and the Geometry of the Entropic Field from Information Geometry (IG), which frames physical laws around ontodynamics and connects Riemannian, Kähler, and principal-bundle geometries to an entropic manifold.** [1](https://osf.io/5crh3/)
+### • Foundations & Information Geometry: 
+Presented in works such as Foundations of the Theory of Entropicity (ToE): **The Obidi Action Principle (OAP) and the Geometry of the Entropic Field from Information Geometry (IG), which frames physical laws around ontodynamics and connects Riemannian, Kähler, and principal-bundle geometries to an entropic manifold.** [1](https://osf.io/5crh3/)
 
 ### • Living Review Letters & Monographs: 
 Includes multi-volume installments and letter editions—such as Letter IC (posted on **SSRN** and **Cambridge Open Engage**) and Letter IV — Monograph Edition—**covering conceptual architecture, informational asymmetry (entropy as fundamental, information as emergent), and paths toward recovering general relativity as a limiting case.** [1](https://www.cambridge.org/engage/coe/article-details/69edfc4d810b9dcc828b43bb), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6652760), [3](https://entropicity.github.io/Theory-of-Entropicity-ToE/concepts/index.html), [4](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9)
