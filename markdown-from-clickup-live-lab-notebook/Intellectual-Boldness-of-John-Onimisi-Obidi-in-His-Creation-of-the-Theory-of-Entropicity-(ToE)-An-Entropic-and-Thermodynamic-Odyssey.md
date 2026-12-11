@@ -128,7 +128,7 @@ Authored monographs, preprints, and papers across platforms such as Cambridge Op
 
 ## Engineering Background
 
-• Described on LinkedIn as a Mechanical Engineering Specialist with experience in the oil and energy industry across East and West regions globally, covering areas such as petroleum, gas, conceptual/FEED/detailed engineering design, project engineering and management, and technical/process safety; with training in negotiations and conflict resolution from the Danish Institute. [1](https://ng.linkedin.com/in/john-onimisi-obidi-a2041911)
+• Described on LinkedIn as a Mechanical Engineering Specialist with experience in the oil and energy industry across East and West regions globally, covering areas such as petroleum, gas, conceptual/FEED/detailed engineering design, project engineering and management, and technical/process safety; with training in negotiations and conflict resolution from the Danish Institute for Human Rights. [1](https://ng.linkedin.com/in/john-onimisi-obidi-a2041911)
 
 If you let us know what you want to dive into next—such as:
 
