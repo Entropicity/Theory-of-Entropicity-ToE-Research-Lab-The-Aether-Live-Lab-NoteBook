@@ -14,6 +14,10 @@ $$
 \text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, \& Gauge Interactions}
 $$
 
+$$
+\text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, \amp\ Gauge Interactions}
+$$
+
 
 ## Primary Editions & Archives
 
