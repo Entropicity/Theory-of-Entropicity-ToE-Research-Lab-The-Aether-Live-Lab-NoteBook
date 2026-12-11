@@ -10,13 +10,8 @@ Rather than treating entropy as a secondary statistical property calculated from
 
 
 $$
-\text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, \amp\ Gauge Interactions}
-$$
-
-$$
 \text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, and Gauge Interactions}
 $$
-
 
 
 ## Primary Editions & Archives
