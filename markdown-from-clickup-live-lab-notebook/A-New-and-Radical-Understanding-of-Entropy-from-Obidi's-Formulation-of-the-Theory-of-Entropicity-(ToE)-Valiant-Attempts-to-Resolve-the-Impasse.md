@@ -40,16 +40,16 @@ Based on the above essay/article and other papers published by [John Onimisi Obi
 
 Here's how that compares to major frameworks:
 
-| Framework | Fundamental Entity | Role of Entropy | ToE's Alternative |
+| Framework | Fundamental Entity | Role of Entropy | Obidi's Theory of Entropicity (ToE)'s Alternative Formulation |
 |-----------|--------------------|-----------------|------------------|
-| General Relativity | Spacetime geometry | Secondary | Entropic field generates geometry [2](https://www.cambridge.org/engage/coe/article-details/68ea8b61bc2ac3a0e07a6f2c)[3](https://www.cambridge.org/engage/coe/article-details/6955ae35098cdc781f0f5f36) |
+| General Relativity | Spacetime geometry | Secondary | Entropic field generates geometry and matter [2](https://www.cambridge.org/engage/coe/article-details/68ea8b61bc2ac3a0e07a6f2c)[3](https://www.cambridge.org/engage/coe/article-details/6955ae35098cdc781f0f5f36) |
 | Quantum Mechanics | Wavefunction/amplitudes | Usually informational or thermodynamic | Distinguishability and entropy drive quantum behavior [2](https://www.cambridge.org/engage/coe/article-details/68ea8b61bc2ac3a0e07a6f2c)[4](https://entropicity.github.io/Theory-of-Entropicity-ToE/docs/From-Shannon-Entropy-to-Spacetime-A-Rigorous-Derivation-of-the-Obidi-Action-from-Shannon-Entropy-via-Information-Geometry-in-the-Theory-of-Entropicity-%28ToE%29.pdf) |
 | Statistical Mechanics | Microscopic states | Emergent measure of disorder | Entropy is primary and causal [2](https://www.cambridge.org/engage/coe/article-details/68ea8b61bc2ac3a0e07a6f2c)[3](https://www.cambridge.org/engage/coe/article-details/6955ae35098cdc781f0f5f36) |
 | Information-Theoretic Physics | Information relations | Foundational but often abstract | Entropy becomes a dynamical physical field [2](https://www.cambridge.org/engage/coe/article-details/68ea8b61bc2ac3a0e07a6f2c)[4](https://entropicity.github.io/Theory-of-Entropicity-ToE/docs/From-Shannon-Entropy-to-Spacetime-A-Rigorous-Derivation-of-the-Obidi-Action-from-Shannon-Entropy-via-Information-Geometry-in-the-Theory-of-Entropicity-%28ToE%29.pdf) |
 
-What makes ToE intellectually interesting is not simply that it uses entropy. Many modern approaches already do that. The distinctive claim is that **entropy itself is the substrate of reality**, while geometry, matter, and physical laws are emergent consequences. [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/index.html)[2](https://www.cambridge.org/engage/coe/article-details/68ea8b61bc2ac3a0e07a6f2c)
+> # What makes ToE intellectually interesting is not simply that it uses entropy. Many modern approaches already do that. The distinctive claim of Obidi's Theory of Entropicity (ToE) is that **entropy itself is the substrate of reality**, while geometry, matter, and physical laws are emergent consequences. [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/index.html)[2](https://www.cambridge.org/engage/coe/article-details/68ea8b61bc2ac3a0e07a6f2c)
 
-From a philosophy-of-science perspective, ToE resembles past "inversions" in physics:
+From a philosophy-of-science perspective, the Theory of Entropicity (ToE) resembles past "inversions" in physics:
 
 ### - Einstein replaced force-based gravity with geometry.
 
@@ -201,7 +201,7 @@ A supporter might reply:
 
 The disagreement is then not merely about equations. It's about what the word "entropy" is being asked to mean.
 
-> #:Viewed this way, ToE's ontological inversion is less absurd than it first sounds. It is not asserting that a thermodynamic bookkeeping variable suddenly became God. Rather, it argues that the long historical expansion of entropy's role in physics is evidence that the concept was pointing toward something fundamental all along. [4](https://entropicity.github.io/Theory-of-Entropicity-ToE/index.html)[1](https://www.cambridge.org/engage/coe/article-details/68ea8b61bc2ac3a0e07a6f2c)[3](https://www.cambridge.org/engage/coe/article-details/6955ae35098cdc781f0f5f36)
+> # Viewed this way, ToE's ontological inversion is less absurd than it first sounds. It is not asserting that a thermodynamic bookkeeping variable suddenly became God. Rather, it argues that the long historical expansion of entropy's role in physics is evidence that the concept was pointing toward something fundamental all along. [4](https://entropicity.github.io/Theory-of-Entropicity-ToE/index.html)[1](https://www.cambridge.org/engage/coe/article-details/68ea8b61bc2ac3a0e07a6f2c)[3](https://www.cambridge.org/engage/coe/article-details/6955ae35098cdc781f0f5f36)
 
 Whether that leap is ultimately justified is another question. Historically, physics contains examples where increasingly universal concepts did become foundational. Energy is one example. Symmetry is another. The challenge for ToE is to show that entropy belongs in that category through mathematics and empirical consequences, not just by philosophical and conceptual appeal. [1](https://www.cambridge.org/engage/coe/article-details/68ea8b61bc2ac3a0e07a6f2c)[2](https://entropicity.github.io/Theory-of-Entropicity-ToE/docs/From-Shannon-Entropy-to-Spacetime-A-Rigorous-Derivation-of-the-Obidi-Action-from-Shannon-Entropy-via-Information-Geometry-in-the-Theory-of-Entropicity-%28ToE%29.pdf)
 
