@@ -10,6 +10,11 @@ Rather than treating entropy as a secondary statistical property calculated from
 
 $$\text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, & Gauge Interactions}$$
 
+$$
+\text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, \& Gauge Interactions}
+$$
+
+
 ## Primary Editions & Archives
 
 The monograph is maintained across several canonical archives and preprint repositories, structured into both rigorous mathematical formulations and conceptual expositions: [1](https://medium.com/@jonimisiobidi/authors-preface-and-methodological-statement-for-the-theory-of-entropicity-toe-0c9751f5943d), [2](https://osf.io/5crh3/)
