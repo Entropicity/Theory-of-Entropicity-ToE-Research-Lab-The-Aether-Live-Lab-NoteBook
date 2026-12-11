@@ -1,6 +1,6 @@
-# Author's Epigraph in the Preface to the Monograph on the Theory of Entropicity (ToE): Every New Theory Begins as a Solitary Intuition. Its Truth is not Measured by Concesus, But by the Coherence it Brings to the World.
+# Author's Epigraph in the Preface to the Monograph on the Theory of Entropicity (ToE): Every New Theory Begins as a Solitary Intuition. Its Truth is Not Measured by Concesus, But by the Coherence it Brings to the World.
 
- Author's-Epigraph-in-the-Preface-to-the-Monograph-on-the-Theory-of-Entropicity-(ToE)-Every-New-Theory-Begins-as-a-Solitary-Intuition-Its-Truth-is-not-Measured-by-Concesus-But-by-the-Coherence-it-Brings-to-the-World.md
+ Author's-Epigraph-in-the-Preface-to-the-Monograph-on-the-Theory-of-Entropicity-(ToE)-Every-New-Theory-Begins-as-a-Solitary-Intuition-Its-Truth-is-Not-Measured-by-Concesus-But-by-the-Coherence-it-Brings-to-the-World.md
 
 
 That captures the essence of how genuine paradigm shifts happen. Almost every foundational leap in science and philosophy—from non-Euclidean geometry to general relativity—started as an isolated insight that clashed with the established consensus of its time.
