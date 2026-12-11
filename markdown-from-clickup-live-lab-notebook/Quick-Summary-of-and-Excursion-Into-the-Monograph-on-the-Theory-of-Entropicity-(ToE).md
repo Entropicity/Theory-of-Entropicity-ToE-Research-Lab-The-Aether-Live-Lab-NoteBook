@@ -8,15 +8,15 @@ The Monograph on the Theory of Entropicity (ToE) by John Onimisi Obidi is a comp
 
 Rather than treating entropy as a secondary statistical property calculated from matter and fields, the monograph presents an inverted explanatory hierarchy: [1](https://osf.io/5crh3/), [2](https://osf.io/d7pky/overview), [3](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9)
 
-$$\text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, & Gauge Interactions}$$
-
-$$
-\text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, \& Gauge Interactions}
-$$
 
 $$
 \text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, \amp\ Gauge Interactions}
 $$
+
+$$
+\text{Entropy (Field)} \longrightarrow \text{Information (Geometric Structure)} \longrightarrow \text{Spacetime, Matter, and Gauge Interactions}
+$$
+
 
 
 ## Primary Editions & Archives
