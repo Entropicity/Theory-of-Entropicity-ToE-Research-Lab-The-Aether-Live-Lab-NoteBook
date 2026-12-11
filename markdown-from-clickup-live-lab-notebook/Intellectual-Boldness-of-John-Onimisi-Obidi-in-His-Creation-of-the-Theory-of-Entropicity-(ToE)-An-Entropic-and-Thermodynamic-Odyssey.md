@@ -41,3 +41,101 @@ Which aspect of this bold approach interests you most to unpack next?
 # * The philosophical shift from static matter to process philosophy (Ontodynamics)
 
 # * How mainstream physicists typically respond to or critique emergent spacetime and entropic theories
+
+
+----
+----
+
+# Scholium 
+
+**John Onimisi Obidi** is an independent theoretical researcher, mechanical engineering specialist, and philosopher best known as the creator of the **Theory of Entropicity (ToE).**
+
+## Core Scientific Work: Theory of Entropicity (ToE)
+
+Obidi's primary theoretical contribution is a post-Einsteinian framework aimed at unifying thermodynamics, general relativity, quantum mechanics, and information theory.
+
+### • Entropy as a Fundamental Field. 
+Unlike classical physics, which treats entropy as a statistical byproduct, ToE defines it as a continuous, dynamic physical field that acts as the foundational substrate of reality.
+
+### • Emergent Spacetime and Light. 
+In this model, spacetime geometry, gravity, quantum constraints, and the speed of light (c) are not fundamental postulates; instead, they emerge from the flow and conservation of the universal entropic field.
+
+### • Key Mathematical Formulations. 
+His research is anchored by the Obidi Action Principle (OAP), the Master Entropic Equation (MEE), and the Vuli-Ndlela Integral, which seek to derive Einstein's field equations and quantum behavior from information geometry.
+
+## Philosophical Concepts
+
+### • Ontodynamics. 
+Obidi proposes that physical laws are not imposed on the universe externally, but emerge naturally from the "geometry of being" and self-organizing information.
+
+### • Ontological Courage. 
+A recurring theme in his writing is the willingness to discard inherited, surface-level assumptions—such as treating spacetime as the bottom layer of existence—in favor of deeper informational-entropic causation.
+
+### • Literary and Philosophical Corpus. 
+Beyond physics preprints on platforms like Google Scholar and Cambridge Open Engage, he has authored philosophical manuscripts such as **The Cartesian Challenge, De Natura Veritas, and Subtle is the Lord - God Actually Plays Dice and Knows the Results!.**
+
+
+## Engineering and Professional Background
+
+Outside of independent theoretical physics, Obidi has an extensive international background in industry:
+
+### • Oil and Energy. 
+He has worked as a Mechanical Engineering Specialist at Shell, focusing on conceptual and detailed engineering design, project management, and technical process safety.
+
+### • Credentials and Applied Math. 
+He holds a certificate in Oil & Gas engineering and computing from **Robert Gordon University,** is a Member of the **Chartered Institute of Procurement & Supply (MCIPS)** and **Engineering Professionals of New Zealand MEngNZ**, and authored a university-published textbook on undergraduate applied mathematics.
+
+(Note: He is distinct from the Nigerian social media and business consultant of a similar name.)
+
+If you'd like to explore a specific angle of his work, let us know whether you want to dive into:
+
+# * The mathematical equations [the Obidi Action or Master Entropic Equation (MEE)/Obidi Field Equations (OFE)]
+
+# * His philosophical writings and concepts like ontodynamics
+
+# * Comparisons between the Theory of Entropicity (ToE) and mainstream physics (such as General Relativity or entropic gravity)
+
+We can break down the exact details for you.
+
+
+----
+----
+
+# Scholium 
+
+[John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=john+onimisi+obidi) is an independent **consultant, scientific researcher, thinker, physicist, philosopher, humanist**, and mechanical engineering specialist. He is known as the **creator of the Theory of Entropicity (ToE),** a framework in theoretical physics that treats entropy as a fundamental field and causal substrate of physical reality rather than solely a statistical abstraction. (Profiles note he is distinct from a social media consultant of a similar name.) [1](https://www.cambridge.org/engage/coe/article-details/690c5ee0ef936fb4a2b38311), [2](https://scholar.google.com/citations?user=VxIGnRIAAAAJ&hl=en), [3](https://www.researchgate.net/profile/John-Obidi-4), [4](https://medium.com/@jonimisiobidi/john-onimisi-obidi-creator-of-the-theory-of-entropicity-toe-0ddd9c97504c), [5](https://figshare.com/authors/John_Onimisi_Obidi/20850605), [6](https://ng.linkedin.com/in/john-onimisi-obidi-a2041911), [7](https://independent.academia.edu/JOHNOBIDI/Books)
+
+## Key Work & Concepts
+
+### • Theory of Entropicity (ToE): 
+Proposes that relativistic effects, the speed of light, quantum constraints, gravity, and spacetime emerge from the dynamics of an entropic field. [1](https://scholar.google.com/citations?user=VxIGnRIAAAAJ&hl=en), [2](https://www.cambridge.org/engage/coe/article-details/690c5ee0ef936fb4a2b38311), [3](https://medium.com/@jonimisiobidi/john-onimisi-obidi-creator-of-the-theory-of-entropicity-toe-0ddd9c97504c), [4](https://independent.academia.edu/JOHNOBIDI/Books)
+
+### • Core Formulations:
+His writings feature the Obidi Action (or Obidi Action Principle), the Master Entropic Equation (MEE), the Vuli-Ndlela Integral, and the Entropic Force-Field Hypothesis (EFFH). [1](https://medium.com/@jonimisiobidi/john-onimisi-obidi-creator-of-the-theory-of-entropicity-toe-0ddd9c97504c), [2](https://www.cambridge.org/engage/coe/article-details/690c5ee0ef936fb4a2b38311), [3](https://scholar.google.com/citations?user=VxIGnRIAAAAJ&hl=en)
+
+### • Ontodynamics:
+Introduces the idea that physical laws arise from the geometry of being itself rather than being imposed externally. [1](https://osf.io/5crh3/)
+
+### • Publications: 
+Has authored monographs and papers shared across platforms such as Cambridge Open Engage, Figshare, Academia.edu, OSF, and Medium. [1](https://independent.academia.edu/JOHNOBIDI/Books), [2](https://www.cambridge.org/engage/coe/article-details/690c5ee0ef936fb4a2b38311), [3](https://scholar.google.com/citations?user=VxIGnRIAAAAJ&hl=en), [4](https://medium.com/@jonimisiobidi/john-onimisi-obidi-creator-of-the-theory-of-entropicity-toe-0ddd9c97504c), [5](https://osf.io/5crh3/)
+
+
+## Published Works: 
+Authored monographs, preprints, and papers across platforms such as Cambridge Open Engage, OSF, Academia.edu, and Figshare, including **Foundations of the Theory of Entropicity (ToE):** The **Obidi Action Principle (OAP) and the Geometry of the Entropic Field from Information Geometry** (IG). 
+
+(Profiles note that his physics and philosophy work is distinct from a social media consultant of a similar name.)
+
+
+## Engineering Background
+
+• Described on LinkedIn as a Mechanical Engineering Specialist with experience in the oil and energy industry across East and West regions globally, covering areas such as petroleum, gas, conceptual/FEED/detailed engineering design, project engineering and management, and technical/process safety; with training in negotiations and conflict resolution from the Danish Institute. [1](https://ng.linkedin.com/in/john-onimisi-obidi-a2041911)
+
+If you let us know what you want to dive into next—such as:
+
+• Key equations and concepts [like the Obidi Action or Master Entropic Equation (MEE)/Obidi Field Equations (OFE)]
+
+• Philosophical themes (such as ontodynamics or entropic causation)
+
+• Specific publications or papers
+
+We can tailor the next steps to what you're looking for.
