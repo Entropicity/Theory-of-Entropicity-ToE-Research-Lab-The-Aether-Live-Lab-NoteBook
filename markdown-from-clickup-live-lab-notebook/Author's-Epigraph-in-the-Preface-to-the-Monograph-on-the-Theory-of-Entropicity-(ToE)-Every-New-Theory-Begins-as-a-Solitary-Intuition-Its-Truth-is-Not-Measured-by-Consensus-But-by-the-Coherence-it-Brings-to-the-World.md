@@ -1,6 +1,6 @@
-# Author's Epigraph in the Preface to the Monograph on the Theory of Entropicity (ToE): Every New Theory Begins as a Solitary Intuition. Its Truth is Not Measured by Concesus, But by the Coherence it Brings to the World.
+# Author's Epigraph in the Preface to the Monograph on the Theory of Entropicity (ToE): Every New Theory Begins as a Solitary Intuition. Its Truth is Not Measured by Consensus, But by the Coherence it Brings to the World.
 
- Author's-Epigraph-in-the-Preface-to-the-Monograph-on-the-Theory-of-Entropicity-(ToE)-Every-New-Theory-Begins-as-a-Solitary-Intuition-Its-Truth-is-Not-Measured-by-Concesus-But-by-the-Coherence-it-Brings-to-the-World.md
+ Author's-Epigraph-in-the-Preface-to-the-Monograph-on-the-Theory-of-Entropicity-(ToE)-Every-New-Theory-Begins-as-a-Solitary-Intuition-Its-Truth-is-Not-Measured-by-Consensus-But-by-the-Coherence-it-Brings-to-the-World.md
 
 
 Assuredly, the above memorable quote serves as the opening epigraph to John Onimisi Obidi's **"Author's Preface and Methodological Statement"** in the ***Monograph on the Theory of Entropicity (ToE).*** [1](https://medium.com/@jonimisiobidi/authors-preface-and-methodological-statement-for-the-theory-of-entropicity-toe-0c9751f5943d)
