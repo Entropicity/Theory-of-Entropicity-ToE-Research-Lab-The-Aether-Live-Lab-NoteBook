@@ -69,7 +69,8 @@ Standard physics treats spacetime as the stage and entropy as a statistical bypr
 ### 2. To Establish the Stance of the Architect: 
 Throughout his Preface, Obidi refuses the detached, apologetic tone often expected in conventional academic papers. Having conceived and formalized the framework independently outside traditional institutional corridors, he uses the epigraph to claim the natural authority of the original architect—asserting that a creator is obligated to present the blueprint clearly before asking for permission.
 
-### 3. To Set the Ground Rules for Evaluation: If a reader approaches ToE asking, "Does this match current consensus?" the answer is immediately no. By writing this epigraph, Obidi redirects the reader to ask the only question that advances fundamental physics: "Does this framework resolve existing fractures and bring deeper mathematical and conceptual coherence to nature?"
+### 3. To Set the Ground Rules for Evaluation: 
+If a reader approaches ToE asking, "Does this match current consensus?" the answer is immediately no. By writing this epigraph, Obidi redirects the reader to ask the only question that advances fundamental physics: "Does this framework resolve existing fractures and bring deeper mathematical and conceptual coherence to nature?"
 
 ### 4. To Anchor the Theory for Posterity: 
 Recognizing that paradigm shifts often take decades to gain widespread acceptance, Obidi frames the monograph as a canonical record. 
