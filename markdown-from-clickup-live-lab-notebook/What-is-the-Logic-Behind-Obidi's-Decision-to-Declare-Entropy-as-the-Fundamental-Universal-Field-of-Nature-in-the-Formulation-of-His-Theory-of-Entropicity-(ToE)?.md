@@ -21,7 +21,7 @@ In standard physics, spacetime geometry and particles are treated as primary sta
 
 
 $$
-\text{Entropy} \rightarrow \text{Information} \rightarrow \text{Mass} \rightarrow \text{Motion} \rightarrow \text{Spacetime}
+\text{Entropy} \rightarrow \text{Information} \rightarrow \text{Spacetime} \rightarrow \text{Mass} \rightarrow \text{Motion} 
 $$
 
 
