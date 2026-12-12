@@ -19,9 +19,13 @@ Obidi argues that if no physical system or law can ever violate entropic constra
 #### • Distinguishability before location. 
 In standard physics, spacetime geometry and particles are treated as primary stages, while information and entropy are calculated afterward. Obidi reverses this order: 
 
+
 $$
-Entropy \(\rightarrow \) Information \(\rightarrow \) Mass \(\rightarrow \) Motion \(\rightarrow \) Spacetime
+\text{Entropy} \rightarrow \text{Information} \rightarrow \text{Mass} \rightarrow \text{Motion} \rightarrow \text{Spacetime}
 $$
+
+
+
 . [1](https://www.europub.co.uk/articles/779188), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_on-the-physical-nature-of-the-entropic-activity-7506188468834959360-GP0_), [3](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_on-the-conceptual-and-logically-coherent-activity-7494918524658802688-qEC3)
 
 #### • Points as entropic events. 
