@@ -211,7 +211,7 @@ against NRT-throttled informational reorganization rate
 
 $\(m\mathbf{a}\)$.
 
-### Newton’s Third Law (Action–Reaction: 
+### Newton’s Third Law (Action–Reaction): 
 $`\mathbf{F}_{12} = -\mathbf{F}_{21}`$
 
 
