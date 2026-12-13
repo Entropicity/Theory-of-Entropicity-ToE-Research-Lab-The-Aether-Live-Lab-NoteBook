@@ -20,11 +20,11 @@ A collection of distances forms a manifold, and a manifold inherently possesses 
 
 Once entropy is elevated to a continuous, real field—S(x)—its internal dynamics dictate how change occurs: [1](https://medium.com/@jonimisiobidi/foundations-of-obidis-theory-of-entropicity-toe-conceptual-mathematical-and-physical-pillars-929690e65c55), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_a-comprehensive-introductory-monograph-activity-7492781583230439424-sebx)
 
-#### • The No-Rush Theorem. 
+#### • The No-Rush Theorem (NRT). 
 Redistributing or reorganizing entropy across a field cannot happen instantaneously; every physical interaction requires a finite, non-zero duration. [1](https://encyclopedia.pub/entry/58652), [2](https://medium.com/@jonimisiobidi/an-introduction-to-the-theory-of-entropicity-toe-its-conceptual-foundations-and-far-reaching-3f6a9a8be616)
 
 #### • Time and the speed of light (c). 
-Time emerges as the flux of entropic reconfiguration, while the speed of light (c) is redefined as the maximum rate at which the entropic field can reorganize energy and information. [1](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_a-comprehensive-introductory-monograph-activity-7492781583230439424-sebx), [2](https://medium.com/@jonimisiobidi/what-are-the-conceptual-philosophical-and-mathematical-foundations-of-the-theory-of-entropicity-06771ab1941d)
+**Time** emerges as the flux of entropic reconfiguration, while the **speed of light (c)** is redefined [reformulated] as the maximum rate at which the entropic field can reorganize energy and information [all matter, interactions, observations, and phenomena]. [1](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_a-comprehensive-introductory-monograph-activity-7492781583230439424-sebx), [2](https://medium.com/@jonimisiobidi/what-are-the-conceptual-philosophical-and-mathematical-foundations-of-the-theory-of-entropicity-06771ab1941d)
 
 ### 3. From Resistance to Mass and Gravity
 
