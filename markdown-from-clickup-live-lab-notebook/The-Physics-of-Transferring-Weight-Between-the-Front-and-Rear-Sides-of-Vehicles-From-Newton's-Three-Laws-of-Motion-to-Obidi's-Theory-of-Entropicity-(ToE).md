@@ -8,14 +8,14 @@ The-Physics-of-Transferring-Weight-Between-the-Front-and-Rear-Sides-of-Vehicles-
 
 ## Interpretation and Explanation Using the Principles of Classical Mechanics from Newton's Three Laws of Motion 
 
-Weight transfer happens because a vehicle's Center of Gravity (CoG) sits higher than the road surface, creating a turning torque (moment) around the tires whenever the car accelerates or brakes.
+Weight transfer happens because a vehicle's **Center of Gravity (CoG)** sits higher than the road surface, creating a turning torque (moment) around the tires whenever the car accelerates or brakes.
 
 Even though the car itself does not change its actual mass, the downward force (normal load) pressing each tire onto the ground shifts dynamically depending on the direction of acceleration.
 
 ### 1. The Core Physics: Torque Around the Contact Patch
 
 #### • Where the force acts: 
-The tires push against the ground at road level (z = 0), while the vehicle's mass resists changes in motion at its Center of Gravity—which, for example, on a 2008 Ford Escape sits roughly 60 to 65 cm (about 2 feet) above the pavement.
+The tires push against the ground at road level (z = 0), while the vehicle's mass resists changes in motion at its **Center of Gravity (CoG)**—which, for example, on a 2008 Ford Escape sits roughly 60 to 65 cm (about 2 feet) above the pavement.
 
 #### • Inertia resists movement: 
 According to Newton's First Law, the mass at the Center of Gravity wants to stay at rest when the tires start pushing the bottom of the car. Because the push happens at the ground and the resistance is higher up, the vehicle pitches slightly—just like pushing the bottom of a tall box makes the top lean backward.
