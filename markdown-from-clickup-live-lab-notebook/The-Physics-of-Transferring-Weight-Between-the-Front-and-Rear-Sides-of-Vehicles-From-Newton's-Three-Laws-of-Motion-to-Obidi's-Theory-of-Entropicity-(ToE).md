@@ -15,7 +15,7 @@ Even though the car itself does not change its actual mass, the downward force (
 ### 1. The Core Physics: Torque Around the Contact Patch
 
 #### • Where the force acts: 
-The tires push against the ground at road level (z = 0), while the vehicle's mass resists changes in motion at its Center of Gravity—which on a 2008 Ford Escape sits roughly 60 to 65 cm (about 2 feet) above the pavement.
+The tires push against the ground at road level (z = 0), while the vehicle's mass resists changes in motion at its Center of Gravity—which, for example, on a 2008 Ford Escape sits roughly 60 to 65 cm (about 2 feet) above the pavement.
 
 #### • Inertia resists movement: 
 According to Newton's First Law, the mass at the Center of Gravity wants to stay at rest when the tires start pushing the bottom of the car. Because the push happens at the ground and the resistance is higher up, the vehicle pitches slightly—just like pushing the bottom of a tall box makes the top lean backward.
