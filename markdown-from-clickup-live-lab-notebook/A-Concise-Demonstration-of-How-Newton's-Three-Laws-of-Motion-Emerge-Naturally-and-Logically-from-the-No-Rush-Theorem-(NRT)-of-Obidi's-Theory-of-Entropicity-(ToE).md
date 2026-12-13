@@ -93,7 +93,7 @@ $$
 
 When an external interaction attempts to shift an entropic knot's momentum state $\(\mathbf{p}\)$, the field opposes the change with an entropic impedance (or entropic stiffness)
 
-$\mathcal{Z}_{S}\)$.
+$(\mathcal{Z}_{S}\)$.
 
 Integrating the informational distribution
 
