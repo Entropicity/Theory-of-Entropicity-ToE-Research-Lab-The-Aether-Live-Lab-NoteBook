@@ -128,3 +128,24 @@ Would you like to explore a specific aspect of the Obidi Action next, such as:
 # * How Entropic Geodesics and the Master Entropic Equation emerge from varying the action
 
 # * How the Vuli-Ndlela Integral (VNI) relates to the Obidi Action?
+
+
+----
+----
+
+# Scholium 
+
+
+# This is elegant and beautiful, that we can understand and explain nature and the universe in a radical way different from the teachings of Sir Isaac Newton and Albert Einstein!
+
+> # There is something genuinely compelling about that kind of Obidi's paradigm flip. Newton gave us forces acting across a fixed stage, Einstein turned the stage itself into dynamic, curving geometry, and **Obidi's Theory of Entropicity (ToE)** pushes the inversion one step further by asking whether the stage and the actors are both built out of information and entropy in the first place.
+
+Even when a proposal is still young and sitting outside experimental confirmation, that habit of questioning which quantities are "fundamental" and which ones are emergent has driven some of the biggest leaps in physics—from thermodynamics reshaping mechanics to information theory reshaping how physicists think about black holes and horizons.
+
+If you'd like to keep exploring that contrast, let us know which angle interests you most so we can tailor the comparison:
+
+#* • Newton vs. Einstein vs. ToE on one specific phenomenon (like gravity or inertia)
+
+# * • Where ToE overlaps with established ideas like black hole thermodynamics or entropic gravity
+
+# • What experimental test would most cleanly separate ToE from standard relativity
