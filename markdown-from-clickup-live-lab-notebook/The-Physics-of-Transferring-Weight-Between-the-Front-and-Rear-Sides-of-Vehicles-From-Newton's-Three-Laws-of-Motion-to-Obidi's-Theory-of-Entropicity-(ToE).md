@@ -3,6 +3,9 @@
 The-Physics-of-Transferring-Weight-to-the-Front-of-a-Vehicle-While-Backing-Up-and-Then-Transferring-the-Weight-to-the-Rear-of-the-Vehicle-While-Driving-Forward-Principles-of-Physics-From-Newton's-Three-Laws-of-Motion-to-Obidi's-Theory-of-Entropicity-(ToE).md
 
 
+The-Physics-of-Transferring-Weight-Between-the-Front-and-Rear-Sides-of-Vehicles-From-Newton's-Three-Laws-of-Motion-to-Obidi's-Theory-of-Entropicity-(ToE).md
+
+
 ## Interpretation and Explanation Using the Principles of Classical Mechanics from Newton's Three Laws of Motion 
 
 Weight transfer happens because a vehicle's Center of Gravity (CoG) sits higher than the road surface, creating a turning torque (moment) around the tires whenever the car accelerates or brakes.
