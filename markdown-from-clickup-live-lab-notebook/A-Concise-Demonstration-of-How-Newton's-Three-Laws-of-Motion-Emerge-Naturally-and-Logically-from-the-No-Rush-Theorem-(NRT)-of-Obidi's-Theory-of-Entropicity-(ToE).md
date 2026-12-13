@@ -161,12 +161,12 @@ $$
 
 • Rest
 
-$\(\mathbf{v} = 0\)$ 
+$(\mathbf{v} = 0\)$ 
 
 and constant velocity 
 
 $$
-\mathbf{v} = \text{const}\)
+\(mathbf{v} = \text{const}\)
 $$
 
 are simply stationary states of entropic flow requiring zero additional entropic reconfiguration cost.
