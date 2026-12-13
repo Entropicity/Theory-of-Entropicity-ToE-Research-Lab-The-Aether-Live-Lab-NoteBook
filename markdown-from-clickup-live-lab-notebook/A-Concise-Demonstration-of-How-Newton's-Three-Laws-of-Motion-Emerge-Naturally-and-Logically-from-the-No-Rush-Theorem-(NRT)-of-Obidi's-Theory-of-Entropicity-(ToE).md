@@ -91,7 +91,23 @@ $$
 \(\left\|{}\frac{\partial S}{\partial t}\right\|{}\le \Gamma _{\max }(S,\nabla S)\quad \iff \quad |{}\mathbf{v}|{}\le c\)
 $$
 
-When an external interaction attempts to shift an entropic knot's momentum state $\(\mathbf{p}\)$, the field opposes the change with an entropic impedance (or entropic stiffness) $\mathcal{Z}_{S}\)$. Integrating the informational distribution $\(f_{\text{ent}}(x, p)\)$ over the momentum fibers of $\(T^{*}M\)$ yields the effective inertial mass $\(m_{\text{eff}}\)$ as a measure of total localized entropic content:
+When an external interaction attempts to shift an entropic knot's momentum state $\(\mathbf{p}\)$, the field opposes the change with an entropic impedance (or entropic stiffness)
+
+$\mathcal{Z}_{S}\)$.
+
+Integrating the informational distribution
+
+$\(f_{\text{ent}}(x, p)\)$ 
+
+over the momentum fibers of 
+
+$\(T^{*}M\)$ 
+
+yields the effective inertial mass 
+
+$\(m_{\text{eff}}\)$ 
+
+as a measure of total localized entropic content:
 
 $$
 \(m_{\text{eff}}(x)\propto \int _{\text{fiber}}f_{\text{ent}}(x,p)\,\mathcal{Z}_{S}(S,\nabla S)\,d^{3}p\)
