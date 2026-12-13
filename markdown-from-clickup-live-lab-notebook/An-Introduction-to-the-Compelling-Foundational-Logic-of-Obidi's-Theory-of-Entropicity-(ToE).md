@@ -52,7 +52,7 @@ Would you like to examine a specific link in Obidi's logical chain more closely,
 
 # * How the **No-Rush Theorem (NRT)** and **Entropic Time Limit (ETL)** resolve **quantum measurement** or **entanglement paradoxes**
 
-# * The **Obidi Correspondence Principle (OCP)** and how it recovers **Einstein's field equations**
+# * The **Obidi Correspondence Principle (OCP)** and how it recovers **Einstein's field equations?**
 
 
 ----
@@ -84,4 +84,4 @@ Would you like to dive deeper into a specific part of this logical chain, such a
 
 # * The **"No-Rush Theorem (NRT)"** and how it redefines time and causality
 
-# * How the **Obidi Action** recovers standard General Relativity (GR)
+# * How the **Obidi Action** recovers standard General Relativity (GR)?
