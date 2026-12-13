@@ -166,12 +166,12 @@ $(\mathbf{v} = 0\)$
 and constant velocity 
 
 $$
-\(mathbf{v} = \text{const}\)
+(\mathbf{v} = \text{const}\)
 $$
 
 are simply stationary states of entropic flow requiring zero additional entropic reconfiguration cost.
 
-### Newton’s Second Law $\(\mathbf{F} = m\mathbf{a}\)$
+### Newton’s Second Law $(\mathbf{F} = m\mathbf{a}\)$
 
 #### • Classical Statement:
 The acceleration of a body is directly proportional to the net force acting on it and inversely proportional to its mass.
