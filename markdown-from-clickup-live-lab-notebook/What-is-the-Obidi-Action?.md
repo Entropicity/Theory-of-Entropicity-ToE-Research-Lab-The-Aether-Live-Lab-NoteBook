@@ -164,7 +164,7 @@ $$
 The kinetic term vanishes, $\Sigma_{\mu\nu}\to-\tfrac12 g_{\mu\nu}V_{\text{dist}}$, and the field equations become
 
 $$
-G_{\mu\nu}+\frac{\Lambda_{\text{eff}}}{2\alpha}\g_{\mu\nu}=0
+G_{\mu\nu}+\frac{\Lambda_{\text{eff}}}{2\alpha}g_{\mu\nu}=0
 $$
 
 This is the vacuum Einstein equation with an effective cosmological constant 
