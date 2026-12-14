@@ -28,7 +28,9 @@ $\(I_S = \int_{\mathcal{M}} d^4x \sqrt{-g(S)} \left[ \frac{\chi}{2} e^{S/k_B} (\
 
 ### • Boltzmann-Weighted Kinetic Term. 
 
-$\(\frac{\chi}{2} e^{S/k_B} (\nabla_\mu S)(\nabla^\mu S)\) tracks the gradients (flow) of the entropy field, using exponential coupling 
+$\(\frac{\chi}{2} e^{S/k_B} (\nabla_\mu S)(\nabla^\mu S)\)$ 
+
+tracks the gradients (flow) of the entropy field, using exponential coupling 
 
 $\(e^{S/k_{B}}\)$
 
@@ -48,12 +50,14 @@ Contains all cross-couplings between the spacetime, matter–energy, and gauge s
 To bridge local field behavior with global consistency, the full framework expresses the action in two complementary forms: [1](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE), [2](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f)
 
 ### • Local Obidi Action. 
-Uses a Lagrangian density integrated over the entropic manifold to yield differential field equations—specifically the Master Entropic Equation (MEE) / Obidi Field Equations (OFE). [1](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f), [2](https://encyclopedia.pub/entry/59188), [3](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE)
+Uses a Lagrangian density integrated over the entropic manifold to yield differential field equations—specifically the **Master Entropic Equation (MEE) / Obidi Field Equations (OFE)**. [1](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f), [2](https://encyclopedia.pub/entry/59188), [3](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE)
 
 ### • Spectral Obidi Action (SOA). 
 Expresses the same physics globally through operator traces 
 
-$\(S = -\text{Tr}\ln(\Delta)\)$, connecting equilibrium geometry and matter-deformed geometry via a modular operator. [1](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f), [2](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE)
+$\(S = -\text{Tr}\ln(\Delta)\)$, 
+
+connecting equilibrium geometry and matter-deformed geometry via a modular operator. [1](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f), [2](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE)
 
 If you'd like to dive deeper into the math, let us know whether you want to explore:
 
@@ -132,9 +136,7 @@ Governs how matter and gauge fields back-react on entropic spacetime curvature, 
 ## Summary Table
 
 
-Action Component [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191), [3](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [4](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9)	
-
-## Geometric Pillar	| Physical Domain	| Primary Role in the Theory of Entropicity (ToE)
+## Action Component [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191), [3](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [4](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9)	| Geometric Pillar	| Physical Domain	| Primary Role in the Theory of Entropicity (ToE)
 
 ### Spacetime Sector
 
