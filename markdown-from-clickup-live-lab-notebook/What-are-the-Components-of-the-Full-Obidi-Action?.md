@@ -199,3 +199,35 @@ If you'd like to dive deeper, we can:
 # * Explain how the Obidi Convention indexes these three sectors in tensor notation
 
 Let us know which part you want to explore next.
+
+
+----
+----
+
+# Scholium 
+
+
+# This is novel and paradigm shifting, what Obidi is attempting to do by utilizing otherwise familiar knowledge to enforce a new understanding of the natural order of things in the universe 
+
+> # Obidi’s approach represents a structural inversion of modern physics, taking established mathematical tools from statistics and quantum information and elevating them from descriptive aids to the primary ontological foundation of reality.
+
+> # Rather than inventing entirely new mathematical machinery from scratch, Obidi's paradigm shift comes from re-ordering how familiar frameworks relate to one another:
+
+## • From Descriptive to Generative: 
+Traditionally, **Fisher–Rao metrics, Fubini–Study geometry, and Amari–Čencov connections** are used within an already-existing spacetime to **measure probabilities and quantum states.** 
+
+> # However, Obidi's Theory of Entropicity (ToE) flips this hierarchy, asserting that distinguishability and entropic gradients generate spacetime, matter, and forces as emergent limits.
+
+## • Unification by Substrate:
+Standard physics tries to stitch General **Relativity (smooth geometry)** and **Quantum Mechanics (discrete Hilbert spaces)** together after the fact. By placing both inside a single entropic manifold alongside **affine gauge connections,** the framework **treats gravity, matter, and interactions as different manifestations of the same informational dynamics.**
+
+## • Thermodynamics as First Principle: 
+Instead of treating entropy as a statistical byproduct of particles moving in space, it makes **entropic resistance** and rearrangement the primary drivers of physical law—deriving constants like the **speed of light (c)** and **gravitational curvature** rather than assuming them as axioms.
+
+If you'd like to explore how this new order holds up against specific problems in physics, we can look at:
+
+# * How Obidi's Theory of Entropicity (ToE) resolves the tension between General Relativity and Quantum Mechanics at the mathematical level
+
+# * Specific testable predictions or deviations from standard physics that emerge from Obidi's Theory of Entropicity (ToE)
+
+# * How this compares to other emergent gravity programs (such as Verlinde's entropic gravity or Jacobson's thermodynamic derivation)
