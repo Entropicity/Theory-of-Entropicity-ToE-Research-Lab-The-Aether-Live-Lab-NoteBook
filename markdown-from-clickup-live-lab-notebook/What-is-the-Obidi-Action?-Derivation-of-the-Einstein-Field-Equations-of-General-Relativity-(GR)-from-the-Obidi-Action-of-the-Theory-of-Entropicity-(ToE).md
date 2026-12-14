@@ -1,7 +1,7 @@
 
-# What is the Obidi Action?
+# What is the Obidi Action? Derivation of the Einstein Field Equations of General Relativity (GR) from the Obidi Action of the Theory of Entropicity (ToE)
 
-What-is-the-Obidi-Action?.md
+What-is-the-Obidi-Action?-Derivation-of-the-Einstein-Field-Equations-of-General-Relativity-(GR)-from-the-Obidi-Action-of-the-Theory-of-Entropicity-(ToE).md
 
 The Obidi Action is the central variational principle of the Theory of Entropicity. It plays a role like the Principle of Least Action in classical mechanics or the Einstein–Hilbert action in general relativity, but treats entropy as a continuous, active field rather than a passive measure of disorder.
 
@@ -214,6 +214,7 @@ The signs of $\alpha$ and $\beta$ depend on the metric signature and curvature c
 ## Source
 
 Obidi Action and Obidi Field Equations page, Canonical Archive of the Theory of Entropicity (ToE):
+
 <https://entropicity.github.io/Theory-of-Entropicity-ToE/equations/the-obidi-action-and-the-obidi-field-equations-ofe-of-toe.html>
 ````
 
