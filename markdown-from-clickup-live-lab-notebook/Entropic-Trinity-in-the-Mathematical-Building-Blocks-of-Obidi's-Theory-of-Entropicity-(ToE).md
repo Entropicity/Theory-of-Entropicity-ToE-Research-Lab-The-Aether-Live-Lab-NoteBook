@@ -14,7 +14,8 @@ Information geometry on its own provides metrics and connections without laws of
 ### • Emergent Spacetime and Gravity: 
 Varying the action produces the Master Entropic Equation (MEE)/Obidi Field Equations (OFE) and entropic geodesics, treating spacetime curvature and gravity as emergent properties of entropic gradients rather than primary postulates. [1](https://osf.io/6utnh/overview), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191)
 
-### • Trajectories of Least Entropic Resistance: It reimagines least action in entropic terms, framing physical evolution along paths governed by entropic curvature and gradients. [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/ch3-obidi-action.html), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191)
+### • Trajectories of Least Entropic Resistance (PoLER): 
+It reimagines least action in entropic terms, framing physical evolution along paths governed by entropic curvature and gradients (**PoLER**). [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/ch3-obidi-action.html), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191)
 
 ## Key Mathematical Building Blocks
 
