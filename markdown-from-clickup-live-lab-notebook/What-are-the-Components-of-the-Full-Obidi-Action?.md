@@ -177,7 +177,7 @@ Links geometry, matter, and forces under entropic symmetry.
 
 ### Comprehensive Summary Table on the Full/Total Components of the Full/Total Obidi Action of the Theory of Entropicity (ToE)
 
-| Action Component | Geometric Pillar | Physical Domain | Primary Role in ToE |
+| Action Component | Geometric Pillar | Physical Domain | Primary Role in Obidi's Theory of Entropicity (ToE) |
 | :--- | :--- | :--- | :--- |
 | **Spacetime Sector** | Fisher–Rao Metric | Gravity & Spacetime | Encodes classical distinguishability and gravitational curvature. |
 | **Matter Sector** | Fubini–Study Metric | Quantum Matter & Energy | Encodes quantum state distinguishability and scalar field potentials. |
