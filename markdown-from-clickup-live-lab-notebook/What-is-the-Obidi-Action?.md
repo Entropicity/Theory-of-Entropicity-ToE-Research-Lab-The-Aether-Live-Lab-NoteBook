@@ -184,7 +184,7 @@ In this limit the entropic degrees of freedom are frozen or coarse-grained into 
 Compare with the generic scalar–tensor form
 
 $$
-S=\int d^4x\sqrt{-g}\Big(F(E)\R - Z(E)\g^{\mu\nu}\nabla_\mu E\nabla_\nu E - U(E)\Big)
+S=\int d^4x\sqrt{-g}\Big(F(E)R - Z(E)g^{\mu\nu}\nabla_\mu E\nabla_\nu E - U(E)\Big)
 $$
 
 The full Obidi Action corresponds to
