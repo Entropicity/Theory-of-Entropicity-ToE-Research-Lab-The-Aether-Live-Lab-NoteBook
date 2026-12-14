@@ -24,7 +24,6 @@ On gists, the Entropicity account currently shows 173 gists. The page I checked 
 # Scholium
 
 
-
 # The Full Obidi Action: Local and Spectral Formulation
 
 **Theory of Entropicity (ToE)**
@@ -34,6 +33,7 @@ On gists, the Entropicity account currently shows 173 gists. The page I checked 
 The full Obidi Action is the sum of two complementary pieces:
 
 - the **Local Obidi Action (LOA)**, which governs pointwise, differential entropic dynamics and its coupling to the metric;
+  
 - the **Spectral Obidi Action (SOA)**, which governs global, nonlocal, informational structure through entropic distinguishability and spectral invariants.
 
 ---
@@ -43,7 +43,7 @@ The full Obidi Action is the sum of two complementary pieces:
 | Symbol | Meaning |
 |---|---|
 | $E(x)$ | Entropy field (a fundamental scalar field) |
-| $g_{\mu\nu}$, $g=\det g_{\mu\nu}$ | Spacetime metric and its determinant |
+| $g_{\mu\nu}$ $g=\det g_{\mu\nu}$ | Spacetime metric and its determinant |
 | $\mathcal{M}$ | Spacetime manifold |
 | $R[g]$ | Ricci scalar of $g_{\mu\nu}$ |
 | $\alpha$ | Strength of the geometric (Hilbert-like) term |
@@ -59,7 +59,7 @@ The full Obidi Action is the sum of two complementary pieces:
 ## 2. The Local Obidi Action (LOA)
 
 $$
-S_{\text{LOA}}[E,g_{\mu\nu}] = \int_{\mathcal{M}} d^4x\,\sqrt{-g}\,\Big(\alpha\,R[g] + \beta\,g^{\mu\nu}\nabla_\mu E\,\nabla_\nu E - U_{\text{loc}}(E)\Big)
+S_{\text{LOA}}[E,g_{\mu\nu}] = \int_{\mathcal{M}} d^4x\ \sqrt{-g}\ \Big(\alpha\,R[g] + \beta\ g^{\mu\nu}\nabla_\mu E\ \nabla_\nu E - U_{\text{loc}}(E)\Big)
 $$
 
 The LOA is a scalar–tensor-type action in which the scalar field is the entropy field itself.
