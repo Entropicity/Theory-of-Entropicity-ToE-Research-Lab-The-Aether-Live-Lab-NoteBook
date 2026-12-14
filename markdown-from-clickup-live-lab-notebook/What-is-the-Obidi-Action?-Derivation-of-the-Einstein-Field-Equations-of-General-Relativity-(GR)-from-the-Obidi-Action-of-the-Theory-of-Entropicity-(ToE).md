@@ -373,6 +373,38 @@ So, **the Obidi Field Equations (OFE) are mathematically consistent if and only 
 
 The **MEE** is the **integrability condition** of the **OFE**, and **the two equations are not independent**.
 
+
+### **Why two independent variations give two interdependent equations in ToE.** 
+
+The fields $E$ and $g^{\mu\nu}$ are independent *variables*: $\delta E$ and $\delta g^{\mu\nu}$ may be chosen separately, so stationarity yields one equation for each (**MEE** and **OFE**). 
+
+**The equations (MEE and OFE) themselves are interdependent for two reasons**. 
+
+First, they are coupled: $\Box E$ contains the metric, and 
+
+$T^{(E)}_{\mu\nu}$ contains $E$. 
+
+Second, the action is **diffeomorphism-invariant**, so **Noether's second theorem gives the off-shell identity**
+
+$$
+2\nabla^\mu\mathcal{E}_{\mu\nu}=-\mathcal{E}_E\\nabla_\nu E
+$$
+
+where 
+
+$$
+\mathcal{E}_{\mu\nu}=\alpha G_{\mu\nu}-T^{(E)}_{\mu\nu}
+$$ 
+
+
+and 
+
+$\mathcal{E}_E$ is the **MEE**.
+
+Hence the divergence of the **OFE** is fixed by the **MEE**: the **11 component equations are related by 4 identities**; and wherever $\nabla E\neq 0$, the OFE imply the MEE. 
+
+Where $\nabla E=0$, the identity is empty, and hence the **MEE** must be imposed separately.
+
 ---
 
 ## Step 4. The uniform-entropy limit gives the vacuum Einstein field equation
