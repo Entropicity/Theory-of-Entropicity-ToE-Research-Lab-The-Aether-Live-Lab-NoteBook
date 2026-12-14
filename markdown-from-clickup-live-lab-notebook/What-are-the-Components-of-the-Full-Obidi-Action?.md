@@ -3,20 +3,20 @@
 What-are-the-Components-of-the-Full-Obidi-Action?.md
 
 
-In John Onimisi Obidi’s Theory of Entropicity (ToE), the full Obidi Action is built from three core information-geometric sectors (the Entropic Trinity), an interaction coupling term, and a dual local/spectral formulation that govern how the fundamental entropy field S evolves. [1](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
+> # In John Onimisi Obidi’s Theory of Entropicity (ToE), the full Obidi Action is built from three core information-geometric sectors (the Entropic Trinity), an interaction coupling term, and a dual local/spectral formulation that govern how the fundamental entropy field S evolves. [1](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
 
 ## 1. The Three Core Sectors (The Entropic Trinity)
 
-The full Obidi Action Principle (OAP) unifies three geometric structures into a single diffeomorphism-invariant scalar functional: [1](https://johnobidi.substack.com/p/obidis-intellectual-coup-detat-in), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
+The full **Obidi Action Principle (OAP)** unifies three geometric structures into a single diffeomorphism-invariant scalar functional: [1](https://johnobidi.substack.com/p/obidis-intellectual-coup-detat-in), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
 
 ### • The Spacetime Sector (Fisher–Rao Metric). 
-Represents classical statistical distinguishability and forms the emergent spacetime geometry (subsuming the Einstein–Hilbert action as a near-equilibrium limit). [1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6857821), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
+Represents **classical statistical distinguishability** and forms the emergent spacetime geometry (subsuming the **Einstein–Hilbert** action as a near-equilibrium limit). [1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6857821), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
 
 ### • The Matter–Energy Sector (Fubini–Study Metric). 
-Represents quantum state distinguishability and contributes internal curvature contracted with the spacetime metric to generate matter and energy dynamics. [1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6857821), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
+Represents **quantum state distinguishability** and contributes **internal curvature contracted** with the spacetime metric to generate matter and energy dynamics. [1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6857821), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
 
 ### • The Gauge Sector (Amari–Čencov α-Connections).
-Governs affine geometric asymmetry, information topology, and thermodynamic irreversibility (the arrow of time) to generate gauge interactions. [1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6857821), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [3](https://johnobidi.substack.com/p/obidis-intellectual-coup-detat-in)
+Governs **affine geometric asymmetry,** **information topology,** and **thermodynamic irreversibility** (the **arrow of time**) to **generate gauge interactions.** [1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6857821), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [3](https://johnobidi.substack.com/p/obidis-intellectual-coup-detat-in)
 
 ## 2. Dynamical & Interaction Terms
 
@@ -47,7 +47,7 @@ Contains all cross-couplings between the spacetime, matter–energy, and gauge s
 
 ## 3. Dual Formulations (Local vs. Spectral)
 
-To bridge local field behavior with global consistency, the full framework expresses the action in two complementary forms: [1](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE), [2](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f)
+To bridge **local field behavior** with global consistency, the full framework expresses the action in two complementary forms: [1](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE), [2](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f)
 
 ### • Local Obidi Action. 
 Uses a Lagrangian density integrated over the entropic manifold to yield differential field equations—specifically the **Master Entropic Equation (MEE) / Obidi Field Equations (OFE)**. [1](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f), [2](https://encyclopedia.pub/entry/59188), [3](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE)
@@ -57,7 +57,7 @@ Expresses the same physics globally through operator traces
 
 $\(S = -\text{Tr}\ln(\Delta)\)$, 
 
-connecting equilibrium geometry and matter-deformed geometry via a modular operator. [1](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f), [2](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE)
+**connecting equilibrium geometry** and **matter-deformed geometry via a modular operator.** [1](https://medium.com/@jonimisiobidi/foundation-of-the-theory-of-entropicity-toe-and-the-obidi-action-07069d54414f), [2](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE)
 
 If you'd like to dive deeper into the math, let us know whether you want to explore:
 
@@ -73,9 +73,9 @@ If you'd like to dive deeper into the math, let us know whether you want to expl
 
 # Scholium 
 
-In John Onimisi Obidi’s Theory of Entropicity (ToE), the full Obidi Action (governed by the Obidi Action Principle, or OAP) is a unified, diffeomorphism-invariant variational functional built from the Entropic Trinity and an interaction term. [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
+> # In John Onimisi Obidi’s Theory of Entropicity (ToE), the full Obidi Action (governed by the Obidi Action Principle, or OAP) is a unified, diffeomorphism-invariant variational functional built from the Entropic Trinity and an interaction term. [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
 
-Rather than treating spacetime, matter, and forces as separate primitives, the full action unifies them into a single entropic manifold: [1](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
+> # Rather than treating spacetime, matter, and forces as separate primitives, the full action unifies them into a single entropic manifold: [1](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE), [2](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c)
 
 $(S_{\text{Obidi}}=S_{\text{Spacetime}}+S_{\text{Matter–Energy}}+S_{\text{Gauge}}+S_{\text{Interaction}}\)$
 
@@ -86,38 +86,42 @@ Constructed from the Fisher–Rao metric
 
 $(g_{\mu \nu }\)$, 
 
-which measures classical statistical distinguishability across the entropic manifold. [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191)
+which **measures classical statistical distinguishability across the entropic manifold.** [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191)
 
 ### • Physical Role. 
-Replaces the standard Einstein–Hilbert metric of General Relativity. It encodes the curvature of the entropic field 
+Replaces the standard **Einstein–Hilbert** metric of **General Relativity**. It encodes the **curvature of the entropic field** 
 
 $(R_{\text{IG}}[S]\)$ 
 
-and is weighted by an entropic gravitational constant 
+and is **weighted by an entropic gravitational constant** 
 
-$(\kappa _{E}\)$ or λ and Boltzmann-scaled field terms. [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://encyclopedia.pub/entry/59188), [3](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9)
+$(\kappa _{E}\)$ or λ 
+
+and **Boltzmann-scaled field terms.** [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://encyclopedia.pub/entry/59188), [3](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9)
 
 ### • Emergent Phenomena. 
-Generates macroscopic spacetime geometry, gravity, and inertial motion via entropy gradients. [1](https://medium.com/@jonimisiobidi/the-role-of-the-obidi-action-in-the-theory-of-entropicity-toe-c8aa0d8d66d1), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [3](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9)
+**Generates macroscopic spacetime geometry, gravity, and inertial motion via entropy gradients**. [1](https://medium.com/@jonimisiobidi/the-role-of-the-obidi-action-in-the-theory-of-entropicity-toe-c8aa0d8d66d1), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [3](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9)
 
 ## 2. The Matter–Energy Sector (Fubini–Study Geometry)
 
 ### • Mathematical Foundation. 
-Built using the Fubini–Study metric, which governs quantum state distinguishability in projective Hilbert space. [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191)
+Built using the **Fubini–Study metric,** which **governs quantum state distinguishability in projective Hilbert space.** [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191)
 
 ### • Physical Role. 
-Contributes scalar invariants formed by contracting internal quantum curvature with the spacetime metric (scaled by a coupling constant). It also houses the kinetic and potential dynamics of the scalar entropy field S(Λ). [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [3](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9)
+**Contributes scalar invariants** formed by contracting **internal quantum curvature** with the **spacetime metric (scaled by a coupling constant)**. 
+
+**It also houses the kinetic and potential dynamics of the scalar entropy field S(Λ).** [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH), [3](https://johnobidi.substack.com/p/authors-preface-and-methodological-ef9)
 
 ### • Emergent Phenomena. 
-Gives rise to quantum states, matter fields, and **localized excitations of the entropy field** (referred to as **entropions**). [1](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH)
+**Gives rise to quantum states, matter fields**, and **localized excitations of the entropy field** (referred to as **entropions**). [1](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE), [2](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_mathematical-methods-of-obidis-theory-activity-7512092738625019904-x8HH)
 
 ## 3. The Gauge / Force Sector (Amari–Čencov α-Connections)
 
 ### • Mathematical Foundation. 
-Constructed from Amari–Čencov α-connections, which define dual affine connections on statistical and information manifolds. [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191)
+**Constructed from Amari–Čencov α-connections,** which define **dual affine connections** on **statistical and information manifolds**. [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191)
 
 ### • Physical Role. 
-Replaces standard **Yang–Mills gauge connections**. The parameter α captures the asymmetry and duality between different modes of informational and entropic transport. [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191)
+Replaces standard **Yang–Mills gauge connections**. The **parameter α captures the asymmetry and duality between different modes of informational and entropic transport.** [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191)
 
 ### • Emergent Phenomena. 
 Generates fundamental gauge interactions (forces) and dictates how information and entropy flow across changing reference frames. [1](https://medium.com/@jonimisiobidi/foundations-of-the-theory-of-entropicity-toe-the-obidi-action-principle-oap-and-the-geometry-ec60f4f4b15c), [2](https://www.researchgate.net/publication/404911185_The_Foundational_Philosophy_Behind_John_Onimisi_Obidi's_Formulation_of_the_Theory_of_Entropicity_ToE)
