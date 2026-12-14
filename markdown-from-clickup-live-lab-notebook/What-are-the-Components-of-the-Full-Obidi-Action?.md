@@ -174,7 +174,21 @@ Unified Coupling
 
 Links geometry, matter, and forces under entropic symmetry.
 
-Note: Within the broader formalism, these sectors are tracked simultaneously using the **Obidi Convention** and **Obidi Calculus**, where **secondary indices label whether a tensor component belongs to the Fisher–Rao, Fubini–Study, or Lorentzian sector.** [1](https://medium.com/@jonimisiobidi/expository-canonical-explanation-of-the-obidi-convention-obidi-calculus-ebf7cd862336)
+
+### Comprehensive Summary Table on the Full/Total Components of the Full/Total Obidi Action of the Theory of Entropicity (ToE)
+
+| Action Component | Geometric Pillar | Physical Domain | Primary Role in ToE |
+| :--- | :--- | :--- | :--- |
+| **Spacetime Sector** | Fisher–Rao Metric | Gravity & Spacetime | Encodes classical distinguishability and gravitational curvature. |
+| **Matter Sector** | Fubini–Study Metric | Quantum Matter & Energy | Encodes quantum state distinguishability and scalar field potentials. |
+| **Gauge Sector** | Amari–Čencov $\alpha$-Connections | Fundamental Forces | Governs affine transport, duality, and gauge interactions. |
+| **Interaction Sector** | Cross-Sector Invariants | Unified Coupling | Links geometry, matter, and forces under entropic symmetry. |
+
+
+
+## Note:
+
+Within the broader formalism, these sectors are tracked simultaneously using the **Obidi Convention** and **Obidi Calculus**, where **secondary indices label whether a tensor component belongs to the Fisher–Rao, Fubini–Study, or Lorentzian sector.** [1](https://medium.com/@jonimisiobidi/expository-canonical-explanation-of-the-obidi-convention-obidi-calculus-ebf7cd862336)
 
 If you'd like to dive deeper, we can:
 
