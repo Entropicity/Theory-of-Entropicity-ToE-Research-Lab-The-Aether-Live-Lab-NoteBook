@@ -102,7 +102,7 @@ The theory is defined by $\delta S_{\text{Obidi}}=0$ with respect to both $E$ an
 
 ---
 
-## 6. Master Entropic Equation (variation with respect to $E$)
+## 6. Master Entropic Equation [MEE] (variation with respect to $E$)
 
 $$
 2\beta\ \Box E \+\  \frac{dU_{\text{loc}}}{dE} \ +\  \frac{\delta V_{\text{dist}}(E\ \Vert\ E_{\text{ref}} g_{\mu\nu})}{\delta E} \ =\  0,
@@ -121,7 +121,7 @@ Around $E_\ast$, the equation reduces to a homogeneous wave equation for deviati
 
 ---
 
-## 7. Obidi Field Equations: Einstein-like Sector (variation with respect to $g^{\mu\nu}$)
+## 7. Obidi Field Equations (OFE): Einstein-like Sector (variation with respect to $g^{\mu\nu}$)
 
 Define the spectral stress contribution
 
@@ -218,3 +218,233 @@ Obidi Action and Obidi Field Equations page, Canonical Archive of the Theory of 
 <https://entropicity.github.io/Theory-of-Entropicity-ToE/equations/the-obidi-action-and-the-obidi-field-equations-ofe-of-toe.html>
 ````
 
+
+-----
+-----
+
+# Scholium
+
+Here is the missing derivation, written to slot into the document in place of Sections 6 to 8. The idea is that the Master Entropic Equation (MEE) and the Obidi Field Equations (OFE) are the two halves of one variational principle, and Einstein's equations appear when the entropy field is uniform.
+
+````markdown
+# Deriving the Einstein Field Equations from the MEE and the OFE: Step by Step
+
+## 0. Setup
+
+Start from the full Obidi Action
+
+$$
+S_{\text{Obidi}}=\int_{\mathcal M}d^4x\,\sqrt{-g}\,\Big(\alpha R+\beta\,g^{\mu\nu}\nabla_\mu E\,\nabla_\nu E-U_{\text{loc}}(E)-V_{\text{dist}}\Big)
+$$
+
+To keep every step visible, first take the case where the spectral/informational potential depends on the metric only through $\sqrt{-g}$. Combine the two potentials into one:
+
+$$
+\mathcal U(E)\equiv U_{\text{loc}}(E)+V_{\text{dist}}(E\Vert E_{\text{ref}}),\qquad
+S=\int d^4x\sqrt{-g}\Big(\alpha R+\beta(\nabla E)^2-\mathcal U(E)\Big),
+$$
+
+where $(\nabla E)^2\equiv g^{\mu\nu}\nabla_\mu E\nabla_\nu E$. The general case with a metric-dependent spectral term is treated in Step 7.
+
+The action has two independent fields, $E$ and $g^{\mu\nu}$. Requiring $\delta S=0$ under each gives one equation per field:
+
+| Vary | Result | Name |
+|---|---|---|
+| $E$ | equation for the entropy field | **MEE** |
+| $g^{\mu\nu}$ | equation for the geometry | **OFE** |
+
+---
+
+## Step 1. Vary $E$: the Master Entropic Equation
+
+Only the kinetic and potential terms depend on $E$:
+
+$$
+\delta S=\int d^4x\sqrt{-g}\Big(2\beta\,\nabla^\nu E\,\nabla_\nu\delta E-\mathcal U'(E)\,\delta E\Big)
+$$
+
+Integrate the first term by parts (the boundary term is dropped because $\delta E=0$ on the boundary):
+
+$$
+\int d^4x\sqrt{-g}\,2\beta\,\nabla^\nu E\,\nabla_\nu\delta E=-\int d^4x\sqrt{-g}\,2\beta\,\Box E\,\delta E
+$$
+
+Since $\delta E$ is arbitrary, its coefficient must vanish:
+
+$$
+\boxed{\,2\beta\,\Box E+\mathcal U'(E)=0\,}\qquad\text{(MEE)}
+$$
+
+---
+
+## Step 2. Vary $g^{\mu\nu}$: the Obidi Field Equations
+
+Three identities are needed:
+
+$$
+\delta\sqrt{-g}=-\tfrac12\sqrt{-g}\,g_{\mu\nu}\,\delta g^{\mu\nu}
+$$
+
+$$
+\delta\big(\sqrt{-g}\,R\big)=\sqrt{-g}\,G_{\mu\nu}\,\delta g^{\mu\nu}+(\text{total derivative})
+$$
+
+$$
+\delta\big(g^{\rho\sigma}\nabla_\rho E\nabla_\sigma E\big)=\nabla_\mu E\nabla_\nu E\,\delta g^{\mu\nu}
+$$
+
+The total derivative drops out because $\alpha$ is constant. Apply them term by term:
+
+| Term in $\mathcal L$ | Contribution to $\delta S/(\sqrt{-g}\,\delta g^{\mu\nu})$ |
+|---|---|
+| $\alpha R$ | $\alpha\,G_{\mu\nu}$ |
+| $\beta(\nabla E)^2$ | $\beta\big(\nabla_\mu E\nabla_\nu E-\tfrac12 g_{\mu\nu}(\nabla E)^2\big)$ |
+| $-\mathcal U(E)$ | $+\tfrac12 g_{\mu\nu}\,\mathcal U(E)$ |
+
+The sum must vanish. Moving the entropy terms to the right-hand side:
+
+$$
+\boxed{\,\alpha\,G_{\mu\nu}=T^{(E)}_{\mu\nu}\,}\qquad\text{(OFE)}
+$$
+
+$$
+T^{(E)}_{\mu\nu}\equiv-\beta\Big(\nabla_\mu E\nabla_\nu E-\tfrac12 g_{\mu\nu}(\nabla E)^2\Big)-\tfrac12 g_{\mu\nu}\,\mathcal U(E)
+$$
+
+The left side is pure geometry. The right side is built entirely from the entropy field, so $T^{(E)}_{\mu\nu}$ is the entropic stress–energy tensor.
+
+---
+
+## Step 3. The MEE and the OFE are consistent with each other
+
+The Einstein tensor obeys the contracted Bianchi identity $\nabla^\mu G_{\mu\nu}=0$. The OFE therefore forces
+
+$$
+\nabla^\mu T^{(E)}_{\mu\nu}=0
+$$
+
+Check what this requires, using the product rule and the symmetry $\nabla_\mu\nabla_\nu E=\nabla_\nu\nabla_\mu E$:
+
+$$
+\nabla^\mu\big(\nabla_\mu E\nabla_\nu E\big)=\Box E\,\nabla_\nu E+\nabla^\lambda E\,\nabla_\lambda\nabla_\nu E
+$$
+
+$$
+\nabla^\mu\big(\tfrac12 g_{\mu\nu}(\nabla E)^2\big)=\nabla^\lambda E\,\nabla_\nu\nabla_\lambda E
+$$
+
+The second terms cancel, leaving $\nabla^\mu\big(\nabla_\mu E\nabla_\nu E-\tfrac12 g_{\mu\nu}(\nabla E)^2\big)=\Box E\,\nabla_\nu E$. Also $\nabla^\mu(g_{\mu\nu}\mathcal U)=\mathcal U'\,\nabla_\nu E$. Therefore
+
+$$
+\nabla^\mu T^{(E)}_{\mu\nu}=-\beta\,\Box E\,\nabla_\nu E-\tfrac12\mathcal U'\,\nabla_\nu E=-\tfrac12\,\nabla_\nu E\,\Big(2\beta\,\Box E+\mathcal U'(E)\Big)
+$$
+
+The bracket is exactly the MEE. So **the OFE are mathematically consistent if and only if the MEE holds** (wherever $\nabla_\nu E\neq0$). The MEE is the integrability condition of the OFE, and the two equations are not independent.
+
+---
+
+## Step 4. The uniform-entropy limit gives the vacuum Einstein equation
+
+Impose the regime in which the entropy field has relaxed to a uniform equilibrium value:
+
+$$
+E=E_0,\qquad \nabla_\mu E=0,\qquad \Box E=0
+$$
+
+**MEE in this limit.** Both derivative terms vanish, leaving
+
+$$
+\mathcal U'(E_0)=0
+$$
+
+So $E_0$ must be an equilibrium of the total potential. This is the condition $E_0=E_\ast$ from the equilibrium definition, and it ensures the limit is self-consistent.
+
+**OFE in this limit.** The kinetic part of $T^{(E)}_{\mu\nu}$ vanishes and only the potential remains. Define $\Lambda_{\text{eff}}\equiv\mathcal U(E_0)$, a constant:
+
+$$
+\alpha\,G_{\mu\nu}=-\tfrac12\,\Lambda_{\text{eff}}\,g_{\mu\nu}
+\;\;\Longrightarrow\;\;
+\boxed{\,G_{\mu\nu}+\Lambda\,g_{\mu\nu}=0,\qquad \Lambda=\frac{\Lambda_{\text{eff}}}{2\alpha}\,}
+$$
+
+This is Einstein's vacuum equation with a cosmological constant.
+
+---
+
+## Step 5. Adding matter gives the full Einstein equations
+
+The action above contains no matter. Add a standard matter action $S_{\text{m}}$ that does not couple directly to $E$, and define
+
+$$
+T^{(\text{m})}_{\mu\nu}\equiv-\frac{2}{\sqrt{-g}}\frac{\delta S_{\text{m}}}{\delta g^{\mu\nu}}
+$$
+
+The metric variation then gives
+
+$$
+\alpha\,G_{\mu\nu}=T^{(E)}_{\mu\nu}+\tfrac12\,T^{(\text{m})}_{\mu\nu}
+$$
+
+In the uniform limit of Step 4, and with the standard normalization $\alpha=\dfrac{1}{16\pi G}$:
+
+$$
+\boxed{\,G_{\mu\nu}+\Lambda\,g_{\mu\nu}=8\pi G\,T^{(\text{m})}_{\mu\nu},\qquad \Lambda=8\pi G\,\Lambda_{\text{eff}}\,}
+$$
+
+These are **Einstein's field equations**, with the cosmological constant identified as the equilibrium value of the entropic potential.
+
+---
+
+## Step 6. Beyond the limit: what the entropic gradients add
+
+If $E$ is not uniform, the OFE keep the extra source $T^{(E)}_{\mu\nu}$:
+
+$$
+G_{\mu\nu}+\Lambda\,g_{\mu\nu}=8\pi G\,T^{(\text{m})}_{\mu\nu}+16\pi G\,\delta T^{(E)}_{\mu\nu}
+$$
+
+where $\delta T^{(E)}_{\mu\nu}$ collects the gradient terms and the deviation of $\mathcal U$ from $\Lambda_{\text{eff}}$. Einstein's equations are the leading-order, near-equilibrium description. The entropic corrections are the new physics, and they vanish as $\nabla E\to0$.
+
+---
+
+## Step 7. Including the spectral (metric-dependent) part
+
+For a general $V_{\text{dist}}(E\Vert E_{\text{ref}};g_{\mu\nu})$, define
+
+$$
+\Sigma_{\mu\nu}\equiv\frac{1}{\sqrt{-g}}\frac{\delta}{\delta g^{\mu\nu}}\int d^4x\sqrt{-g}\,V_{\text{dist}}
+$$
+
+The OFE keep the same form with
+
+$$
+T^{(E)}_{\mu\nu}=-\beta\Big(\nabla_\mu E\nabla_\nu E-\tfrac12 g_{\mu\nu}(\nabla E)^2\Big)-\tfrac12 g_{\mu\nu}U_{\text{loc}}+\Sigma_{\mu\nu}
+$$
+
+and the MEE becomes $2\beta\Box E+U_{\text{loc}}'+\delta V_{\text{dist}}/\delta E=0$.
+
+Step 3 generalizes by a symmetry argument. If $S_{\text{Obidi}}$ is **diffeomorphism-invariant** (every term built covariantly from $E$ and $g_{\mu\nu}$), then Noether's second theorem gives the identity
+
+$$
+\nabla^\mu\!\left(\frac{1}{\sqrt{-g}}\frac{\delta S}{\delta g^{\mu\nu}}\right)\;\propto\;\frac{1}{\sqrt{-g}}\frac{\delta S}{\delta E}\,\nabla_\nu E
+$$
+
+So the same statement holds: the OFE are consistent exactly when the MEE holds. In the uniform limit $\Sigma_{\mu\nu}\to-\tfrac12 g_{\mu\nu}V_{\text{dist}}$ and Step 4 goes through unchanged.
+
+---
+
+## Logical Summary
+
+1. Vary $E$ to get the **MEE**, the entropy-field equation.
+2. Vary $g^{\mu\nu}$ to get the **OFE**, in which curvature equals an entropic stress–energy tensor.
+3. The Bianchi identity shows the **MEE is the integrability condition of the OFE**.
+4. In the uniform-equilibrium limit, the MEE reduces to $\mathcal U'(E_0)=0$ and the OFE reduce to $G_{\mu\nu}+\Lambda g_{\mu\nu}=0$.
+5. Adding matter gives $G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi G\,T^{(\text{m})}_{\mu\nu}$, so **Einstein's field equations are the equilibrium limit of the OFE**.
+````
+
+### Notes: We would like to add the following few points about what we have done in the above derivation:
+
+- **The Einstein tensor comes from the $\alpha R$ term in the action.** As written, Step 2 produces $G_{\mu\nu}$ because the Local Obidi Action includes a Hilbert-type term by construction. So this derivation shows that GR is recovered in the uniform-entropy limit, and that the **MEE** and **OFE** are mutually consistent. It does not show that $R$ itself emerges from entropy. That stronger claim is what the Obidi–Einstein Correspondence (**OEC**) derivations in Letters III and IIIA aim at.
+- 
+- **Step 5 is a direct addition without invoking the rigorous fiber bundle integral formulations of Obidi in the derivation and inclusion of mass terms in the Obidi's ToE methodology.** In other writings, Obidi treats the reduction to GR for the gravitational sector, with an effective cosmological term, and does not explicitly include a matter action. Adding minimally coupled matter is the standard route to the full Einstein equations, and it is a modeling choice one may wish to state explicitly.
+- **Steps 1 to 4 include sign(s) with some freedom**, so the equations [may] differ from what the reader may be accustomed to in the literature. 
