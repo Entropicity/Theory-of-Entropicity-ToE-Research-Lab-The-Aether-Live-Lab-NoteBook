@@ -132,16 +132,24 @@ $$
 Then
 
 $$
-\alpha\G_{\mu\nu}[g] \=\ T^{(E)}_{\mu\nu}[E,g]
+\alpha G_{\mu\nu}[g] \=\ T^{(E)}_{\mu\nu}[E,g]
 $$
 
 $$
 T^{(E)}_{\mu\nu} \=\ -\beta\Big(\nabla_\mu E\\nabla_\nu E-\tfrac12 g_{\mu\nu}\nabla^\lambda E\\nabla_\lambda E\Big) \-\ \tfrac12 g_{\mu\nu}\,U_{\text{loc}}(E) \+\ \Sigma_{\mu\nu}
 $$
 
-Here $G_{\mu\nu}=R_{\mu\nu}-\tfrac12 R\,g_{\mu\nu}$. Curvature is sourced by the entropy field, its gradients, and its spectral/informational deviation from the reference state, not by conventional matter fields.
+Here 
 
-If $V_{\text{dist}}$ depends on the metric only through $\sqrt{-g}$, then $\Sigma_{\mu\nu}=-\tfrac12 g_{\mu\nu}V_{\text{dist}}$.
+$G_{\mu\nu}=R_{\mu\nu}-\tfrac12 R\,g_{\mu\nu}$. 
+
+Curvature is sourced by the entropy field, its gradients, and its spectral/informational deviation from the reference state, not by conventional matter fields.
+
+If $V_{\text{dist}}$ depends on the metric only through $\sqrt{-g}$, 
+
+then 
+
+$\Sigma_{\mu\nu}=-\tfrac12 g_{\mu\nu}V_{\text{dist}}$.
 
 ---
 
