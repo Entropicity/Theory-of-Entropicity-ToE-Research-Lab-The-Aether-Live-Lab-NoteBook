@@ -49,7 +49,7 @@ Here is how those three mathematical building blocks lock together as a unified 
 Pillar of the Trinity	Information-Geometric Role	Physical Emergence in ToE
 
 ## 1. Fisher–Rao Metric	
-Measures classical statistical distinguishability between probability distributions.	Spacetime Geometry $g_{\mu \nu }\)$: Forms the classical metric fabric of the universe and governs macro-scale curvature.
+Measures classical statistical distinguishability between probability distributions.	Spacetime Geometry $(g_{\mu \nu }\)$: Forms the classical metric fabric of the universe and governs macro-scale curvature.
 
 ## 2. Fubini–Study Metric
 Measures quantum state distinguishability and phase overlap in projective Hilbert space.	Matter–Energy Sector: Gives rise to quantum fields, localized mass, and the energetic content of the manifold.
