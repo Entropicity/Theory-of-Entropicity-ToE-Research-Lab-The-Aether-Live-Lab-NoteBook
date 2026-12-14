@@ -21,18 +21,11 @@ By turning $(\ln 2\)$ into the **"Planck constant of distinguishability"**, ToE 
 ### • Linking Heat Dissipation to Finite Time. 
 Combined with ToE's No-Rush Theorem—which states that entropic curvature cannot accumulate instantaneously—Landauer’s principle is tied directly to the emergence of time. Crossing or erasing the $\(\ln 2\)$ curvature boundary forces a finite reconfiguration rate, grounding thermodynamic irreversibility and the arrow of time in the geometry of the entropic field itself. [1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5632191), [2](https://medium.com/@jonimisiobidi/foundations-of-obidis-theory-of-entropicity-toe-conceptual-mathematical-and-physical-pillars-929690e65c55), [3](https://encyclopedia.pub/entry/59501)
 
-Feature [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/equations/universality-of-obidi-curvature-invariant-in-toe.html), [2](https://medium.com/@jonimisiobidi/foundations-of-obidis-theory-of-entropicity-toe-conceptual-mathematical-and-physical-pillars-929690e65c55), [3](https://encyclopedia.pub/entry/59501), [4](https://en.wikipedia.org/wiki/Landauer%27s_principle)	Standard Landauer’s Principle	Obidi’s ToE Foundation
-Role of \(\ln 2\)
-	Statistical input (entropy of a 2-state bit)	Derived geometric threshold (Obidi Curvature Invariant)
-Primary Focus
-	Thermodynamic cost of erasing information	Geometric condition for distinguishability to exist
-Background Assumption
-	Assumes pre-existing spacetime, matter, and thermal baths	Pre-geometric; spacetime and matter emerge from the field
-Scope
-	Computation, memory, and statistical thermodynamics	Universal substrate governing quantum discreteness, gravity, and time
+## Feature Standard Landauer’s Principle	Obidi’s ToE Foundation
+Role of $(\ln 2\)$ [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/equations/universality-of-obidi-curvature-invariant-in-toe.html), [2](https://medium.com/@jonimisiobidi/foundations-of-obidis-theory-of-entropicity-toe-conceptual-mathematical-and-physical-pillars-929690e65c55), [3](https://encyclopedia.pub/entry/59501), [4](https://en.wikipedia.org/wiki/Landauer%27s_principle)	
 
 
-| Feature | Standard Landauer’s Principle | Obidi’s ToE Foundation |
+| Feature | Standard Landauer’s Principle | Obidi’s Theory of Entropicity (ToE) Foundation |
 | :--- | :--- | :--- |
 | **Role of $\ln 2$** | Statistical input (entropy of a 2-state bit) | Derived geometric threshold (Obidi Curvature Invariant) |
 | **Primary Focus** | Thermodynamic cost of erasing information | Geometric condition for distinguishability to exist |
