@@ -31,7 +31,7 @@ With a single, crystalline aphorism, Obidi exposes the limitation of bloodless a
 
 **"Neutrality is the stance of the distant observer, not the architect."**
 
-> # In this singular declaration lies the moral and intellectual nerve center of Obidi's entire work. A distant observer merely catalogs an existing structure, measuring its walls from the safety of consensus. An architect, by contrast, must take responsibility for foundations—must stand in the open, bear the weight of design, and defend why a new edifice is even necessary in the first place when the old one can no longer house the totality of both the rationality and irrationality of truth.
+> # In this singular declaration lies the moral and intellectual nerve center of Obidi's entire work. A distant observer merely catalogs an existing structure, measuring its walls from the safety of consensus. An architect, by contrast, must take responsibility and accountability for foundations—must stand in the open, bear the weight of design, and defend why a new edifice is even necessary in the first place when the old one can no longer house the totality of both the rationality and irrationality of truth.
 
 To write as an architect outside established institutional corridors requires what might be called ***ontological courage:*** 
 
