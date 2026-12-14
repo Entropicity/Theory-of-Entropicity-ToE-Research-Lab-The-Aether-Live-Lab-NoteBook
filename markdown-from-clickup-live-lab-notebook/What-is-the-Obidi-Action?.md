@@ -24,7 +24,7 @@ On gists, the Entropicity account currently shows 173 gists. The page I checked 
 # Scholium
 
 
-````markdown
+
 # The Full Obidi Action: Local and Spectral Formulation
 
 **Theory of Entropicity (ToE)**
