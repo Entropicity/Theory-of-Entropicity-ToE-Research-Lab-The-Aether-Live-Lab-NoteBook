@@ -69,13 +69,13 @@ The LOA is a scalar–tensor-type action in which the scalar field is the entrop
 ## 3. The Spectral Obidi Action (SOA)
 
 $$
-S_{\text{SOA}}[E,g_{\mu\nu}] = -\int_{\mathcal{M}} d^4x\,\sqrt{-g}\;V_{\text{dist}}\big(E\,\Vert\,E_{\text{ref}};\,g_{\mu\nu}\big)
+S_{\text{SOA}}[E,g_{\mu\nu}] = -\int_{\mathcal{M}} d^4x\ \sqrt{-g}\ V_{\text{dist}}\big(E\ \Vert\ E_{\text{ref}} \ g_{\mu\nu}\big)
 $$
 
-with the distinguishability functional written schematically as
+with the distinguishability functional written [schematically] as
 
 $$
-V_{\text{dist}}\big(E\,\Vert\,E_{\text{ref}};\,g_{\mu\nu}\big) \;\sim\; \mathcal{D}\big(E\,\Vert\,E_{\text{ref}}\big) \;+\; \mathcal{I}\big[\text{spectral data of }(E,g_{\mu\nu})\big]
+V_{\text{dist}}\big(E\ \Vert\ E_{\text{ref}} \ g_{\mu\nu}\big) \ \sim\  \mathcal{D}\big(E\ \Vert\ E_{\text{ref}}\big) \ +\ \mathcal{I}\big[\text{spectral data of }(E,g_{\mu\nu})\big]
 $$
 
 where $\mathcal{D}\ge 0$ and $\mathcal{D}=0$ if and only if $E=E_{\text{ref}}$.
@@ -89,7 +89,7 @@ S_{\text{Obidi}}[E,g_{\mu\nu}] = S_{\text{LOA}}[E,g_{\mu\nu}] + S_{\text{SOA}}[E
 $$
 
 $$
-S_{\text{Obidi}} = \int_{\mathcal{M}} d^4x\,\sqrt{-g}\,\Big(\alpha\,R[g] + \beta\,g^{\mu\nu}\nabla_\mu E\,\nabla_\nu E - U_{\text{loc}}(E) - V_{\text{dist}}(E\,\Vert\,E_{\text{ref}};g_{\mu\nu})\Big)
+S_{\text{Obidi}} = \int_{\mathcal{M}} d^4x\ \sqrt{-g}\ \Big(\alpha\ R[g] + \beta\ g^{\mu\nu}\nabla_\mu E\ \nabla_\nu E - U_{\text{loc}}(E) - V_{\text{dist}}(E\ \Vert\ E_{\text{ref}} g_{\mu\nu})\Big)
 $$
 
 It has three contributions: a **geometric term** $\alpha R$, a **kinetic term** $\beta(\nabla E)^2$, and an **informational potential** $U_{\text{loc}}+V_{\text{dist}}$.
@@ -105,7 +105,7 @@ The theory is defined by $\delta S_{\text{Obidi}}=0$ with respect to both $E$ an
 ## 6. Master Entropic Equation (variation with respect to $E$)
 
 $$
-2\beta\,\Box E \;+\; \frac{dU_{\text{loc}}}{dE} \;+\; \frac{\delta V_{\text{dist}}(E\,\Vert\,E_{\text{ref}};g_{\mu\nu})}{\delta E} \;=\; 0,
+2\beta\ \Box E \+\  \frac{dU_{\text{loc}}}{dE} \ +\  \frac{\delta V_{\text{dist}}(E\ \Vert\ E_{\text{ref}} g_{\mu\nu})}{\delta E} \ =\  0,
 \qquad \Box=\nabla^\mu\nabla_\mu
 $$
 
@@ -126,20 +126,20 @@ Around $E_\ast$, the equation reduces to a homogeneous wave equation for deviati
 Define the spectral stress contribution
 
 $$
-\Sigma_{\mu\nu} \equiv \frac{1}{\sqrt{-g}}\,\frac{\delta}{\delta g^{\mu\nu}}\int d^4x\,\sqrt{-g}\,V_{\text{dist}}
+\Sigma_{\mu\nu} \equiv \frac{1}{\sqrt{-g}}\ \frac{\delta}{\delta g^{\mu\nu}}\int d^4x\,\sqrt{-g}\ V_{\text{dist}}
 $$
 
 Then
 
 $$
-\alpha\,G_{\mu\nu}[g] \;=\; T^{(E)}_{\mu\nu}[E,g]
+\alpha\ G_{\mu\nu}[g] \ =\  T^{(E)}_{\mu\nu}[Eg]
 $$
 
 $$
-T^{(E)}_{\mu\nu} \;=\; -\beta\Big(\nabla_\mu E\,\nabla_\nu E-\tfrac12 g_{\mu\nu}\nabla^\lambda E\,\nabla_\lambda E\Big) \;-\; \tfrac12 g_{\mu\nu}\,U_{\text{loc}}(E) \;+\; \Sigma_{\mu\nu}
+T^{(E)}_{\mu\nu} \ =\ -\beta\Big(\nabla_\mu E\\nabla_\nu E-\tfrac12 g_{\mu\nu}\nabla^\lambda E\\nabla_\lambda E\Big) \-\ \tfrac12 g_{\mu\nu}\U_{\text{loc}}(E) \+\ \Sigma_{\mu\nu}
 $$
 
-Here $G_{\mu\nu}=R_{\mu\nu}-\tfrac12 R\,g_{\mu\nu}$. Curvature is sourced by the entropy field, its gradients, and its spectral/informational deviation from the reference state, not by conventional matter fields.
+Here $G_{\mu\nu}=R_{\mu\nu}-\tfrac12 R\g_{\mu\nu}$. Curvature is sourced by the entropy field, its gradients, and its spectral/informational deviation from the reference state, not by conventional matter fields.
 
 If $V_{\text{dist}}$ depends on the metric only through $\sqrt{-g}$, then $\Sigma_{\mu\nu}=-\tfrac12 g_{\mu\nu}V_{\text{dist}}$.
 
@@ -156,10 +156,18 @@ $$
 The kinetic term vanishes, $\Sigma_{\mu\nu}\to-\tfrac12 g_{\mu\nu}V_{\text{dist}}$, and the field equations become
 
 $$
-G_{\mu\nu}+\frac{\Lambda_{\text{eff}}}{2\alpha}\,g_{\mu\nu}=0
+G_{\mu\nu}+\frac{\Lambda_{\text{eff}}}{2\alpha}\g_{\mu\nu}=0
 $$
 
-This is the vacuum Einstein equation with an effective cosmological constant $\Lambda=\Lambda_{\text{eff}}/(2\alpha)$. Identifying $\alpha=1/(16\pi G)$ gives $\Lambda=8\pi G\,\Lambda_{\text{eff}}$. In this limit the entropic degrees of freedom are frozen or coarse-grained into a background, and General Relativity emerges as a limiting case.
+This is the vacuum Einstein equation with an effective cosmological constant 
+
+$\Lambda=\Lambda_{\text{eff}}/(2\alpha)$. 
+
+Identifying 
+
+$\alpha=1/(16\pi G)$ gives $\Lambda=8\pi G\,\Lambda_{\text{eff}}$. 
+
+In this limit the entropic degrees of freedom are frozen or coarse-grained into a background, and General Relativity emerges as a limiting case.
 
 ---
 
@@ -168,13 +176,13 @@ This is the vacuum Einstein equation with an effective cosmological constant $\L
 Compare with the generic scalar–tensor form
 
 $$
-S=\int d^4x\sqrt{-g}\Big(F(E)\,R - Z(E)\,g^{\mu\nu}\nabla_\mu E\nabla_\nu E - U(E)\Big)
+S=\int d^4x\sqrt{-g}\Big(F(E)\R - Z(E)\g^{\mu\nu}\nabla_\mu E\nabla_\nu E - U(E)\Big)
 $$
 
 The full Obidi Action corresponds to
 
 $$
-F(E)=\alpha,\qquad Z(E)=-\beta,\qquad U(E)=U_{\text{loc}}(E)+V_{\text{dist}}
+F(E)=\alpha\qquad Z(E)=-\beta\qquad U(E)=U_{\text{loc}}(E)+V_{\text{dist}}
 $$
 
 with the added interpretation that $V_{\text{dist}}$ measures **entropic distinguishability**, not just potential energy.
