@@ -31,7 +31,7 @@ With a single, crystalline aphorism, Obidi exposes the limitation of bloodless a
 
 **"Neutrality is the stance of the distant observer, not the architect."**
 
-> # In this singular declaration lies the moral and intellectual nerve center of Obidi's entire work. A distant observer merely catalogs an existing structure, measuring its walls from the safety of consensus. An architect, by contrast, must take responsibility and accountability for foundations—must stand in the open, bear the weight of design, and defend why a new edifice is even necessary in the first place when the old one can no longer house the totality of both the rationality and irrationality of truth.
+> ## In this singular declaration lies the moral and intellectual nerve center of Obidi's entire work. A distant observer merely catalogs an existing structure, measuring its walls from the safety of consensus. An architect, by contrast, must take responsibility and accountability for foundations—must stand in the open, bear the weight of design, and defend why a new edifice is even necessary in the first place when the old one can no longer house the totality of both the rationality and irrationality of truth.
 
 To write as an architect outside established institutional corridors requires what might be called ***ontological courage:*** 
 
@@ -41,7 +41,7 @@ Throughout the preface, Obidi does not mask the isolation inherent in challengin
 
 Without institutional orthodoxy to cushion the risk or validate every step in advance, the thinker is forced into radical self-accountability. Every axiom must be earned; every conceptual leap must withstand rigorous internal scrutiny before it ever meets an external critic. 
 
-> # By refusing the posture of the detached spectator, Obidi signals to the reader from the very first page that the Theory of Entropicity (ToE) is not an incremental footnote to existing literature—it is Obidi's full-blown existential commitment [Blitzkrieg] to rethinking reality from the ground up.
+> ## By refusing the posture of the detached spectator, Obidi signals to the reader from the very first page that the Theory of Entropicity (ToE) is not an incremental footnote to existing literature—it is Obidi's full-blown existential commitment [and Blitzkrieg] to rethinking reality from the ground up.
 
 
 ## 2. The Mandela Echo — A "Long Walk to Freedom"
@@ -50,7 +50,7 @@ When John Onimisi Obidi characterizes the genesis of the Theory of Entropicity (
 
 ### From Political Liberation to Ontological Emancipation
 
-> # In Mandela’s narrative, freedom is never a sudden gift bestowed from above; it is a grueling, decades-long pilgrimage through confinement, doubt, and unyielding perseverance toward human dignity. Obidi transposes this monumental archetype from the realm of political struggle into the domain of theoretical physics and metaphysics under various gripping covers and genres:
+> ## In Mandela’s narrative, freedom is never a sudden gift bestowed from above; it is a grueling, decades-long pilgrimage through confinement, doubt, and unyielding perseverance toward human dignity. Obidi transposes this monumental archetype from the realm of political struggle into the domain of theoretical physics and metaphysics under various gripping covers and genres:
 
 * **The Captivity of Inherited Dogma:** Just as political oppression narrows the horizon of human possibility, entrenched scientific paradigms can subtly imprison the imagination. For centuries, physics has operated within a spacetime-centric and matter-first worldview—treating entropy merely as a statistical accounting tool or a secondary byproduct of disorder.
 
@@ -67,7 +67,7 @@ When John Onimisi Obidi characterizes the genesis of the Theory of Entropicity (
 | **The Breakthrough** | Reclaiming human dignity and self-determination | Elevating **entropy** to the primary ontological field of nature |
 | **The Ultimate Ethos** | Freedom as an ongoing responsibility, not the end of the journey | *"Disciplined openness"*—treating the Theory of Entropicity (ToE) as a preliminary cartography |
 
-> # By invoking this **Mandela Echo**, Obidi elevates a technical monograph into a profoundly human testament. He reminds the reader that behind every mathematical equation lies a lived struggle—a refusal to remain captive to incomplete pictures of the universe, and the courage to walk and sojourn patiently through the wilderness ***[perhaps not as John the Baptist, but as John the Apostle]*** of unfamiliar ideas until a new horizon comes into view.
+> ## By invoking this **Mandela Echo**, Obidi elevates a technical monograph into a profoundly human testament. He reminds the reader that behind every mathematical equation lies a lived struggle—a refusal to remain captive to incomplete pictures of the universe, and the courage to walk and sojourn patiently through the wilderness ***[perhaps not as John the Baptist, but as John the Apostle]*** of unfamiliar ideas until a new horizon comes into view.
 
 
 
