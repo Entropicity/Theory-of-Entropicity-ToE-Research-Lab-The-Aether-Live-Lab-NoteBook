@@ -189,7 +189,7 @@ In conventional scientific discourse, acknowledging gaps in a theoretical framew
 
 > # *"Incompleteness is not a defect but an expected consequence."*
 
-Because any synthesis that shifts the primary ontological ground of physics opens vast, previously invisible continents of inquiry, no single monograph could—or should—claim to exhaust its consequences. To pretend otherwise would betray the very spirit of discovery that animated the journey. Obidi definitely has not failed us in pointing this redactable and irrefrangible fact to us in his enduring prefatory note.
+Because any synthesis that shifts the primary ontological ground of physics opens vast, previously invisible continents of inquiry, no single monograph could—or should—claim to exhaust its consequences. To pretend otherwise would betray the very spirit of discovery that animated the journey. Obidi definitely has not failed us in pointing this irreducible, unredactable, and irrefrangible fact to us in his enduring prefatory note.
 
 ### A Preliminary Cartography
 
