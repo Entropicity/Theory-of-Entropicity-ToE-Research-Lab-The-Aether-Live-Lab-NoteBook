@@ -52,3 +52,33 @@ The complete preface is available through the [ToE canonical archive](https://en
 [9 On the Conceptual and Mathematical](https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/68ea8b61bc2ac3a0e07a6f2c/original/on-the-conceptual-and-mathematical-foundations-of-the-theory-of-entropicity-to-e-an-alternative-path-toward-quantum-gravity-and-the-unification-of-physics.pdf)
 
 [10 The Theory of Entropicity (ToE) Derives and Explains Mass ...www.cambridge.org › coe › assets › orp › resource › item › original › the-...](https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/6900d89c113cc7cfff94ef3a/original/the-theory-of-entropicity-to-e-derives-and-explains-mass-increase-time-dilation-and-length-contraction-in-einstein-s-theory-of-relativity-to-r-to-e-applies-logical-entropic-concepts-and-principles-to-verify-einstein-s-relativity.pdf)
+
+
+
+----
+----
+
+# Scholium 
+
+
+# Obidi takes a poetic and philosophical stance
+
+Obidi deliberately adopts a poetic and philosophical stance in the preface, breaking from the detached, passive voice typical of modern physics papers. He writes with "philosophical conviction and literary urgency," treating the theory's introduction as a personal intellectual journey rather than a neutral technical report.[1]
+
+## How the stance shows up
+
+The preface blends emotional weight with intellectual ambition. Obidi pairs bold claims—that entropy is the fundamental substrate of reality—with genuine humility, presenting ToE as "not a finished edifice" but a sincere attempt to reveal a deeper layer beneath modern physics.[1]
+
+It also leans on literary devices uncommon in scientific writing. The preface opens with an epigraph declaring that "every new theory begins as a solitary intuition," and that its truth is measured "not by consensus but by the coherence it brings to the world". That line sets a philosophical tone before any formal exposition begins .[2]
+
+## The philosophical core
+
+The stance is not decoration—it carries a methodological claim. Obidi argues that coherence, rather than consensus, is the primary criterion of theoretical validity . This justifies writing in a voice that speaks from conviction rather than institutional agreement, and it frames the theory as something that "must be allowed to speak in its own voice before the world decides its fate".[2]
+
+In short, the poetic register and the philosophical argument reinforce each other: the preface's style is itself an argument about how a new theory of reality should be presented and judged.[1]
+
+## Citations:
+
+[1 Obidi's Most Unconventional Preface to His Monograph on the Theory of Entropicity (ToE) Appears Impassioned and Unapologetic, and Also Moving at Once! · GitHub](https://gist.github.com/Entropicity/4f7756a699d2879cf6a9c18f64330e85)
+
+[2 Author's Epigraph in the Preface to the Monograph on the Theory of Entropicity (ToE): Every New Theory Begins as a Solitary Intuition. Its Truth is Not Measured by Concesus, But by the Coherence it Brings to the World. · GitHub](https://gist.github.com/Entropicity/746e2daf34d1093f90ea43c04453de3f)
