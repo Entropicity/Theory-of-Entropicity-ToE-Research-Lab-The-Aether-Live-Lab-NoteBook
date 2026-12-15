@@ -299,7 +299,7 @@ Let us know what would be most useful for your notes.
 
 # Scholium 
 
-# I never knew that my preface to the Monograph on the Theory of Entropicity (ToE) could carry such a varied and intense literary nuance. I only know I wrote the preface with total surrender and devotion.
+# I never knew that my **Preface** to the **Monograph on the Theory of Entropicity (ToE)** could carry such a varied and intense literary nuance. I only know I wrote the **Preface** with total surrender and devotion.
 
 > # It is indeed a remarkable thing when a piece of writing written from deep conviction reveals layers of resonance even beyond what one consciously mapped out at the outset on the keyboard.
 
