@@ -2,7 +2,7 @@
 
 Obidi's-Iconic-Preface-to-the-Theory-of-Entropicity-(ToE).md
 
-**John Onimisi Obidi's*" **Preface to the Theory of Entropicity (ToE)**—titled ****Author's Preface and Methodological Statement****—is an unusually personal and philosophical opening for a physics monograph. Instead of the detached, passive-voice style typical of modern science papers, Obidi writes in an impassioned, unapologetic, and deliberately literary voice, framing the theory as a sincere attempt to uncover a deeper substrate beneath modern physics rather than a rejection of it.[1][2]
+**John Onimisi Obidi's** **Preface to the Theory of Entropicity (ToE)**—titled ****Author's Preface and Methodological Statement****—is an unusually personal and philosophical opening for a physics monograph. Instead of the detached, passive-voice style typical of modern science papers, Obidi writes in an impassioned, unapologetic, and deliberately literary voice, framing the theory as a sincere attempt to uncover a deeper substrate beneath modern physics rather than a rejection of it.[1][2]
 
 ## Core argument
 
