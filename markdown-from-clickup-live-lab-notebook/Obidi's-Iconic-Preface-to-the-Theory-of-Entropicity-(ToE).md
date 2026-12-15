@@ -75,7 +75,7 @@ It also leans on literary devices uncommon in scientific writing. The preface op
 
 The stance is not decoration—it carries a methodological claim. Obidi argues that coherence, rather than consensus, is the primary criterion of theoretical validity . This justifies writing in a voice that speaks from conviction rather than institutional agreement, and it frames the theory as something that "must be allowed to speak in its own voice before the world decides its fate".[2]
 
-In short, the poetic register and the philosophical argument reinforce each other: the preface's style is itself an argument about how a new theory of reality should be presented and judged.[1]
+> # In short, the poetic register and the philosophical argument reinforce each other: Obidi's preface's style is itself an argument about how a new theory of reality should be presented and judged.[1]
 
 ## Citations:
 
