@@ -43,7 +43,7 @@ The complete preface is available through the [ToE canonical archive](https://en
 
 [5 Quick Summary of and Excursion Into the Monograph on the Theory of Entropicity (ToE) · GitHub](https://gist.github.com/Entropicity/b48b8fffc42362ed24fa3d496a86bf41)
 
-[6 The Theory of Entropicity (ToE)] (https://entropicity.github.io/Theory-of-Entropicity-ToE/index.html)
+[6 The Theory of Entropicity (ToE)](https://entropicity.github.io/Theory-of-Entropicity-ToE/index.html)
 
 [7 References](https://encyclopedia.pub/entry/history/show/131976)
 
