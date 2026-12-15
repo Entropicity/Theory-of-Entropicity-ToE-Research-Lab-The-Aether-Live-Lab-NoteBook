@@ -193,11 +193,11 @@ Because any synthesis that shifts the primary ontological ground of physics open
 
 ### A Preliminary Cartography
 
-Rather than presenting the monograph on the **Theory of Entropicity (ToE)** as a closed canon of final answers, Obidi characterizes it as a **"preliminary cartography"**—an early map of a newly sighted world [like Christopher Columbus, on one hand, for having landed on it; but unlike Christopher Columbus, on the other hand, for keeping it open and accessible to the world that is yet to witness and evolve it for all posterity]:
+Rather than presenting the monograph on the **Theory of Entropicity (ToE)** as a closed canon of final answers, Obidi characterizes it as a **"preliminary cartography"**—an early map of a newly sighted world [**like Christopher Columbus, on one hand, for having landed on it; but unlike Christopher Columbus, on the other hand, for keeping it open and accessible to the world that is yet to witness and evolve it for all posterity**]:
 
 * **Precision Without Dogmatism:** Disciplined openness is not an excuse for vagueness. Just as early navigators charted coastlines with the sharpest instruments at their command while knowing oceans lay beyond, Obidi insists on rigorous mathematical honesty within the mapped domain while leaving the outer horizon wide open.
 
-* **An Invitation to Co-Architects:** By framing ToE as an open frontier, Obidi transforms the reader from a passive consumer of doctrine into a fellow explorer [a fellow modern day refined Christopher Columbus].
+* **An Invitation to Co-Architects:** By framing ToE as an open frontier, Obidi transforms the reader from a passive consumer of doctrine into a fellow explorer [**a fellow, modern-day, refined Christopher Columbus**].
 
 He explicitly welcomes scrutiny, critical testing, mathematical refinement, and empirical falsification—recognizing that a living theory grows stronger through rigorous engagement rather than uncritical allegiance.
 
@@ -207,7 +207,7 @@ He explicitly welcomes scrutiny, critical testing, mathematical refinement, and 
 
 ## Epilogue: The Odyssey Continues
 
-From the solitary courage of the architect who rejects the safe neutrality of the distant observer, through the arduous emancipation of a personal *"long walk to freedom,"* across the shoulders of antiquity and modern physics, and into the unified terrain of a spirito-physical synthesis, John Onimisi Obidi’s preface stands as a rare testament to what foundational science can be. 
+From the solitary courage of the architect who rejects the safe neutrality of the distant observer, through the arduous emancipation of a personal *"long walk to freedom,"* across the shoulders of antiquity and modern physics, and into the unified, yet rarefied, terrain of a spirito-physical synthesis, John Onimisi Obidi’s preface stands as a rare testament to what foundational science can be. 
 
 It reminds us that physics is more than an accumulation of formulas; it is a human odyssey toward coherence. By charting his preliminary cartography of an entropy-first universe—and leaving its horizons open to the light of future discovery—Obidi invites us not merely to read a theory, but to step onto the path ourselves.
 
