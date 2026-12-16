@@ -4,7 +4,7 @@
 
 Consciousness-in-Modern-Theoretical-Physics-John-Onimisi-Obidi’s-Theory-of-Entropicity-(ToE)-versus-Federico-Faggin’s-Irreducible-Consciousness.md
 
-## Part I: John Onimisi Obidi’s Definition of Consciousness
+## Part I: John Onimisi Obidi’s Definition and Origin of Consciousness
 
 In John Onimisi Obidi’s **Theory of Entropicity (ToE)**, consciousness is defined as an emergent physical phenomenon characterized by **Self-Referential Entropy (SRE)**—an internal entropic loop in which a system "observes itself" through its own entropy flows.
 
