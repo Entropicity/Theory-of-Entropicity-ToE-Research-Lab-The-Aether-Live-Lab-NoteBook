@@ -4,7 +4,8 @@ How-Biological-Limits-of-Life-Mirror-Obidi’s-Theory-of-Entropicity-(ToE)-Biolo
 
 # How Biological Limits of Life Mirror Obidi’s Theory of Entropicity (ToE): Biological Foundation of the Origination and Development of ToE
 
-> **Core Thesis:** In John Onimisi Obidi’s Theory of Entropicity (ToE), the biological limits of life are not merely a medical or evolutionary coincidence—they serve as a primary observational foundation showing that entropy is the active, generative, and governing substrate of existence.
+## **Obidi's Core Thesis:** 
+> # In John Onimisi Obidi’s Theory of Entropicity (ToE), the biological limits of life are not merely a medical or evolutionary coincidence—they serve as a primary observational foundation showing that entropy is the active, generative, and governing substrate of existence.
 
 Rather than emerging solely from abstract equations inside a laboratory, ToE was explicitly rooted in direct philosophical and scientific observation of natural phenomena—including fire, water, stars, mind, and biological life. Within Obidi's framework, the life cycle, resilience, and eventual mortality of living organisms provide direct proof of how the universal **Entropic Field** operates across all scales of reality.
 
