@@ -85,13 +85,12 @@ $$\text{Entropy} \longrightarrow \text{Information Geometry} \longrightarrow \te
 # Scholium 
 
 
-Here is the complete, expanded exposition of the Ontological Triadic ARC (Audacity, Radicality, and Courage) in clean, publication-ready GitHub Markdown format, preserving every word, phrase, and expression from the preceding turns while enriching the philosophical, mathematical, and historical details.
-Ontological Triadic ARC: Audacity, Radicality, and Courage in Obidi's Theory of Entropicity (ToE)
+# Ontological Triadic ARC: Audacity, Radicality, and Courage in Obidi's Theory of Entropicity (ToE)
 
-Ontological Triadic ARC: Audacity, Radicality, and Courage
+# Ontological Triadic ARC: Audacity, Radicality, and Courage
 
 
-Inaugurated in John Onimisi Obidi's Development of the Theory of Entropicity (ToE)
+# Inaugurated in John Onimisi Obidi's Development of the Theory of Entropicity (ToE)
 
 
 Executive Overview
