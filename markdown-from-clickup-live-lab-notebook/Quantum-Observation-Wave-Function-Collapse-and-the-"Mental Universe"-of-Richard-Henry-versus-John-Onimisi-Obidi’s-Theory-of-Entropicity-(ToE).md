@@ -64,7 +64,7 @@ Rather than creating the physical universe or holding atoms in existence by look
 
 | Core Question | Richard Conn Henry ("The Mental Universe") | John Onimisi Obidi [Theory of Entropicity (ToE)] |
 | :--- | :--- | :--- |
-| **What is fundamental?** | Mind / Consciousness | The universal **Entropic Field ($S(x)$)** |
+| **What is fundamental?** | Mind / Consciousness | The universal **Entropic Field (S(x))** |
 | **What collapses the wave function?** | Observation by a conscious mind | Crossing an **entropic curvature/resistance threshold** ($\ln 2$) via the **Obidi Curvature Invariant** |
 | **Mathematical mechanism of selection** | Unspecified; external to physical equations | **The Vuli-Ndlela Integral** (entropically weighted path integral) |
 | **Does objective reality exist unobserved?** | No; reality depends on observation | **Yes**; objective, causal realism is restored via the universal entropic field |
