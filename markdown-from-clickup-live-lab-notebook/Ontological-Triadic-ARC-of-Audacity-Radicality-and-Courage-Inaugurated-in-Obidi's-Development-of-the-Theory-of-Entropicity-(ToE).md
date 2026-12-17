@@ -72,7 +72,7 @@ Radicality in ToE is not superficial disruption; it is a systematic inversion of
 
 * **The Great Explanatory Inversion:** Traditional physics starts with geometry, matter, and fields, and calculates entropy afterward. Obidi inverts this hierarchy completely: entropic gradients, irreversibility, and curvature generate information geometry (via Fisher–Rao and Fubini–Study metrics and Amari–Čencov $\alpha$-connections), which in turn manifests as physical spacetime, gravity, and motion. This causal chain follows the sequence:
 
-$$\text{Entropy} \longrightarrow \text{Information Geometry} \longrightarrow \text{Mass \& Energy} \longrightarrow \text{Motion} \longrightarrow \text{Spacetime}$$
+$$\text{Entropy} \longrightarrow \text{Information Geometry} \longrightarrow \text{Mass and Energy} \longrightarrow \text{Motion} \longrightarrow \text{Spacetime}$$
 
 * **Re-deriving Relativity and Quantum Mechanics:** Radicality means refusing ad-hoc patches. ToE derives relativistic kinematics (mass increase, time dilation, length contraction) from the **Entropic Resistance Principle (ERP)** and **Entropic Accounting Principle (EAP)**, redefines the speed of light ($c$) as the maximum rate of entropic rearrangement, and replaces instantaneous quantum collapse with finite-time entropic transitions governed by the **No-Rush Theorem** and the **Obidi Curvature Invariant ($\ln 2$)**. Under this framework:
 
