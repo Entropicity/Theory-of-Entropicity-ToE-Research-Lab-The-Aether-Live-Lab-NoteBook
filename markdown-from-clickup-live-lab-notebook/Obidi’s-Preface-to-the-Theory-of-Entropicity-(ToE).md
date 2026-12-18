@@ -4,6 +4,7 @@ Obidi’s-Preface-to-the-Theory-of-Entropicity-(ToE).md
 
 **John Onimisi Obidi’s Preface to the Theory of Entropicity (ToE)** is both a **personal account** of his **intellectual journey** and a **methodological statement** defending his new ontological framework.
 
+
 ## Guiding inspiration
 Obidi opens with an **Einstein** quote about **contemplating the mystery of conscious life** and the **structure of the universe**, framing his work as a humble attempt to comprehend **“an infinitesimal part of the intelligence manifested in nature”.**
 
