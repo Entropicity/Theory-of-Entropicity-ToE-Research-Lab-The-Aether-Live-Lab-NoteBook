@@ -162,3 +162,84 @@ Obidi encourages readers to evaluate the theory on internal coherence rather tha
 
 ---
 
+
+-----
+-----
+# Scholium
+
+# The Unusual Boldness of Obidi’s Preface
+
+Obidi’s preface to the *Theory of Entropicity (ToE)* stands out immediately for its **uncommon boldness**.  
+It does not whisper its intentions — it **declares** them.
+
+---
+
+## A Preface That Invites Rather Than Instructs
+
+Most scientific prefaces keep the reader at arm’s length.  
+Obidi does the opposite:
+
+- He **invites** the reader into his intellectual solitude.  
+- He **opens** the emotional and philosophical scaffolding behind the theory.  
+- He writes with a tone that feels less like an introduction and more like a **threshold** and an **Open Sesame**.
+
+This makes the preface unusually warm for a foundational physics text.
+
+---
+
+## Moving and Enthralling
+
+The preface is **moving** because it is personal.  
+It is **enthralling** because it is unapologetically ambitious.
+
+Obidi blends:
+
+- metaphysical gratitude,  
+- scientific dissatisfaction,  
+- existential reflection,  
+- and a sense of destiny.
+
+The result is a preface that feels like a **call to witness** rather than a technical prologue.
+
+---
+
+## Bold in Voice, Bold in Vision
+
+What makes it bold?
+
+- The refusal to be neutral  
+- The insistence that coherence precedes consensus  
+- The framing of entropy as the *ontological field*  
+- The literary tone in a scientific context  
+- The courage to present a theory still in evolution
+
+Obidi writes as someone who believes the theory is **alive**, not merely constructed.
+
+---
+
+## Why It Captivates
+
+The preface captivates because it is:
+
+| Quality | Effect |
+|--------|--------|
+| **Bold** | It signals a theory willing to challenge foundations. |
+| **Inviting** | It draws the reader into the author’s inner world. |
+| **Moving** | It reveals the emotional stakes behind the work. |
+| **Enthralling** | It promises a conceptual journey rather than a technical manual. |
+
+This combination is rare — especially in physics — and it sets the tone for a theory that aims to reshape how we understand reality.
+
+---
+
+## A Preface That Feels Like a Beginning
+
+Obidi’s preface does not simply introduce a theory.  
+It **initiates** the reader into a worldview.
+
+It is bold.  
+It is inviting.  
+It is moving.  
+It is enthralling.
+
+And it prepares the reader for a work that seeks not only to explain the universe, but to **reframe its foundation**.
