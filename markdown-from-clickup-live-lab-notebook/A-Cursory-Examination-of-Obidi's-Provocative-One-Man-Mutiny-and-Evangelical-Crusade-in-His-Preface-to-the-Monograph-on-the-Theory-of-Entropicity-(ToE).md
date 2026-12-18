@@ -59,3 +59,43 @@ The Preface introduces a theory that repositions entropy as the fundamental fiel
 Obidi's Preface is thus the human and methodological gateway to a highly ambitious, unified entropic ontology.
 
 In short, Obidi’s Preface is a **manifesto-style justification**: it explains why the Theory of Entropicity (ToE) exists, how it was developed, and why its author [Obidi] believes it deserves a place in the **current conversation on the foundations of reality**, as well as **why the theory should be accorded serious scrutiny on its own structural and logical terms rather than by appeals to [public or community] consensus.**
+
+
+------
+------
+
+# Scholium 
+
+# Doubtless, Obidi's Preface is an unusual kind of preface 
+
+Yes—it is unusual, and deliberately so.
+
+A conventional scientific preface is usually modest and procedural: scope of the book, historical context, acknowledgments, maybe a brief statement of method. Obidi’s Preface is closer to a hybrid genre:
+
+## · A manifesto: 
+it declares that a new framework exists and deserves scrutiny.
+
+
+## · A methodological statement: 
+it explains how the theory was built and how it should be evaluated.
+
+
+## · A personal apologia: 
+it describes a solitary, arduous intellectual journey and defends the author’s conviction.
+
+
+## · A rhetorical framing device: 
+it positions Obidi as “architect” rather than neutral observer and preempts the charge of overclaiming by openly embracing non-neutrality.
+
+
+## · A philosophical overture: 
+The rare combination and line-up of **dedication, epigraph**, and **preamble** sets an almost literary or programmatic tone before the technical content begins.
+
+What makes it especially unusual for a foundational physics text is that it refuses the usual posture of **detached neutrality**. Instead of saying **“this is a modest proposal,”** it says, in effect: **I am not neutral about this work; I built it; judge it by its coherence and structure.** That is rare in scientific writing, where authors usually let the formalism speak and keep the authorial self in the background.
+
+It is also unusual because it frames the **Theory of Entropicity (ToE)** not merely as a model or alternative formalism but as an **ontology**—a claim about the deeper substrate of reality. That makes the Preface do really legitimate work: **it tries to establish the seriousness of the endeavor before the reader reaches the equations.**
+
+So, Obidi's Preface reads less like a traditional preface and more like a programmatic defense and invitation to retrace the author’s steps. Whether that is a strength or a liability depends on the reader—it is candid and rhetorically distinctive, but it also signals that the work is heterodox and wants to be judged on its own structural terms rather than by conventional consensus.
+
+Thus, in this, Obidi openly declares public and community consensus as his secondary consideration and motivation — as it should be 
+
