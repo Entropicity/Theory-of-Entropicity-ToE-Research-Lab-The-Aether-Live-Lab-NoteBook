@@ -1,7 +1,7 @@
-# A Cursory Examination of Obidi's Provocative One-Man Mutiny and Evangelical Crusade in His Preface to the Monograph on the Theory of Entropicity (ToE)
+# A Cursory Examination and Analysis of Obidi's Provocative One-Man Mutiny and Evangelical Crusade in His Preface to the Monograph on the Theory of Entropicity (ToE)
 
 
- A-Cursory-Examination-of-Obidi's-Provocative-One-Man-Mutiny-and-Evangelical-Crusade-in-His-Preface-to-the-Monograph-on-the-Theory-of-Entropicity-(ToE).md
+ A-Cursory-Examination-and-Analysis-of-Obidi's-Provocative-One-Man-Mutiny-and-Evangelical-Crusade-in-His-Preface-to-the-Monograph-on-the-Theory-of-Entropicity-(ToE).md
 
 
 A Cursory Examination of Obidi’s Provocative One-Man Mutiny and Evangelical Crusade in His Preface to the Monograph on the Theory of Entropicity (ToE)
