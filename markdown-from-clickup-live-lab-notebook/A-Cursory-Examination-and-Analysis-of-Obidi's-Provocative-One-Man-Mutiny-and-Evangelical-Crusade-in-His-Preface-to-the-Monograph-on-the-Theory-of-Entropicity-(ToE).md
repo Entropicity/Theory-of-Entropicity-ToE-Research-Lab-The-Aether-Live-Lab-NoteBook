@@ -163,9 +163,9 @@ This is precisely the tension the Preface anticipates. It knows the theory is he
 
 ---
 
-## 6. Conclusion: The Preface as a Genre of One
+## 6. Conclusion: Obidi's ToE Preface as a Genre of One
 
-Obidi’s Preface is a provocative one-man mutiny because it rejects the neutrality, humility, and consensus-orientation that normally govern foundational physics writing. It is an evangelical crusade because it frames the theory as a revelation received in solitude, a gift that must not be refused, a duty to proclaim, and a message addressed to a lineage of “valiant minds” rather than to the discipline as such. The explosive details—the claim that every scientific revolution requires an unapologetic solitary articulator, the Einstein comparison of “heavenly joy”, the ontological inversion that makes entropy the substrate rather than the descriptor, and the claim to replace Einstein’s geometry with information geometry—do not soften this reading. They sharpen it.
+Obidi’s Preface to his Theory of Entropicity (ToE) is a provocative one-man mutiny because it rejects the neutrality, humility, and consensus-orientation that normally govern foundational physics writing. It is an evangelical crusade because it frames the theory as a revelation received in solitude, a gift that must not be refused, a duty to proclaim, and a message addressed to a lineage of “valiant minds” rather than to the discipline as such. The explosive details—the claim that every scientific revolution requires an unapologetic solitary articulator, the Einstein comparison of “heavenly joy”, the ontological inversion that makes entropy the substrate rather than the descriptor, and the claim to replace Einstein’s geometry with information geometry—do not soften this reading. They sharpen it.
 
 Whether this rhetoric helps or hurts the Theory of Entropicity is a separate question. What is clear is that the Preface is not incidental to the monograph. It is a legitimating device: it constructs the author as an architect, the reader as a potential convert or retracer, and the theory as a coherent ontology that deserves to stand or fall on its structure alone. The mutiny and the crusade are the rhetorical form of a foundational ambition that the technical chapters then attempt to substantiate.
 
