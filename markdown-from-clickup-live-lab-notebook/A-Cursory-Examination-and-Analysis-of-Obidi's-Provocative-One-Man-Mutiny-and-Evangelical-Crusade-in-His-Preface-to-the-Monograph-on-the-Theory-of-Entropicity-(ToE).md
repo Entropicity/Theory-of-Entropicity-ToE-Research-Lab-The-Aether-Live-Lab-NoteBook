@@ -188,7 +188,7 @@ Obidi’s Preface to his Theory of Entropicity (ToE) is **a provocative one-man 
 
 Whether this enduring rhetoric helps or hurts the Theory of Entropicity (ToE) is a separate question. What is clear beyond the shadow of a doubt is that Obidi's Preface is not incidental to the monograph. It is a fully legitimizing device: **it constructs the author as an architect, the reader as a potential convert or retracer, and the theory as a coherent ontology that deserves to stand or fall on its structure alone.** The mutiny and the crusade are the rhetorical form of a foundational ambition which the technical chapters that follow then attempt to substantiate.
 
-> # In that sense, Obidi's Preface is best read not as a standard or traditional introduction but as a manifesto for a heterodox research program—one that asks to be judged by coherence rather than consensus, and by the strength of its structure rather than the size of its choir or communal sanctuary.
+> # In that sense, Obidi's Preface is best read, not as a standard or traditional introduction, but as a manifesto for a heterodox research program—one that asks to be judged by coherence rather than consensus, and by the strength of its structure rather than the size of its choir or communal sanctuary.
 
 -----
 -----
