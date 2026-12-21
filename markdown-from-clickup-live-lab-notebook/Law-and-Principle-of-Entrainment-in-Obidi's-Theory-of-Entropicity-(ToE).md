@@ -56,11 +56,16 @@ This shear manifests physically as mechanical friction, acoustic radiation, ther
 Applying the variational condition \(\delta \mathcal{A}_{\text{Obidi}} = 0\) to the phase difference \(\Delta\phi = \phi_B - \phi_A\), the system evolves along the steepest descent of the Entropic Resistance Functional \(\mathcal{R}_S(\Delta\phi)\):
 \(\frac{d(\Delta \phi )}{dt}=\Delta \omega -\Gamma _{S}\frac{\partial \mathcal{R}_{S}(\Delta \phi )}{\partial (\Delta \phi )}\)
 Where:
+
 • \(\Delta\omega = \omega_B - \omega_A\) is the intrinsic frequency detuning between the two oscillators.
+
 • \(\Gamma _{S}\) is the Entropic Mobility Coefficient, determined by the permeability of the shared medium and the inverse of local entropic inertia.
+
 • \(\mathcal{R}_S(\Delta\phi)\) is the phase-dependent entropic resistance potential.
+
 To leading harmonic order, the entropic resistance is minimized when the oscillators move in coherent phase alignment (\(\Delta\phi \to \Delta\phi^*\)), yielding \(\mathcal{R}_S(\Delta\phi) = \mathcal{R}_0 - K_S \cos(\Delta\phi)\), where \(K_S > 0\) is the Entropic Coupling Strength:
 \(\frac{d(\Delta \phi )}{dt}=\Delta \omega -\Gamma _{S}K_{S}\sin (\Delta \phi )\)
+
 This recovers the canonical Adler equation (and for N oscillators, the Kuramoto model) directly from first-principles entropic minimization rather than ad-hoc mechanical force laws:
 \(\frac{d\phi _{i}}{dt}=\omega _{i}+\frac{\Gamma _{S}K_{S}}{N}\sum _{j=1}^{N}\sin (\phi _{j}-\phi _{i})\)
 
@@ -99,6 +104,26 @@ Entropic vs. Spatial Distance
 Objective Collapse Threshold (\(\ln 2\))
 	
   Sets the fundamental informational quantum (\(k_B \ln 2\)) required to register a phase state.	Prevents infinite micro-oscillations; discretizes phase-locking into stable, physically observable states.
+
+----
+----
+
+## 4. Core ToE Mechanisms Governing Entrainment
+
+The Theory of Entropicity introduces several signature theorems and structural mechanisms that explain how and why entrainment operates across classical, quantum, and biological domains.
+
+| ToE Mechanism / Principle | Role in Entrainment Dynamics | Physical & Informational Consequence |
+| :--- | :--- | :--- |
+| **Obidi Action & PoLER** | Selects the synchronized trajectory $\Delta\phi^*$ as the path of minimal entropic dissipation. | Eliminates redundant boundary friction and informational shear between coupled systems. |
+| **No-Rush Theorem** | Prohibits instantaneous phase-locking; enforces a finite relaxation time $\tau_{\text{sync}} > 0$. | Entropic curvature and informational gradients cannot rearrange faster than the universal entropic rate limit ($c$). |
+| **Vuli-Ndlela Integral** | Sums over all permissible entropic pathways between asynchronous and synchronous states. | Accounts for transient phase slips, metastability, and multiple harmonic locking ratios ($p:q$ resonance). |
+| **Entropic Seesaw Model** | Balances internal structural order (negentropy) against external entropic export. | As two systems entrain, internal phase disorder drops while a single burst of excess entropy is exported to the environment. |
+| **Entropic vs. Spatial Distance** | Defines coupling strength by entropic proximity ($d_{S}$) rather than raw Euclidean distance ($d_{x}$). | Systems far apart in 3D space can entrain rapidly if linked by a low-resistance informational channel. |
+| **Objective Collapse Threshold ($\ln 2$)** | Sets the fundamental informational quantum ($k_B \ln 2$) required to register a phase state. | Prevents infinite micro-oscillations; discretizes phase-locking into stable, physically observable states. |
+
+-----
+-----
+
 
 
 4.1 The No-Rush Theorem and Finite Synchronization Time
