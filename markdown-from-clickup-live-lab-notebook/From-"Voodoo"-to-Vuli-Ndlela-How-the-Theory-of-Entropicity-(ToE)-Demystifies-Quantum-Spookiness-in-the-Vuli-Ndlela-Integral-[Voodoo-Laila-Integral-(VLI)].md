@@ -146,7 +146,7 @@ The term appears in Obidi’s theoretical framework attempting to reconcile **Ei
 The Vuli‑Ndlela Integral is described as a mathematical construction that embeds **entropic constraints** into quantum histories—modifying how quantum states evolve by treating **entropy as a fundamental dynamical quantity** rather than a statistical descriptor.
 
 ### Motivation
-**Obidi argues that many paradoxes in quantum mechanics—wave‑function collapse, measurement, entanglement—arise because traditional formulations ignore this underlying entropic field. ** 
+**Obidi argues that many paradoxes in quantum mechanics—wave‑function collapse, measurement, entanglement—arise because traditional formulations ignore this underlying entropic field.** 
 
 The integral is meant to formalize how **entropy shapes quantum behavior**.
 
