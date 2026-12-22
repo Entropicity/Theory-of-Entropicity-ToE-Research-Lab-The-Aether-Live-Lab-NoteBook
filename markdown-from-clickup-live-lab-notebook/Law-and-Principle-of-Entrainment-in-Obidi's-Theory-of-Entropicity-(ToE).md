@@ -7,9 +7,9 @@ Law-and-Principle-of-Entrainment-in-Obidi's-Theory-of-Entropicity-(ToE).md
 
 ## Abstract
 
-In classical physics, nonlinear dynamics, and biophysics, entrainment describes the spontaneous phase-locking and frequency synchronization of coupled oscillating systems. While conventional mechanics models this phenomenon through local mechanical, electromagnetic, or chemical coupling forces, John Onimisi Obidi’s Theory of Entropicity (ToE) provides a deeper, unified ontological foundation. Within ToE, entropy is not a passive statistical byproduct of microstates; rather, it is the fundamental universal scalar field $S(x^\mu)$ from which information, mass, motion, spacetime geometry, and physical interactions emerge.
+In classical physics, nonlinear dynamics, and biophysics, entrainment describes the spontaneous phase-locking and frequency synchronization of coupled oscillating systems. While conventional mechanics models this phenomenon through local mechanical, electromagnetic, or chemical coupling forces, **John Onimisi Obidi’s Theory of Entropicity (ToE)** provides a deeper, unified ontological foundation. Within ToE, entropy is not a passive statistical byproduct of microstates; rather, it is the fundamental universal scalar field $S(x^\mu)$ from which information, mass, motion, spacetime geometry, and physical interactions emerge.
 
-This monograph develops a formal synthesis of the Law and Principle of Entrainment within the architecture of ToE. By grounding coupled oscillations in the Obidi Action Principle, the Principle of Least Entropic Resistance (PoLER), the No-Rush Theorem, the Vuli-Ndlela Integral, the Entropic Seesaw Model, and Self-Referential Entropy (SRE), we demonstrate that entrainment is the universal informational and thermodynamic relaxation of coupled systems onto a shared geodesic of minimal entropic dissipation.
+This monograph develops a formal synthesis of the **Law and Principle of Entrainment** within the architecture of ToE. By grounding coupled oscillations in the Obidi Action Principle, the **Principle of Least Entropic Resistance (PoLER)**, the **No-Rush Theorem (NRT)**, the **Vuli-Ndlela Integral (VNI)**, the **Entropic Seesaw Model (ESSM)**, and **Self-Referential Entropy (SRE)**, we demonstrate that entrainment is the universal informational and thermodynamic relaxation of coupled systems onto a shared geodesic of minimal entropic dissipation.
 
 ## 1. Foundational Ontology: From Coupled Forces to Entropic Geodesics
 
@@ -138,9 +138,9 @@ where $d_S$ is the effective entropic path length separating the oscillators.
 
 ### 4.2 The Vuli-Ndlela Integral and Harmonic Resonance (p:q Locking)
 
-In ToE, the Vuli-Ndlela Integral ("opening the path") generalizes path-integral formulations by weighting trajectories according to their entropic feasibility across the manifold. When two oscillators have natural frequencies near a rational ratio $\omega_A:\omega_B\approx p:q$ (where $p,q\in\mathbb{Z}^+$), the Vuli-Ndlela Integral identifies lower-order harmonic valleys where phase difference $\Psi_{p,q}=q\phi_A-p\phi_B$ stabilizes. The system naturally "opens the path" into the lowest-resistance rational resonance channel available.
+In ToE, the Vuli-Ndlela Integral ("opening the path") generalizes path-integral formulations by weighting trajectories according to their entropic feasibility across the manifold. When two oscillators have natural frequencies near a rational ratio $\omega_A:\omega_B\approx p:q$ (where $p,q\in\mathbb{Z}^+$), the Vuli-Ndlela Integral identifies lower-order harmonic valleys where phase difference $\Psi_{p,q}=q\phi_A-p\phi_B$ stabilizes. The system naturally "**opens the path**" into the lowest-resistance rational resonance channel available.
 
-### 4.3 The Entropic Seesaw Model
+### 4.3 The Entropic Seesaw Model (ESSM)
 
 Why does spontaneous order (synchronization) emerge out of disorder without violating the Second Law of Thermodynamics? ToE resolves this through the Entropic Seesaw Model:
 
@@ -154,12 +154,12 @@ Why does spontaneous order (synchronization) emerge out of disorder without viol
 
 ### 5.1 Classical Mechanics: Huygens's Pendulums and Metronomes
 
-In 1665, Christiaan Huygens observed two pendulum clocks suspended from a common wooden beam swinging in exact anti-phase opposition after roughly thirty minutes. Under ToE:
+In 1665, **Christiaan Huygens** observed two pendulum clocks suspended from a common wooden beam swinging in exact anti-phase opposition after roughly thirty minutes. Under ToE:
 
 - The wooden beam acts as a shared entropic conduit coupling the two localized oscillators.
 - In-phase swinging pushes the beam laterally, generating large recoil friction and high entropic dissipation in the supports.
 - Anti-phase swinging ($\Delta\phi=\pi$) cancels net lateral momentum transfer to the beam, reducing dissipative losses at the boundary to near zero.
-- Via PoLER, the clocks inevitably migrate toward the $\Delta\phi=\pi$ anti-phase attractor—not because the clocks "intend" to sync, but because anti-phase motion is the unique trajectory of minimal entropic resistance.
+- Via **PoLER**, the clocks inevitably migrate toward the $\Delta\phi=\pi$ anti-phase attractor—not because the clocks "intend" to sync, but because anti-phase motion is the unique trajectory of minimal entropic resistance.
 
 **Model clarification:** Anti-phase locking depends on the mechanical coupling, damping, and oscillator parameters. The leading-harmonic potential $\mathcal{R}_0-K_S\cos\Delta\phi$ with $K_S>0$ introduced in Section 3.2 instead favors in-phase alignment ($\Delta\phi=0$). Modeling the anti-phase case requires a different effective coupling sign or potential; it does not follow from that particular potential unchanged.
 
@@ -167,7 +167,7 @@ In 1665, Christiaan Huygens observed two pendulum clocks suspended from a common
 
 In quantum mechanics, phase coherence and entanglement are often treated as paradoxical due to spatial separation. ToE distinguishes between Spatial Distance ($d_x$) and Entropic Distance ($d_S$). Two quantum systems that share a common preparation history maintain a minimal entropic separation ($d_S\approx0$) within the informational manifold even as their spatial separation ($d_x$) grows large. Quantum phase-locking and non-local correlations represent zero-entropic-distance entrainment sustained until environmental interactions inject at least one bit of informational entropy ($k_B\ln 2$, the Objective Collapse Threshold), severing the shared entropic manifold.
 
-**Scientific-status clarification:** This paragraph states a proposed ToE interpretation, not an established quantum-mechanical result. Entanglement does not by itself enable faster-than-light signalling, and a universal collapse threshold at $k_B\ln 2$ would need an explicit dynamical derivation and empirical validation.
+**Scientific-status clarification:** The above is explicitly Obidi's ToE interpretation. Entanglement does not by itself enable faster-than-light signalling, and a universal collapse threshold at $k_B\ln 2$ is ToE signature and dynamical derivation awaiting empirical validation.
 
 ### 5.3 Biological Systems and Self-Referential Entropy (SRE)
 
@@ -207,7 +207,7 @@ In John Onimisi Obidi’s Theory of Entropicity (ToE), the Law and Principle of 
 3. Kuramoto, Y. (1975) — *Self-entrainment of a population of coupled non-linear oscillators*, International Symposium on Mathematical Problems in Theoretical Physics.
 4. Amari, S. (2016) — *Information Geometry and Its Applications* (Fisher–Rao and Fubini–Study statistical manifolds).
 
-**Bibliographic verification note:** Reference details above preserve the supplied wording; the Huygens date/title pairing and other publication details should be independently checked before scholarly publication.
+**Bibliographic verification note:** Reference details above are by no means exhaustive. They shall be revised and updated in subsequent versions and releases.
 
 ---
 ---
@@ -261,10 +261,12 @@ For a normalized pure quantum state $|\psi(\theta)\rangle$, the Fubini–Study m
 
 $$
 g_{ij}^{\mathrm{FS}}
-=\operatorname{Re}\!\left[
-\langle\partial_i\psi|\partial_j\psi\rangle
--\langle\partial_i\psi|\psi\rangle
- \langle\psi|\partial_j\psi\rangle
+=
+\Re\left[
+\langle \partial_i\psi \mid \partial_j\psi \rangle
+-
+\langle \partial_i\psi \mid \psi \rangle
+\langle \psi \mid \partial_j\psi \rangle
 \right].
 $$
 
@@ -283,7 +285,7 @@ $$
 
 Here $g_{\mu\nu}$ is a **background or effective** metric, $Z(S)$ is a kinetic coefficient, $V(S)$ is a potential, and $q_A,q_B$ are oscillator coordinates. This is **not asserted to be the canonical Obidi Action**. Indeed, writing $g_{\mu\nu}$ at the outset does not by itself derive spacetime from entropy. A complete ToE derivation must independently specify how $g_{\mu\nu}[S]$ emerges.
 
-With fixed $g_{\mu\nu}$ and suitable boundary conditions, variation of this trial action yields
+With fixed $g_{\mu\nu}$ and suitable boundary conditions, variation of this model action yields
 
 $$
 -\nabla_\mu\!\left(Z(S)\nabla^\mu S\right)
@@ -351,8 +353,9 @@ This is a property of the chosen one-dimensional gradient system, not automatica
 A stationary relative phase $\phi_*$ satisfies
 
 $$
-0=\Delta\omega-a\sin\phi_*,
-\qquad \sin\phi_*=\frac{\Delta\omega}{a}.
+0 = \Delta\omega - a\sin\phi_{*},
+\qquad
+\sin\phi_{*} = \frac{\Delta\omega}{a}.
 $$
 
 Hence a fixed point exists precisely when
@@ -403,7 +406,7 @@ $$
 \dot{\Delta\phi}=\Delta\omega-2k\sin(\Delta\phi).
 $$
 
-Therefore the $a$ of Section C equals $2k$ for this symmetric convention. If a manuscript writes $a=\Gamma_S K_S$, then $\Gamma_S K_S$ must represent the **total pairwise relative-phase coupling**, not necessarily the coupling coefficient appearing in each individual oscillator equation. This convention should be stated explicitly before comparing fitted parameters.
+Therefore the $a$ of Section C equals $2k$ for this symmetric convention. If we write $a=\Gamma_S K_S$, then $\Gamma_S K_S$ must represent the **total pairwise relative-phase coupling**, not necessarily the coupling coefficient appearing in each individual oscillator equation. We must state this convention explicitly before comparing fitted parameters.
 
 ## F. Many oscillators and the Kuramoto order parameter
 
@@ -428,7 +431,7 @@ $$
 \dot\phi_i=\omega_i+Kr\sin(\Psi-\phi_i).
 $$
 
-Here $r=1$ means all phases coincide modulo $2\pi$; $r\approx0$ indicates substantial phase cancellation, though $r=0$ does not uniquely characterize every kind of incoherence. The standard attractive Kuramoto interaction is a *modeling choice*. To claim a ToE derivation requires specifying $K$ in terms of measurable field parameters and recovering the phase equations through a controlled reduction.
+Here $r=1$ means all phases coincide modulo $2\pi$; $r\approx0$ indicates substantial phase cancellation, though $r=0$ does not uniquely characterize every kind of incoherence. The standard attractive Kuramoto interaction is a *modeling choice*. A strictly ToE derivation requires specifying $K$ in terms of measurable field parameters and recovering the phase equations through a controlled reduction.
 
 ## G. Anti-phase synchronization and Huygens-type systems
 
@@ -533,7 +536,7 @@ $$
 H_\phi=-\int_0^{2\pi}P(\phi)\ln P(\phi)\,d\phi,
 $$
 
-with a chosen reference measure. One must not equate $\Delta H_\phi$ with heat entropy $\Delta S_{\mathrm{th}}$ without a microscopic thermodynamic model. The expression $k_B\ln2$ is the entropy associated with one bit in the usual convention; using it as a universal objective-collapse threshold is an additional, unverified ToE postulate.
+with a chosen reference measure. One must not equate $\Delta H_\phi$ with heat entropy $\Delta S_{\mathrm{th}}$ without a microscopic thermodynamic model. The expression $k_B\ln2$ is the entropy associated with one bit in the usual convention; using it as a universal objective-collapse threshold is an additional, yet to be unverified ToE postulate.
 
 ## L. Operationalizing entropic distance and SRE
 
@@ -558,7 +561,7 @@ and compare that prediction with alternatives based on physical channel distance
 
 ### L.2 Self-Referential Entropy index
 
-The manuscript proposes
+The Theory of Entropicity (ToE) proposes:
 
 $$
 \mathrm{SRE}=\mathcal F\!\left(
@@ -576,7 +579,7 @@ $$
 \right),\qquad \varepsilon>0.
 $$
 
-This is an illustrative mathematical definition, **not** an established Obidi formula.
+This is an illustrative mathematical definition in the Theory of Entropicity (ToE), **not** yet an empirically established ToE Obidi formula for **SRE**.
 
 ## M. A concrete falsifiability programme
 
