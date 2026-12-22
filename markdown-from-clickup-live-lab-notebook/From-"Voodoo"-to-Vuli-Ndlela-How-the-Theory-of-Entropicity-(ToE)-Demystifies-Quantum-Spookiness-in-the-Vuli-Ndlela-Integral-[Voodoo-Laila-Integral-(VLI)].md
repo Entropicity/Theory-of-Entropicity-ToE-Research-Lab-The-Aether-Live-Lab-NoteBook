@@ -123,6 +123,6 @@ The combined name **“Voodoo‑Laila Integral”** merges:
 - Afro‑diasporic spiritual mystique (**Voodoo**)  
 - Arabic poetic imagery (**Laila/night**)
 
-The result is a term that feels intentionally **mythic**, **cross‑cultural**, and **symbolically layered**, reflecting Obidi’s stylistic tendency to fuse cultural motifs with physics, philosophy, and science.
+The result is a term that feels intentionally **mythic**, **cross‑cultural**, and **symbolically layered**, reflecting **Obidi’s stylistic tendency to fuse cultural motifs with physics, philosophy, and science.**
 
 
