@@ -260,11 +260,8 @@ $$
 For a normalized pure quantum state $|\psi(\theta)\rangle$, the Fubini–Study metric can be written
 
 $$
-g_{ij}^{\mathrm{FS}}
-=
-\Re\left[
-\langle \partial_i\psi \mid \partial_j\psi \rangle
--
+g_{ij}^{\mathrm{FS}}=
+\Re\left[\langle \partial_i\psi \mid \partial_j\psi \rangle-
 \langle \partial_i\psi \mid \psi \rangle
 \langle \psi \mid \partial_j\psi \rangle
 \right].
@@ -353,8 +350,7 @@ This is a property of the chosen one-dimensional gradient system, not automatica
 A stationary relative phase $\phi_*$ satisfies
 
 $$
-0 = \Delta\omega - a\sin\phi_{*},
-\qquad
+0 = \Delta\omega - a\sin\phi_{*},\qquad
 \sin\phi_{*} = \frac{\Delta\omega}{a}.
 $$
 
