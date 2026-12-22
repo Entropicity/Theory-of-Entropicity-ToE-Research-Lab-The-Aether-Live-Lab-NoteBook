@@ -133,7 +133,7 @@ The result is a term that feels intentionally **mythic**, **cross‑cultural**, 
 
 # Voodoo‑Laila Integral
 
-“**Voodoo‑Laila Integral**” refers to a concept inside **John Onimisi Obidi’s _Theory of Entropicity_**, where it appears as an alternative name for the **Vuli‑Ndlela Integral**—a proposed mathematical device meant to introduce **entropic constraints** into quantum histories.
+“**Voodoo‑Laila Integral**” refers to a concept inside **John Onimisi Obidi’s _Theory of Entropicity (ToE)_**, where it appears as an alternative name for the **Vuli‑Ndlela Integral**—a proposed mathematical device meant to introduce **entropic constraints** into quantum histories.
 
 ---
 
@@ -146,7 +146,8 @@ The term appears in Obidi’s theoretical framework attempting to reconcile **Ei
 The Vuli‑Ndlela Integral is described as a mathematical construction that embeds **entropic constraints** into quantum histories—modifying how quantum states evolve by treating **entropy as a fundamental dynamical quantity** rather than a statistical descriptor.
 
 ### Motivation
-Obidi argues that many paradoxes in quantum mechanics—wave‑function collapse, measurement, entanglement—arise because traditional formulations ignore this underlying entropic field.  
+**Obidi argues that many paradoxes in quantum mechanics—wave‑function collapse, measurement, entanglement—arise because traditional formulations ignore this underlying entropic field. ** 
+
 The integral is meant to formalize how **entropy shapes quantum behavior**.
 
 ---
@@ -155,6 +156,7 @@ The integral is meant to formalize how **entropy shapes quantum behavior**.
 
 ### Einstein vs. Bohr
 Obidi’s work is framed as a resolution to the century‑long debate between **Einstein (objective reality)** and **Bohr (measurement contextuality)**.  
+
 The entropic field is proposed as the missing layer that makes both perspectives compatible.
 
 ### Quantum Reconstruction
