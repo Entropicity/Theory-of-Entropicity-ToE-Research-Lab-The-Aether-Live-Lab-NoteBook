@@ -35,7 +35,7 @@ True to its ***Zulu/Nguni*** name, **Vuli-Ndlela** opens a clear geometric pathw
 
 > # In the broader literary tapestry of Obidi’s writings—where rigorous mathematical formalism shares the stage with poetic reflection and a philosophical **"Long Walk to Freedom"**—the contrast between ***"Voodoo-Laila Integral (VLI)"*** and **Vuli-Ndlela Integral (VNI)** captures the very spirit of scientific discovery.
 
-> # Every paradigm shift begins by **confronting phenomena that appear indistinguishable from sorcery.** By giving the unknown a playful, ***mythic moniker*** before revealing its disciplined entropic architecture, we mirror the journey of physics itself: turning the "spooky" into the intelligible, and clearing a path where none seemed possible before.
+> # Every paradigm shift begins by **confronting phenomena that appear indistinguishable from sorcery.** By giving the unknown a playful, ***mythic moniker*** before revealing its disciplined **entropic architecture,** Obidi unmistakeably mirrors the journey of physics itself: turning the "spooky" into the intelligible, and clearing a path where none seemed possible before.
 
 -----
 -----
@@ -50,7 +50,7 @@ The **"Voodoo-Laila Integral (VLI)"** is an intentional euphemism (likely a play
 That actually fits the physics remarkably well:
 
 ### • Bridging Einstein's "Spooky Action": 
-Since the Vuli-Ndlela Integral replaces instantaneous, non-local "spooky" collapse with a finite, entropy-governed transition across an underlying entropic field, calling it the "Voodoo-Laila Integral" playfully captures how it demystifies quantum "voodoo" into a concrete thermodynamic mechanism.
+Since the Vuli-Ndlela Integral replaces instantaneous, non-local "spooky" collapse with a finite, entropy-governed transition across an underlying entropic field, calling it the "Voodoo-Laila Integral" playfully captures how it demystifies **quantum "voodoo"** into a concrete **thermodynamic mechanism.**
 
 ### • "Opening the Way" (Vuli-Ndlela):
 Beneath the **playful moniker**, the core function remains the same—constraining quantum histories to physically admissible, entropy-respecting paths so that quantum mechanics, gravity, and the arrow of time unify seamlessly.
