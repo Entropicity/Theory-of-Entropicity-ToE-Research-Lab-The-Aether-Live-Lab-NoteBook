@@ -1,6 +1,6 @@
-# How John Onimisi Obidi Seeks to Reconcile Einstein and Bohr: The Theory of Entropicity (ToE) and the Great Quantum Debate [The Vuli-Ndlela Integral (VNI) - [euphemistically called the Voodoo-Laila Integral (VLI)]
+# How John Onimisi Obidi Seeks to Reconcile Einstein and Bohr: The Theory of Entropicity (ToE) and the Great Quantum Debate [The Vuli-Ndlela Integral (VNI) - euphemistically called the Voodoo-Laila Integral (VLI)]
 
-How-John-Onimisi-Obidi-Seeks-to-Reconcile-Einstein-and-Bohr-The-Theory-of-Entropicity-(ToE)-and-the-Great-Quantum-Debate-[The-Vuli-Ndlela-Integral-(VNI)-[euphemistically-called-the-Voodoo-Laila-Integral-(VLI)].md
+How-John-Onimisi-Obidi-Seeks-to-Reconcile-Einstein-and-Bohr-The-Theory-of-Entropicity-(ToE)-and-the-Great-Quantum-Debate-[The-Vuli-Ndlela-Integral-(VNI)-euphemistically-called-the-Voodoo-Laila-Integral-(VLI)].md
 
 
 > # [## The Vuli-Ndlela [Voodoo-Laila] Integral: Introducing Entropic Constraints into Quantum Histories]. Among the distinctive mathematical constructions proposed in Obidi's Theory of Entropicity (ToE) is the Vuli-Ndlela Integral (VNI) - [euphemistically called the Voodoo-Laila Integral (VLI)].
