@@ -126,3 +126,42 @@ The combined name **“Voodoo‑Laila Integral”** merges:
 The result is a term that feels intentionally **mythic**, **cross‑cultural**, and **symbolically layered**, reflecting **Obidi’s stylistic tendency to fuse cultural motifs with physics, philosophy, and science.**
 
 
+------
+------
+
+# Scholium
+
+# Voodoo‑Laila Integral
+
+“**Voodoo‑Laila Integral**” refers to a concept inside **John Onimisi Obidi’s _Theory of Entropicity_**, where it appears as an alternative name for the **Vuli‑Ndlela Integral**—a proposed mathematical device meant to introduce **entropic constraints** into quantum histories.
+
+---
+
+## What the Voodoo‑Laila (Vuli‑Ndlela) Integral Is
+
+### Origin
+The term appears in Obidi’s theoretical framework attempting to reconcile **Einstein’s realism** with **Bohr’s contextualism** by positing a deeper, continuous **entropic field** underlying quantum phenomena.
+
+### Purpose
+The Vuli‑Ndlela Integral is described as a mathematical construction that embeds **entropic constraints** into quantum histories—modifying how quantum states evolve by treating **entropy as a fundamental dynamical quantity** rather than a statistical descriptor.
+
+### Motivation
+Obidi argues that many paradoxes in quantum mechanics—wave‑function collapse, measurement, entanglement—arise because traditional formulations ignore this underlying entropic field.  
+The integral is meant to formalize how **entropy shapes quantum behavior**.
+
+---
+
+## Context Within the Theory of Entropicity
+
+### Einstein vs. Bohr
+Obidi’s work is framed as a resolution to the century‑long debate between **Einstein (objective reality)** and **Bohr (measurement contextuality)**.  
+The entropic field is proposed as the missing layer that makes both perspectives compatible.
+
+### Quantum Reconstruction
+The theory attempts to rebuild physics [quantum mechanics] from the ground up, with **entropy treated as a continuous physical field** influencing spacetime geometry, interactions, and information flow.
+
+### Role of the Integral
+The Voodoo‑Laila Integral is one of the **distinctive mathematical constructions** used to encode how this entropic field interacts with quantum histories.  
+
+
+
