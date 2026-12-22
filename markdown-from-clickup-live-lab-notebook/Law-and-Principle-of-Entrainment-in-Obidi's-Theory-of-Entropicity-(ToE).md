@@ -257,7 +257,7 @@ $$
 ds_{\mathrm{FR}}^2=g_{ij}^{\mathrm{FR}}(\theta)\,d\theta^i d\theta^j.
 $$
 
-For a normalized pure quantum state $|\psi(\theta)\rangle$, the Fubini–Study metric can be written
+For a normalized pure quantum state $|\psi(\theta)\rangle$, the Fubini–Study metric can be written as
 
 $$
 g_{ij}^{\mathrm{FS}}=
@@ -350,8 +350,9 @@ This is a property of the chosen one-dimensional gradient system, not automatica
 A stationary relative phase $\phi_*$ satisfies
 
 $$
-0 = \Delta\omega - a\sin\phi_{*},\qquad
-\sin\phi_{*} = \frac{\Delta\omega}{a}.
+0 = \Delta\omega - a\sin\phi_{\mathrm{eq}},
+\qquad
+\sin\phi_{\mathrm{eq}} = \frac{\Delta\omega}{a}.
 $$
 
 Hence a fixed point exists precisely when
