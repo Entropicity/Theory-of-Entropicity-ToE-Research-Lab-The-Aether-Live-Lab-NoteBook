@@ -1,6 +1,7 @@
 # The No‑Rush Theorem (NRT) and No-Go Theorem (NGT) Introduced by John Onimisi Obidi in the Theory of Entropicity (ToE)
 
 The-No‑Rush-Theorem-(NRT)-and-No-Go-Theorem-(NGT)-Introduced-by-John-Onimisi-Obidi-in-the-Theory-of-Entropicity-(ToE).md
+
 ---
 
 ## Overview
@@ -151,8 +152,8 @@ Reality is **objective but entropically conditioned**, meaning phenomena are rea
 
 ---
 
-====
-====
+---
+---
 
 # Scholium
 
