@@ -283,6 +283,9 @@ Metric‑fundamentality assumes that the spacetime metric is the foundational st
 
 Locality plays a subtler role. It can coexist with metric‑fundamentality, producing a familiar geometric universe. It can also coexist with entropic‑field primacy, producing a universe where entropic gradients define causal influence. But locality cannot survive if both metric‑fundamentality and entropic‑field primacy are assumed together. The attempt to combine them collapses into contradiction, and locality is the first casualty.
 
+Locality cannot survive the simultaneous assumption of metric‑fundamentality and entropic‑field primacy because locality requires a single, consistent causal structure.
+Metric‑fundamentality and entropic‑field primacy generate incompatible causal structures, so the theory loses any coherent definition of locality.
+
 The philosophical implications of NGT are far‑reaching. It forces a choice between two incompatible visions of reality: a geometric universe or an entropic universe. If one accepts entropic‑field primacy, then geometry must be emergent rather than fundamental. This aligns NGT with the Non‑Geometric Theory interpretation. Likewise, if geometry is emergent, then systems cannot be reduced to geometric parts, aligning NGT with the Non‑Reductionist Theory interpretation.
 
 NGT also reshapes epistemology. Geometric descriptions—coordinates, metrics, spacetime diagrams—are not fundamental truths but approximations that hold only in regimes where entropic gradients produce stable geometric behavior. Causality, too, becomes entropic rather than geometric. Events influence one another through entropic flow, not through fixed spacetime intervals.
