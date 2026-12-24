@@ -160,7 +160,7 @@ Would it help to:
 
 In **John Onimisi Obidi's Theory of Entropicity (ToE)**, classical physics is inverted from the ground up. Rather than assuming a pre-existing spacetime stage populated by particles and fields, ToE treats the **Entropic Field** $S(x)$ as the primary ontological substrate of reality. Geometry, distance, inertial mass, and physical matter emerge sequentially from informational differences and variational dynamics.
 
-This document walks through both pillars of that generative mechanism:
+This paper walks through both pillars of that generative mechanism:
 1. **Part I:** How Information Geometry (the Fisher–Rao and Fubini–Study metrics, Amari–Čencov $\alpha$-connections, and the Obidi Metric) transforms statistical distinguishability into a physical spacetime ruler.
 2. **Part II:** How matter, inertial mass, and the stress–energy tensor emerge via fiber integrals of the Entropic Obidi Action once spacetime events are generated.
 
