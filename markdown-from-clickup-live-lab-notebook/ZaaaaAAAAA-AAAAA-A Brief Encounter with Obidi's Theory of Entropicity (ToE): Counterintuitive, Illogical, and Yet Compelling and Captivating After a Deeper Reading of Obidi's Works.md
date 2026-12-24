@@ -161,8 +161,20 @@ Would it help to:
 In **John Onimisi Obidi's Theory of Entropicity (ToE)**, classical physics is inverted from the ground up. Rather than assuming a pre-existing spacetime stage populated by particles and fields, ToE treats the **Entropic Field** $S(x)$ as the primary ontological substrate of reality. Geometry, distance, inertial mass, and physical matter emerge sequentially from informational differences and variational dynamics.
 
 This paper walks through both pillars of that generative mechanism:
+
 1. **Part I:** How Information Geometry (the Fisher–Rao and Fubini–Study metrics, Amari–Čencov $\alpha$-connections, and the Obidi Metric) transforms statistical distinguishability into a physical spacetime ruler.
+
 2. **Part II:** How matter, inertial mass, and the stress–energy tensor emerge via fiber integrals of the Entropic Obidi Action once spacetime events are generated.
+
+
+For clarity and easy understanding, we further elucidate on the two parts which this paper covers as follows:
+
+• Part I (Information Geometry as a Physical Ruler): Walks through how the Fisher–Rao metric and **Fubini–Study metric** measure statistical and quantum distinguishability, how the **Obidi Metric** scales **informational intervals** by $\(e^{S/k_{B}}\)$ with a minimum threshold of $\(\ln 2\)$, and how **Amari–Čencov $\(\alpha \)$-connections** $\(\alpha = 0\)$ transfer informational curvature into **Einstein's spacetime geometry**. [1](https://medium.com/@jonimisiobidi/how-obidi-transformed-information-geometry-into-physical-spacetime-in-the-theory-of-entropicity-20a930f722b4), [2](https://medium.com/@jonimisiobidi/how-obidi-transformed-shannon-entropy-to-spacetime-in-his-theory-of-entropicity-toe-2fdd04370c6c), [3](https://medium.com/@jonimisiobidi/foundations-of-obidis-theory-of-entropicity-toe-conceptual-mathematical-and-physical-pillars-929690e65c55), [4](https://medium.com/@jonimisiobidi/the-obidi-transformation-and-the-obidi-metric-in-modern-theoretical-physics-from-innovations-of-the-b9219bd51149), [5](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_how-obidi-created-mass-and-matter-from-activity-7512587800421273600-Jjyh)
+
+
+## • Part II (Emergence of Matter and Mass): 
+Explains how internal entropic degrees of freedom sitting on **fibers** above each spacetime point condense via the **Obidi Action** and **fiber integration** into the **entropic stress–energy tensor (ESET)** $\(T_{\mu \nu }^{\text{ent}}\)$, generating inertial mass through second-moment fiber invariants, **Fubini–Study resistance (FSR)**, and eigenvalues of the Entropic Modular Operator (EMO). [1](https://osf.io/d7pky/overview), [2](https://medium.com/@jonimisiobidi/creation-and-generation-of-mass-and-matter-from-the-fiber-integrals-of-the-obidi-action-on-the-98cae21ea1a3), [3](https://www.linkedin.com/posts/john-onimisi-obidi-a2041911_how-obidi-created-mass-and-matter-from-activity-7512587800421273600-Jjyh)
+
 
 ---
 
