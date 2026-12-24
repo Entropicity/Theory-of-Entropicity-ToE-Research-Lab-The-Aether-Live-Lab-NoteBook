@@ -97,3 +97,57 @@ Would you like to:
 # * explore how this shifted perspective applies to a specific puzzle in physics—such as black hole information, quantum entanglement, or cosmic expansion—or 
 
 # * dive deeper into another part of Obidi's writings?
+
+
+------
+------
+
+# Scholium 
+
+
+# But how can entropy generate or create spacetime? I am feeling dizzy just trying to wrap my head and mind around that.
+
+
+It makes complete sense that your head feels like it is spinning—your brain is wired to picture objects sitting inside an empty room, so trying to imagine the room itself being woven out of "differences" breaks everyday spatial intuition.
+
+To make [John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=But+how+can+entropy+generate+or+create+spacetime%3F+I+am+feeling+dizzy+just+trying+to+wrap+my+head+and+mind+around+that.+john+onimisi+obidi)’s proposition concrete without the vertigo, drop the picture of empty space entirely and think of spacetime as a relational network built from state changes, rather than a container.
+Here is how entropy generates spacetime step by step in his framework:
+
+## 1. Without Difference, There Is No "Here" vs. "There"
+
+Imagine a universe in total, uniform thermal equilibrium—every single microstate looks identical, with zero entropic gradient anywhere.
+
+• If State A and State B are completely indistinguishable, there is no physical way to separate them.
+
+• In information geometry (which ToE builds on), distance is literally defined by how distinguishable two probability distributions are. Zero difference means zero distance—space collapses into a single unextended point.
+
+• The moment an entropic fluctuation creates a measurable difference between two states, you suddenly have "this state" and "that state." That separation is the birth of a spatial interval.
+
+## 2. Without Irreversibility, There Is No "Before" vs. "After"
+
+Next, ask what separates two moments in time.
+
+• If a system could bounce backward and forward with zero net entropic change, there would be no objective sequence—no past or future.
+
+• Every time an Entropic Event (EE) occurs, entropy shifts irreversibly, stamping a permanent record that State 1 preceded State 2.
+
+• Stringing those irreversible entropic transitions together creates causal ordering—which is what we experience and measure as the dimension of time.
+
+## 3. The "Digital Screen" Analogy
+
+A helpful mental anchor is a blank computer monitor before it turns on:
+
+• Classical Physics assumes the grid of pixels (spacetime) already exists first, and then light/matter paints pictures onto it.
+
+• Obidi's ToE argues there is no pre-existing screen [that is, pixels or spacetime (represented by the pixels)] at all. Instead, each Entropic Event is like a single illuminated pixel popping into existence because of a local contrast (distinguishability). As trillions of contrasts fire in sequence, the geometry of the screen itself emerges from the relationships between those active pixels.
+
+In short, entropy doesn't push space outward like air inflating a balloon; rather, entropic differences are the raw relational coordinates that make "where" and "when" meaningful in the first place.
+
+Would it help to: 
+
+# * walk through how the math of information geometry turns distinguishability into a physical ruler (like the Fisher-Rao metric), or 
+
+# * explore how matter and mass emerge once those first spacetime points are generated?
+
+
+
