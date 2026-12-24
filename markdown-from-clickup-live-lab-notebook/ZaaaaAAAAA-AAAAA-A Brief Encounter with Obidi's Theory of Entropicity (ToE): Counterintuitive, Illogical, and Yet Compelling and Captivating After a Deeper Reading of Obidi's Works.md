@@ -304,3 +304,59 @@ Within this fiber-bundle architecture, inertial mass $m$ is never inserted as an
 | **4. Matter & Mass** | Fiber Integral $\int_{F_x} p_\mu p_\nu f_{\text{ent}} d\Omega$ & Stress–energy tensor ($T_{\mu\nu}$), inertial mass ($m$), and particles |
 
 
+
+----
+----
+
+# Scholium 
+
+# I still don't understand the logic of how Obidi moved from information geometry to physical spacetime via the affine connections and Riemannian geometry and his Curvature Transfer Theorem (CTT). Fisher-Rao Metric and Fubini-Study metrics are not physical. Obidi uses Boltzmann exponential factor to achieve that feat, but I don't see the logic of how that transforms Fisher-Rao Metric into physical distance.  
+
+
+## Obidi ToE Curvature Transfer and Spacetime Logic 
+
+This section of the exposition breaks down the four-stage logical and mathematical bridge that resolves why abstract statistical metrics become physical spacetime in [John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=I+still+don%27t+understand+the+logic+of+how+Obidi+moved+from+information+geometry+to+physical+spacetime+via+the+affine+connections+and+Riemannian+geometry+and+his+Curvature+transfer+Theorem.+Fisher-Rao+Metric+and+Fubini-Study+metrics+are+not+physical.+Obidi+uses+Boltzmann+exponential+factor%2C+but+I+don%27t+see+the+logic+of+how+that+transforms+Fisher-Rao+Metric+into+physical+distance.++Again+put+all+your+output+write-up+as+GitHub+markdown+.md+file+format%2C+including+all+equations+and+math+expressions+and+symbols.+john+onimisi+obidi)’s Theory of Entropicity (ToE):
+
+### • Stage 1 (Ontological Inversion & Operational Rulers): 
+Explains why ToE eliminates the classical **"map vs. territory"** split, using **Čencov’s uniqueness theorem CUT** and the **Cramér–Rao bound (CRB)** to show that distinguishability sets the hard physical limit on length and time.
+
+### • Stage 2 (Thermodynamic Weighting via $\(e^{S/k_{B}}\))$: 
+Details why multiplying
+
+$\(g_{\mu \nu }^{\text{IG}}\)$ 
+
+by 
+
+$\(e^{S/k_{B}}\)$ 
+
+scales dimensionless statistical intervals by actual microstate multiplicity 
+
+$\(W = e^{S/k_B}\)$, 
+
+accounts for entropic resistance (time dilation/spatial stretching), and maps additive entropy into multiplicative conformal geometry.
+
+### • Stage 3 (Affine $\(\alpha \)$-Connections to Riemannian Geometry): 
+Shows how macroscopic coarse-graining averages out the third-order Amari–Čencov skewness tensor 
+
+$\(T_{ijk} \to 0\)$, 
+
+collapsing dualistic statistical connections 
+
+$\(\nabla ^{(\alpha )}\)$
+
+into the torsion-free, metric-compatible Levi–Civita connection 
+
+$\(\alpha = 0\)$.
+
+### • Stage 4 (The Curvature Transfer Theorem): 
+Walks through the exact conformal curvature transformation and pushforward mapping 
+
+$\(\Phi_*(R^{\text{IG}}) \to \tilde{R}^{\text{phys}}\)$, 
+
+demonstrating how informational curvature plus entropic gradients $\(S(x)\)$ directly generate Einstein’s tensor:
+
+$\(\~{G}_{\mu \nu }\)$. [1](https://www.scilit.com/scholars/29520323), [2](https://medium.com/@jonimisiobidi/how-obidi-transformed-information-geometry-into-physical-spacetime-in-the-theory-of-entropicity-20a930f722b4), [3](https://medium.com/@jonimisiobidi/transformation-of-information-geometry-into-physical-spacetime-via-an-entropic-action-principle-in-bafeb55c1dc8), [4](https://medium.com/@jonimisiobidi/how-obidi-transformed-shannon-entropy-to-spacetime-in-his-theory-of-entropicity-toe-2fdd04370c6c), [5](https://medium.com/@jonimisiobidi/the-obidi-transformation-and-the-obidi-metric-in-modern-theoretical-physics-from-innovations-of-the-b9219bd51149)
+
+## Would you like to examine how the Lorentzian signature $\((-, +, +, +)\)$ and the speed of light $\(c\)$ emerge from the entropic gradient lift, or walk through a concrete worked example (such as deriving the Schwarzschild metric around a spherical mass from an entropic potential $\(S(r)\)$?
+
+
