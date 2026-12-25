@@ -486,10 +486,12 @@ Obidi resolves this non-Riemannian duality through **macroscopic coarse-graining
 
 ## Stage 4: The Logic of Obidi's Curvature Transfer Theorem (CTT)
 
-Now we reach the heart of your question: *How does the **Curvature Transfer Theorem (CTT)** rigorously prove that curvature calculated on an information manifold equals the physical gravitational curvature of spacetime?*
+Now we reach the heart of the question that has continued to befuddle readers new to Obidi's Theory of Entropicity (ToE): *How does the **Curvature Transfer Theorem (CTT)** rigorously prove that curvature calculated on an information manifold equals the physical gravitational curvature of spacetime?*
 
 ### 1. Defining Two Curvature Tensors
 * **Informational Riemann Curvature ($R^{\text{IG}}_{\rho\sigma\mu\nu}$):** Computed from the $\alpha = 0$ Levi–Civita connection of the statistical/entropic manifold $\mathcal{M}_{\text{IG}}$ (combining Fisher–Rao and Fubini–Study sectors). It measures **path-dependence of statistical inference**—if you transport a probability state around a closed loop of parameter variations, how much does the state fail to return to itself?
+
+
 * **Physical Spacetime Curvature ($R^{\text{phys}}_{\rho\sigma\mu\nu}$):** Computed from the Levi–Civita connection $\tilde{\Gamma}^\lambda_{\mu\nu}$ of the physical Obidi Metric $\tilde{g}_{\mu\nu} = e^{S/k_B} g^{\text{IG}}_{\mu\nu}$. It measures **tidal gravitational acceleration** between nearby physical worldlines.
 
 ### 2. The Conformal Curvature Transformation Identity
