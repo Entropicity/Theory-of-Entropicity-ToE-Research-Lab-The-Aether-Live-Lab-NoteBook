@@ -59,7 +59,7 @@ where the entropic force $F = T\,dS/dr$ is identified with $ma$ in the weak-fiel
 | Temperature | Unruh $T = \hbar a/2\pi c k_B$ | Emerges from field dynamics |
 | $G$ | Input parameter | Emerges as curvature-response coefficient |
 | Nature of derivation | Heuristic (no action) | Dynamical (action → EOM → limit) |
-| $G$'s origin | Assumed | **Ratio of field stiffness to curvature cost**/ |
+| $G$'s origin | Assumed | **Ratio of field stiffness to curvature cost** |
 
 ## The critical distinction between Erik Verlinde and John Onimisi Obidi: 
 Verlinde *assumes* $G$ and the holographic screen, then shows the force formula follows. Obidi *derives* $G$ from the entropic field's curvature-response properties and obtains both laws as **limits of a dynamical field equation**, not as consequences of a thermodynamic identity on a screen.
