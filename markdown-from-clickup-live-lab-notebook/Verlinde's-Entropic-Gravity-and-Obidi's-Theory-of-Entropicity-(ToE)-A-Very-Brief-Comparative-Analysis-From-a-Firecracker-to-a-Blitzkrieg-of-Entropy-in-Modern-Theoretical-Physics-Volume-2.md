@@ -12,7 +12,7 @@ Two proposals in modern theoretical physics share a provocative starting point: 
 - **Erik Verlinde's Entropic Gravity** (2010) reinterprets *one force* within an existing spacetime.
 - **John Onimisi Obidi's Theory of Entropicity (ToE)** (2025–) replaces *all of physics* — spacetime, matter, quantum mechanics, causality — with a single entropic substrate.
 
-This article provides a brief but structured comparative analysis of the two frameworks.
+This paper provides a brief but structured comparative analysis of the two frameworks.
 
 ---
 
