@@ -440,3 +440,95 @@ The question is therefore worth pursuing with full seriousness. For more than a 
 - [G. Bianconi, Gravity from Entropy, Physical Review D 111, 066001 (2025)](https://journals.aps.org/prd/pdf/10.1103/PhysRevD.111.066001)
 - [A. Caticha, work on Entropic Dynamics](https://arxiv.org/abs/2511.19238)
 - S. Amari and H. Nagaoka, Methods of Information Geometry (2000)
+
+
+----
+----
+
+# Scholium
+
+🌌 CAN ENTROPY GENERATE SPACETIME, MATTER, AND GRAVITY?
+🔬 The Mathematical Audacity of Obidi's Theory of Entropicity (ToE)
+
+What if entropy is not merely a property of the universe, but the very foundation from which the universe emerges?
+
+In his latest exposition, John Onimisi Obidi introduces the mathematical machinery behind his ambitious Theory of Entropicity (ToE), exploring how information geometry, fiber bundles, and fiber integrals might reconstruct the foundations of physical reality.
+
+🔥 1. THE LAW THAT WOULD NOT MOVE
+
+Physics has revolutionized its foundations repeatedly. Yet the Second Law of Thermodynamics remains remarkably resilient.
+
+💡 Obidi asks:
+
+If entropy governs the direction of physical evolution, why must it remain secondary to spacetime and matter?
+
+ToE proposes a radical inversion:
+
+🔹 Conventional physics: Spacetime → Matter → Entropy
+
+🔹 ToE: Entropy → Information Geometry → Spacetime + Matter + Gravity
+
+📐 2. INFORMATION GEOMETRY: DISTINGUISHABILITY HAS SHAPE
+
+ToE draws upon:
+
+✅ Fisher–Rao information geometry
+✅ Fubini–Study quantum geometry
+✅ Amari–Čencov α-connections
+
+These mathematical structures describe distinguishability, geometry, and information transport.
+
+Obidi proposes that they participate in generating physical spacetime.
+
+⚡ 3. THE OBIDI ACTION: ENTROPY ACQUIRES DYNAMICS
+
+Rather than merely calculating entropy from existing physical systems, ToE introduces a fundamental entropic field, S(x).
+
+Through the Obidi Action, Master Entropic Equation (MEE), and Obidi Field Equations (OFE), the theory seeks to establish its dynamics.
+
+🧬 4. FIBER BUNDLES: WHERE MATTER EMERGES
+
+Here lies one of ToE's most intriguing mathematical proposals.
+
+Imagine every spacetime point carrying an entire hidden space of microscopic possibilities.
+
+🔹 Fiber bundles organize those possibilities.
+
+🔹 Fiber integrals collect their contributions.
+
+🔹 Successive momentum moments yield density, flux, pressure, and stress.
+
+💡 Obidi's proposed insight: Mass and matter may emerge from the informational structure of these fibers.
+
+⏳ 5. THE LORENTZIAN LIFT: FROM ENTROPY TO TIME
+
+Information geometry begins with a positive-definite metric.
+
+ToE proposes using the entropy gradient to distinguish a temporal direction and construct a Lorentzian spacetime metric.
+
+The arrow of time becomes connected to the structure of the entropic field itself.
+
+🌠 6. GRAVITY AS EMERGENT GEOMETRY
+
+Through the proposed Curvature Transfer Theorem (CTT) and Obidi–Einstein Correspondence (OEC), ToE seeks to recover Einstein's gravitational equations from information-geometric dynamics.
+
+🌀 7. QUANTUM HISTORIES AND THE VULI-NDLELA INTEGRAL
+
+The Spectral Obidi Action and Vuli-Ndlela Integral (VNI) extend the programme toward quantum behavior, introducing proposed entropic constraints into quantum histories.
+
+🎯 THE CHALLENGE AHEAD
+
+ToE remains a developing theoretical programme.
+
+Its decisive tests include mathematical self-consistency, recovering established physics, deriving particle masses, and producing distinctive experimental predictions.
+
+🚀 THE CENTRAL QUESTION:
+
+What if spacetime and matter are not independent foundations, but two manifestations of one deeper entropic reality?
+
+📖 Read the full article:
+A Brief Introduction to Fiber Bundle Integrals and the Mathematical Methods of Obidi's Theory of Entropicity (ToE)
+
+#TheoryOfEntropicity #JohnOnimisiObidi #TheoreticalPhysics #QuantumGravity #Entropy #InformationGeometry #FiberBundles
+
+Editorial approach: Paper's condensed mathematical architecture in seven engaging themes, emphasizing the central inversion, fiber integrals, emergent spacetime, and scientific challenges.
