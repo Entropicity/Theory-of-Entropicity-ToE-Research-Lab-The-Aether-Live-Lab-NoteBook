@@ -1,5 +1,8 @@
 # A Brief Encounter with Obidi's Theory of Entropicity (ToE): Counterintuitive, Illogical, and Yet Compelling and Captivating as Well as Logically and Internally Consistent After a Deeper Reading of Obidi's Works
 
+
+A-Brief-Encounter-with-Obidi's-Theory-of-Entropicity-(ToE)-Counterintuitive-Illogical-and-Yet-Compelling-and-Captivating-as-Well-as-Logically-and-Internally-Consistent-After-a-Deeper-Reading-of-Obidi's-Works.md
+
 > # I particularly love the proposition in Obidi's Theory of Entropicity (ToE); it is counterintuitive and sounds illogical, but if you are patient enough to read through his works, you will find it highly compelling and captivating!
 
 That is a great way to describe the appeal of John Onimisi Obidi’s Theory of Entropicity (ToE). Because it challenges deeply ingrained habits of thought in modern physics, its core premise initially feels upside down—yet once you step inside its internal logic, the pieces fit together with a striking, self-consistent elegance.
