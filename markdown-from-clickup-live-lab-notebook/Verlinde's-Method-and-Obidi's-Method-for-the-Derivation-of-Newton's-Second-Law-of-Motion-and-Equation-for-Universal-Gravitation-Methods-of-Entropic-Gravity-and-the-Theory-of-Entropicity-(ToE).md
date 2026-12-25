@@ -184,15 +184,20 @@ The shared skeleton is the **Jacobson (1995) logic**: local horizon + $S \propto
 The choice is not arbitrary. It follows from a specific physical argument:
 
 **The problem with Verlinde's global screen:** A spherical holographic screen of radius $R$ enclosing mass $M$ is a *global* object. It requires:
+
 - Choosing where the screen sits (why $R$ and not $R + \epsilon$?)
+
 - Assuming the mass is in thermal equilibrium with the screen
+
 - Counting $N$ degrees of freedom and applying equipartition
 
 None of these are *local* — they depend on the global configuration.
 
 **Obidi's argument for locality:** The Rindler horizon exists at *every point* in spacetime, for *every accelerated observer*. It requires no global structure, no equilibrium assumption, no degree-of-freedom counting. The physics is encoded in:
 - The observer's acceleration $a$ (local, measurable)
+
 - The horizon's area (local, geometric)
+
 - The Clausius relation (local, thermodynamic)
 
 This makes the derivation **pointwise**: it works at any spacetime point, in any gravitational field, without reference to a global boundary.
@@ -201,7 +206,7 @@ This makes the derivation **pointwise**: it works at any spacetime point, in any
 
 ### 2. The Precise Rindler Geometry Behind the Area Change
 
-This is the step I glossed over. Here is the full logic from Jacobson (2011, arXiv:1104.2540), which Obidi follows:
+This is the step we glossed over previously. Now we hope to present the full logic from Jacobson (2011, arXiv:1104.2540), which Obidi follows, but with his own specific Entropic Field formulation:
 
 **Setup:** Consider a Rindler horizon at a distance $d = c^2/a$ from the accelerated observer. A mass $m$ sits at some distance from the horizon.
 
@@ -232,7 +237,7 @@ $$\left|\frac{\Delta S}{\Delta x}\right| = 2\pi\, k_B\,\frac{mc}{\hbar}$$
 
 ### 3. The Physical Picture: What Is Actually Happening?
 
-Let me describe the scenario in words:
+We shall now describe the scenario as follows in words:
 
 1. **An observer accelerates** with proper acceleration $a$ through flat spacetime.
 2. **A Rindler horizon appears** behind them, at distance $c^2/a$.
@@ -252,18 +257,18 @@ The "force" $F$ is not a fundamental interaction. It is the **thermodynamic resp
 
 ### 4. The Logical Structure: Is It Circular?
 
-This is the most important question. Let me trace the logical dependencies:
+This is the most important question. Let us trace the logical dependencies in the following way:
 
 **What is assumed (inputs):**
-- The Unruh effect (QFT in curved spacetime — well-established)
+- The **Unruh effect** (QFT in curved spacetime — well-established)
 
-- The Bekenstein–Hawking entropy-area law (black hole thermodynamics — well-established)
+- The **Bekenstein–Hawking** entropy-area law (black hole thermodynamics — well-established)
 
-- The Clausius relation $\delta Q = T\,dS$ (thermodynamics — definitional)
+- The **Clausius relation** $\delta Q = T\,dS$ (thermodynamics — definitional)
 
-- The Rindler geometry (special relativity — well-established)
+- The **Rindler geometry** (special relativity — well-established)
 
-- The equivalence principle (GR — well-established)
+- The **equivalence principle** (GR — well-established)
 
 **What is derived (outputs):**
 - $F = ma$ (Newton's second law)
@@ -285,7 +290,7 @@ This is the most important question. Let me trace the logical dependencies:
 
 ---
 
-### 5. The Deeper Difference from Verlinde: Not Just "Local vs. Global"
+### 5. The Deeper Difference of Obidi from Verlinde: Not Just "Local vs. Global"
 
 The difference is not merely one of scope. It is a difference in **what is doing the work**:
 
@@ -305,7 +310,7 @@ This is a subtle but important distinction:
 
 - In Obidi, the horizon is a *property of the observer's frame*. The mass changes the *observer's own horizon*. There is no separate screen.
 
-The second picture is more parsimonious: it uses fewer objects (one horizon, one mass, one observer) and fewer assumptions (no equipartition, no degree-of-freedom counting, no global equilibrium).
+The second picture is more parsimonious and austere: it uses fewer objects (one horizon, one mass, one observer) and fewer assumptions (no equipartition, no degree-of-freedom counting, no global equilibrium).
 
 ---
 
@@ -353,8 +358,8 @@ The deepest implication is not mathematical but *ontological*:
 
 > If $F = ma$ and $F = GMm/R^2$ are both consequences of the Clausius relation applied to a local Rindler horizon, then **inertia and gravity are not independent phenomena**. They are two facets of the same thermodynamic structure.
 
-This is stronger than "gravity is emergent" (which is what Verlinde says). It says: **inertia is also emergent**. The mass $m$ in $F = ma$ is not a fundamental property of matter — it is the coefficient that relates the entropic gradient to the force. In the full ToE framework, $m$ is a property of the entropic field's local configuration, not a primitive.
+> # This is stronger than "gravity is emergent" (which is what Verlinde says). It says: **inertia is also emergent**. The mass $m$ in $F = ma$ is not a fundamental property of matter — it is the coefficient that relates the entropic gradient to the force. In the full ToE framework, $m$ is a property of the entropic field's local configuration, not a primitive.
 
-This is the "blitzkrieg" in miniature: a derivation that was supposed to recover one force law ends up reinterpreting *two* fundamental concepts (inertia and gravity) as thermodynamic phenomena. The firecracker pops once. The blitzkrieg hits two fronts at once.
+> # This is the "blitzkrieg" in miniature: a derivation that was supposed to recover one force law ends up reinterpreting *two* fundamental concepts (inertia and gravity) as thermodynamic phenomena. The firecracker pops once. The blitzkrieg hits two fronts at once.
 
 
