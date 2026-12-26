@@ -90,7 +90,7 @@ It appears within **Obidi’s Theory of Entropicity (ToE)**, a radical and provo
 
 ## Why It Was Introduced
 ### **Problem with the standard Feynman path integral** — 
-In quantum mechanics, the Feynman path integral sums over all possible paths a particle can take, weighting each by the phase factor eiS/ℏ. 
+In quantum mechanics, the Feynman path integral sums over all possible paths a particle can take, weighting each by the phase factor $`e^{iS/\hbar}`$. 
 
 This formulation is **time‑symmetric**, meaning it does not inherently encode the **thermodynamic arrow of time**. 
 
@@ -258,8 +258,7 @@ $\longrightarrow$
 ### Obidi’s Vuli‑Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI):
 **Quantum dynamics is *already* entropy‑weighted**
 
-This is a conceptual inversion.
-
+**This is a conceptual inversion.**
 ---
 
 ## 1. How mainstream physics incorporates entropy
