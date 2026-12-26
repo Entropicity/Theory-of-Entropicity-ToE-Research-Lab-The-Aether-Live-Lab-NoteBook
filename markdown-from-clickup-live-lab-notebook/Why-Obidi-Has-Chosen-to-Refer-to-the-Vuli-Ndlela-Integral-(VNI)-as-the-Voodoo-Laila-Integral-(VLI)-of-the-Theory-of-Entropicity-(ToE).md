@@ -32,4 +32,4 @@ Obidi called the Vuli‑Ndlela Integral the “Voodoo‑Laila Integral” becaus
 
 Obidi’s adoption of the “Voodoo‑Laila” phrasing is not just a linguistic quirk—it reflects his blending of mathematical innovation with cultural storytelling. The name signals his willingness to incorporate metaphor and identity into theoretical physics, while the underlying integral remains a rigorous attempt to modify quantum mechanics through entropy.
 
-What aspect of the Theory of Entropicity would you like to explore next—its physical implications, mathematical structure, or its connection to quantum gravity?
+What aspect of the Theory of Entropicity (ToE) would you like to explore next—its physical implications, mathematical structure, or its connection to quantum gravity?
