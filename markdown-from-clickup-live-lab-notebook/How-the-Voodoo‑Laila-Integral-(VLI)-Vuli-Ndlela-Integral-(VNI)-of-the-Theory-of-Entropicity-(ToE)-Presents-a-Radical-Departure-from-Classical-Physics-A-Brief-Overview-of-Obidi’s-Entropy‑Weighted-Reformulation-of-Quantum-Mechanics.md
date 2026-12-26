@@ -235,7 +235,7 @@ Would you like to explore a **step‑by‑step derivation** of entropy from a Eu
 
 # Scholium
 
-# How is Obidi's Vuli‑Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) different from all of the above methods
+# How Obidi's Vuli‑Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) is different from all of the above methods
 
 Obidi’s Vuli‑Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) differs from all mainstream entropy‑in‑path‑integral methods in one decisive way: 
 > # **It does not treat entropy as something derived from the path integral (as in Euclidean/statistical approaches), but instead treats entropy as something that directly modifies the quantum amplitudes themselves.**
