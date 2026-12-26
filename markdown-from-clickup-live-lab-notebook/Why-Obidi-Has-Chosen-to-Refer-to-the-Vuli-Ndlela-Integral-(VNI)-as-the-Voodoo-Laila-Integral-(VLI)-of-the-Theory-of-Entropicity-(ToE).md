@@ -2,6 +2,7 @@
 
 Why-Obidi-Has-Chosen-to-Refer-to-the-Vuli-Ndlela-Integral-(VNI)-as-the-Voodoo-Laila-Integral-(VLI)-of-the-Theory-of-Entropicity-(ToE).md
 
+## Cultural and historical overtones of Obidi’s own entropic drama of existence
 Obidi chose to call the Vuli-Ndlela Integral (VNI) the Voodoo-Laila Integral (VLI) as a literary and poetic device. This choice is part of his literary and poetic disposition and license, which he uses to adopt euphemisms for more complex concepts. The Voodoo-Laila Integral is a euphemism for the Vuli-Ndlela Integral, which is a significant construct in Obidi's Theory of Entropicity (ToE). This choice adds cultural and historical overtones to his own entropic drama of existence. 
 
 https://gist.github.com/Entropicity/aeaad65a4593cf97814f0ca6b6325c20
