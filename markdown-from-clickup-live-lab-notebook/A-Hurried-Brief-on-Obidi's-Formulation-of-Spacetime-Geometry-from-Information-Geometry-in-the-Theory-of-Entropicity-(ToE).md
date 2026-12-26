@@ -23,7 +23,7 @@ Statistical Distinguishability (Fisher–Rao & Fubini–Study metrics)	Physical 
 
 How easily two informational states can be told apart defines spatial separation.
 
-Amari–Čencov $\(\alpha \)$-Connections $\(\alpha = 0\)$ limit)	
+Amari–Čencov $\(\alpha \)$-Connections $\(\alpha = 0\)$ limit
 
 Levi-Civita Connection (Parallel transport & geodesics)	When entropy gradients are coarse-grained at macro scales, the $\(\alpha = 0\)$ connection becomes the torsion-free connection of General Relativity.
 
@@ -32,6 +32,45 @@ Asymmetric $\(\alpha \)$-Connections $\(\alpha \neq 0\)$	Arrow of Time & Irrever
 Information Riemann Curvature $\(R_{I}\)$	Spacetime Riemann Curvature $\(R_{S}\)$	Proven via Obidi's **Curvature Transfer Theorem (CTT)**, which pushes informational curvature forward into gravitational curvature in the thermodynamic limit.
 
 **Obidi Action** (Variational principle on the entropic field)	**Einstein–Hilbert** Action & Field Equations	Minimizing informational rearrangement yields the **Master Entropic Equation (MEE)**, which reduces to **Einstein's Field Equations (EFE)** at low gradients.
+
+----
+----
+
+# Entropic-Geometric Duality: Information Geometry to Physical Spacetime Translation
+
+In John Onimisi Obidi's **Theory of Entropicity (ToE)**, physical 4D spacetime is not a fundamental, pre-existing stage. Instead, it is an emergent, coarse-grained macroscopic projection of a deeper, higher-dimensional informational and entropic substrate. While every physical feature of spacetime maps back to an informational counterpart, the relationship is fundamentally **generative and asymmetric**: operations in information geometry induce spacetime structures via thermodynamic coarse-graining and the Lorentzian Lift.
+
+---
+
+## Core Correspondence & Translation Table
+
+### Table on Obidi's Correspondence Between Information Geometry and Physical Spacetime Geometry 
+
+
+| Information Geometry (Fundamental Substrate) | Physical Spacetime (Emergent Projection) | How the Translation Works | Expanded Mathematical & Physical Exposition |
+| :--- | :--- | :--- | :--- |
+| Statistical Distinguishability (Fisher–Rao & Fubini–Study metrics) | Physical Distance & Metric Tensor ($g_{\mu\nu}$) | How easily two informational states can be told apart defines spatial separation. | On a statistical manifold $\mathcal{M}$, the **Fisher–Rao metric** $g_{ij}^{(F)}(\theta) = \int p(x\|\theta) \partial_i \ln p(x\|\theta) \partial_j \ln p(x\|\theta)\,dx$ (and its quantum counterpart, the **Fubini–Study metric** on projective Hilbert space) quantifies the infinitesimal distinguishability between neighboring probability distributions or quantum states. When projected onto the macroscopic 4D base manifold via coarse-graining and fiber integration, this statistical distance induces the effective spacetime metric tensor $g_{\mu\nu}$, establishing that spatial separation is physically rooted in informational distinguishability. |
+| Amari–Čencov ($\alpha$)-Connections ($\alpha = 0$ limit) | Levi-Civita Connection (Parallel transport & geodesics) | When entropy gradients are coarse-grained at macro scales, the ($\alpha = 0$) connection becomes the torsion-free connection of General Relativity. | In information geometry, a statistical manifold carries a dualistic family of **Amari–Čencov $\alpha$-connections** $\nabla^{(\alpha)}$ parameterized by $\alpha \in \mathbb{R}$, relating the exponential connection ($\alpha = +1$) and mixture connection ($\alpha = -1$). At the self-dual midpoint ($\alpha = 0$), the connection satisfies $\nabla^{(0)} g^{(F)} = 0$ and is torsion-free. Under macroscopic coarse-graining where local entropy gradients equilibrate, $\nabla^{(0)}$ maps directly to the **Levi-Civita connection** $\Gamma^\lambda_{\mu\nu}$, governing free-fall geodesics and parallel transport in General Relativity. |
+| Asymmetric ($\alpha$)-Connections ($\alpha \neq 0$) | Arrow of Time & Irreversibility | Non-zero ($\alpha$) captures directional information flow, which drives the Lorentzian Lift to turn timeless information into causal time. | Pure statistical manifolds with positive-definite Fisher–Rao metrics are Riemannian (timeless and symmetric). However, non-equilibrium entropic processes break dual symmetry, activating non-zero **$\alpha \neq 0$ connections** that encode skewness, dissipation, and directional information flow ($\nabla_\mu S \neq 0$). Obidi's **Lorentzian Lift** utilizes these non-zero entropy gradients to flip the signature of the emergent metric from Euclidean $(+,+,+,+)$ to Lorentzian $(-,+,+,+)$, generating causal time, light-cone structure, and the thermodynamic **Arrow of Time** as fundamental irreversibility. |
+| Information Riemann Curvature ($R_{I}$) | Spacetime Riemann Curvature ($R_{S}$) | Proven via Obidi's **Curvature Transfer Theorem (CTT)**, which pushes informational curvature forward into gravitational curvature in the thermodynamic limit. | The statistical manifold possesses an intrinsic **Information Riemann Curvature** tensor $R_{I}$ reflecting how probability distributions bend and interact across parameter space. Through Obidi's **Curvature Transfer Theorem (CTT)**, taking the macroscopic thermodynamic limit pushes this informational curvature forward onto the emergent spacetime manifold, yielding the **Spacetime Riemann Curvature** tensor $R_{S}$ ($R^\rho_{\sigma\mu\nu}$). Consequently, gravitational tidal forces and spacetime warping are the coarse-grained geometric manifestations of non-flat informational complexity. |
+| **Obidi Action** (Variational principle on the entropic field) | **Einstein–Hilbert** Action & Field Equations | Minimizing informational rearrangement yields the **Master Entropic Equation (MEE)**, which reduces to **Einstein's Field Equations (EFE)** at low gradients. | Rather than postulating the **Einstein–Hilbert Action** $S_{\text{EH}} = \frac{c^4}{16\pi G} \int R\sqrt{-g}\,d^4x$ a priori, ToE formulates the **Obidi Action** directly over the fundamental entropic field and its cotangent bundle distribution $f_{\text{ent}}(x, p)$. Applying the variational principle ($\delta \mathcal{S}_{\text{Obidi}} = 0$) to minimize informational rearrangement yields the **Master Entropic Equation (MEE)**. In the near-equilibrium, low-entropic-gradient limit, the MEE recovers **Einstein's Field Equations (EFE)** ($G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$), deriving gravity and matter-energy coupling as emergent entropic dynamics. |
+
+---
+
+## Key Takeaways on Asymmetry & Coarse-Graining
+
+### 1. **Generative Directionality (Substrate to Projection):** 
+Information geometry is ontologically primary. Every operation in physical spacetime—distance, inertia, time evolution, and gravitational curvature—arises as a macroscopic summary of underlying entropic state transitions.
+
+
+### 2. **Loss of Micro-Detail in the Reverse Map:** 
+While every spacetime structure has an exact informational cause, the reverse mapping is many-to-one. High-dimensional quantum fluctuations, non-equilibrium $\alpha \neq 0$ microscopic asymmetries, and fine-grained entropic degrees of freedom are integrated out during the thermodynamic limit that produces smooth 4D spacetime.
+
+### 3. **Unification of Geometry and Thermodynamics:** 
+By deriving the metric $g_{\mu\nu}$, the Levi-Civita connection $\Gamma^\lambda_{\mu\nu}$, causal time, curvature $R_S$, and Einstein's Field Equations from a single informational substrate, Obidi's framework bridges General Relativity, Quantum Information, and Non-Equilibrium Thermodynamics without ad hoc geometric postulates.
+
+----
+----
 
 
 ## Why "Vice Versa" Has Limits
