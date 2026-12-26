@@ -87,7 +87,7 @@ A family of dual affine connections on **statistical manifolds** that **introduc
 
 ## 2. Variational Mechanics & Field Equations
 
-To derive concrete laws of motion and gravity, ToE replaces classical mechanical actions with an entropic variational engine: [1] (https://entropicity.github.io/Theory-of-Entropicity-ToE/ch3-obidi-action.html), [2](https://osf.io/5crh3/), [3](https://johnobidi.substack.com/p/obidis-intellectual-coup-detat-in)
+To derive concrete laws of motion and gravity, ToE replaces classical mechanical actions with an entropic variational engine: [1](https://entropicity.github.io/Theory-of-Entropicity-ToE/ch3-obidi-action.html), [2](https://osf.io/5crh3/), [3](https://johnobidi.substack.com/p/obidis-intellectual-coup-detat-in)
 
 
 ### • The Obidi Action Principle (OAP): 
