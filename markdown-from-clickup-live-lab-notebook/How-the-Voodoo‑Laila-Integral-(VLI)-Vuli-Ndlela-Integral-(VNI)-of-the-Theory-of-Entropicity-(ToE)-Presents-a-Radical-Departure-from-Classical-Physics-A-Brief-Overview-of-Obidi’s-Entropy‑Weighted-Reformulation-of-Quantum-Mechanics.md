@@ -41,9 +41,9 @@ Entropy also appears in gravitational and black‑hole physics. When one evaluat
 
 In all these cases, entropy is a derived quantity. It is not fundamental to the quantum amplitude; rather, it is extracted from the statistical interpretation of the Euclideanized integral. Even in decoherence theory, where irreversibility emerges from tracing out environmental degrees of freedom, the underlying path integral remains unchanged. Entropy arises from **coarse‑graining**, not from the structure of the amplitude itself.
 
-## How Obidi’s Vuli‑Ndlela Integral Differs
+## How Obidi’s Vuli‑Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) Differs
 
-The Vuli‑Ndlela Integral diverges sharply from these established methods. Its most distinctive feature is that entropy is treated as a fundamental component of quantum dynamics. Instead of being computed after the fact, entropy is embedded directly into the weighting of each path. **This leads to several undeniable conceptual consequences.**
+The **Vuli‑Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI)** diverges sharply from these established methods. Its most distinctive feature is that entropy is treated as a fundamental component of quantum dynamics. Instead of being computed after the fact, entropy is embedded directly into the weighting of each path. **This leads to several undeniable conceptual consequences.**
 
 **First**, entropy becomes path‑dependent. In standard physics, entropy is a property of ensembles or macrostates. **Obidi’s formulation assigns entropy to individual trajectories, which is both mathematically unusual and conceptually bold.**
 
@@ -100,7 +100,7 @@ The **Vuli‑Ndlela/Voodoo‑Laila Integral** introduces entropy‑based weighti
 
 ## How It Differs from the Standard Path Integral
 
-### Standard formulation of the Quantum Path Integral: Weight: eiS/ℏ
+### Standard formulation of the Quantum Path Integral: Weight: $`e^{iS/\hbar}`$
 
 * **Symmetry:** Time‑reversible
 
