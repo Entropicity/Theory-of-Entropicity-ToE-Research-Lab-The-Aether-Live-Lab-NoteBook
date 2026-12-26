@@ -55,7 +55,7 @@ The Vuli‑Ndlela Integral diverges sharply from these established methods. Its 
 
 If entropy is part of the amplitude, quantum mechanics becomes intrinsically irreversible. The path integral becomes a hybrid of quantum and thermodynamic principles, and the number of microstates influences microscopic dynamics directly. This could lead to a classical limit that differs from standard mechanics and might impose new constraints on allowed trajectories. The theory suggests that irreversibility is not a macroscopic phenomenon arising from coarse‑graining but a microscopic feature of quantum evolution itself.
 
-Although speculative, this idea highlights an important philosophical question: should entropy be treated as a fundamental quantity in physics? The Vuli‑Ndlela Integral answers yes, proposing a universe in which the arrow of time is woven into the fabric of quantum dynamics.
+Although highly novel, audacious and unconventional, this idea highlights an important philosophical question: should entropy be treated as a fundamental quantity in physics? The Vuli‑Ndlela Integral answers yes, proposing a universe in which the arrow of time is woven into the fabric of quantum dynamics.
 
 ## Further Exploration
 
@@ -157,7 +157,7 @@ The Euclidean path integral
 
 $Z = \int \mathcal{D}x \, e^{-S_E[x]/\hbar}$
 
-acts as the canonical partition function. From $Z$, one obtains
+acts as the **canonical partition function (CPF)**. From $Z$, one obtains
 
 $F = -T \ln Z,$
 
@@ -238,7 +238,7 @@ Would you like to explore a **step‑by‑step derivation** of entropy from a Eu
 # How is Obidi's Vuli‑Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) different from all of the above methods
 
 Obidi’s Vuli‑Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) differs from all mainstream entropy‑in‑path‑integral methods in one decisive way: 
-> # **it does not treat entropy as something derived from the path integral (as in Euclidean/statistical approaches), but instead treats entropy as something that directly modifies the quantum amplitudes themselves.**
+> # **It does not treat entropy as something derived from the path integral (as in Euclidean/statistical approaches), but instead treats entropy as something that directly modifies the quantum amplitudes themselves.**
 
 * **Everything standard in physics keeps the Feynman integral intact and extracts entropy afterward.**  
 
@@ -306,7 +306,7 @@ It is a **real‑time, entropy‑biased amplitude**.
 ### B. Entropy is path‑dependent
 In **standard physics**, entropy is a property of ensembles or states.
 
-In **Obidi’s formulation**, entropy is assigned to **individual trajectories**, which is non‑standard and mathematically unusual.
+In **Obidi’s formulation**, entropy is assigned to **individual trajectories**, which is unconventional and mathematically unusual.
 
 ### C. Irreversibility becomes fundamental
 Because entropy suppresses certain classes of paths, the integral becomes **time‑asymmetric**.  
