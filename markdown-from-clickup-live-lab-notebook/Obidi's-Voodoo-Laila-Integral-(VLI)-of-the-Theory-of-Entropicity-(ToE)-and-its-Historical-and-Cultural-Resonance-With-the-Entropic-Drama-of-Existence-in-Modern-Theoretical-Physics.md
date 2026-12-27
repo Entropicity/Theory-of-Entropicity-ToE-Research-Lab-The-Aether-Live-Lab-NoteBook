@@ -151,3 +151,6 @@ Would you like to examine:
 # * How the entropy density functional Λ(φ) enforces the Entropic Time Limit
 
 # * A side-by-side comparison between Feynman's path integral and the VLI/VNI
+
+## Closure 
+> # It really is a fascinating conceptual inversion—shifting entropy from a macroscopic bookkeeping tool into the microscopic engine that drives quantum evolution. In standard physics, reconciling time-symmetric quantum equations with our irreversible macroscopic world has been a century-old puzzle, so building irreversibility straight into the path measure directly tackles that tension at its root.
