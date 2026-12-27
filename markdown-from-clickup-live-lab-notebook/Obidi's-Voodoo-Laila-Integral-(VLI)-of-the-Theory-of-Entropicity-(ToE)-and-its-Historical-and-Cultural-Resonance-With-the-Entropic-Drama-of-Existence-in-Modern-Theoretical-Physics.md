@@ -13,7 +13,7 @@ The **VLI/VNI** is proposed as an entropy-weighted reformulation of the **Feynma
 ## Standard Path Integral vs. Voodoo-Laila (Vuli-Ndlela) Integral
 
 
-Feature	Standard Feynman Path Integral	Voodoo-Laila / Vuli-Ndlela Integral
+### Feature	Standard Feynman Path Integral	Voodoo-Laila / Vuli-Ndlela Integral
 
 Placement of Entropy	Derived after evaluating the path integral	Built directly inside the path integral
 
@@ -41,3 +41,53 @@ If you'd like to explore this further, let us know whether you want to examine:
 # * How it compares to Euclidean path integrals and decoherence
 
 # * Its broader role within Obidi's Theory of Entropicity (ToE)
+
+
+-----
+-----
+
+# Scholium 
+
+
+The **Voodoo‑Laila Integral (VLI)** is [John Onimisi Obidi](https://www.google.com/search?kgmid=%2Fg%2F11g2_n9fsg&q=the+Voodoo-Laila+Integral+john+onimisi+obidi)’s playful phonetic nickname for the **Vuli-Ndlela Integral (VNI),** the entropy-weighted path integral at the quantum core of his **Theory of Entropicity (ToE).** [1](https://medium.com/@jonimisiobidi/how-the-voodoo-laila-integral-vli-vuli-ndlela-integral-vni-of-the-theory-of-entropicity-toe-bc2b69a62bbb), [2](https://www.authorea.com/doi/pdf/10.22541/au.176055857.74141345)
+
+## Origin of the Name
+
+### • Phonetic Wordplay: 
+Obidi coined "Voodoo‑Laila" as a lighthearted echo of the isiZulu phrase Vuli‑Ndlela ("open the way" or "clear the path").
+
+### • Demystifying "Quantum Spookiness": 
+As explored in Obidi's Medium essay on the VLI/VNI, the nickname contrasts the seemingly mysterious, **"voodoo"**-like behavior of conventional quantum mechanics with a deterministic, entropy-governed mechanism. [1](https://theconversation.com/brenda-fassies-1997-hit-song-vulindlela-still-raises-questions-about-south-africa-as-a-nation-230477), [2](https://medium.com/@jonimisiobidi/how-the-voodoo-laila-integral-vli-vuli-ndlela-integral-vni-of-the-theory-of-entropicity-toe-bc2b69a62bbb)
+
+## Mathematical Formulation
+
+In his Authorea and SSRN papers (among others), Obidi reformulates the time-symmetric Feynman path integral by weighting quantum histories with gravitational and irreversible entropy functionals: [1](https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5632770), [2](https://www.authorea.com/doi/pdf/10.22541/au.176055857.74141345)
+
+$$\(Z_{\text{ToE}}=\int _{\mathcal{S}}\mathcal{D}[\phi ]\exp \left(\frac{i}{\hbar }S[\phi ]\right)\exp \left(-\frac{S_{G}[\phi ]}{k_{B}}\right)\exp \left(-\frac{S_{\text{irr}}[\phi ]}{\hbar _{\text{eff}}}\right)\)$$
+
+## • Domain Restriction $\(\mathcal{S}\)$: 
+Paths are restricted to physically admissible histories where the entropy density functional exceeds a minimum threshold, 
+
+$ \(\mathcal{S} = \{\phi \mid \Lambda(\phi) > \Lambda_{\min}\}\)$. [1](https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5632770)
+
+## • Gravitational & Irreversible Weights: 
+The exponential damping factors 
+
+$\(S_G[\phi]\) (gravitational entropy)$ 
+
+and
+
+$\(S_{\text{irr}}[\phi]\)$
+
+(irreversible entropic cost) suppress non-physical trajectories and embed a fundamental arrow of time directly into quantum amplitudes. [1](https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5632770), [2](https://medium.com/@jonimisiobidi/on-the-complexity-and-intricacy-of-the-mathematical-foundations-of-the-theory-of-entropicity-toe-e0beec50ba1a)
+
+## • Quantum–Statistical Bridge: 
+As detailed on Cambridge Open Engage, the integral links the classical field equations of the Obidi Action to emergent quantum behavior and non-instantaneous wave-function collapse. [1](https://www.cambridge.org/engage/coe/article-details/67e999596dde43c908bf7dda), [2](https://www.authorea.com/doi/pdf/10.22541/au.176055857.74141345)
+
+Would you like to examine:
+
+# * The step-by-step derivation from the Obidi Action to the Vuli‑Ndlela Integral
+
+# * How the entropy density functional Λ(φ) enforces the Entropic Time Limit
+
+# * A side-by-side comparison between Feynman's path integral and the VLI/VNI
