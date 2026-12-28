@@ -11,8 +11,6 @@ https://telegra.ph/Core-Concept-of-the-Voodoo-Laila-Integral-VLI-Vuli-Ndlela-Int
 https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontological-Field-of-Reality-12-28
 
 
-
-
 # Resources for Further Reading and Expositions on the Theory of Entropicity (ToE):
 
 Join the open Q&A discussion on the Telegram Public Channel of the Theory of Entropicity (ToE):
