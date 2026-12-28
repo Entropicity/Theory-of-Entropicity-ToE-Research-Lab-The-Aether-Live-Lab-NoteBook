@@ -83,7 +83,7 @@ John Onimisi Obidi's tribute to Brenda Fassie also resonates deeply with the phi
 > May your music continue to open paths across generations, just as the **Vuli-Ndlela Integral** opens new pathways across the frontiers of theoretical physics.
 >
 > — **John Onimisi Obidi**  
-> *Formulator of the Theory of Entropicity (ToE)*
+> *Formulator/Originator/Developer of the Theory of Entropicity (ToE)*
 
 ---
 
@@ -102,7 +102,10 @@ Brenda-Fassie's-Memorable-and-Iconic-Song-VuliNdlela-as-the-Inspiration-for-Obid
 
 
 https://youtu.be/2ZyuHEL2npo?is=1jUAEeKMP0OMYByn.
-Results for Obidi s Indebtedness to Brenda Fassie: Brenda Fassie s memorable song Vuli Ndlela .... ....was the inspiration for Obidi's formulation of the Vuli-Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) of the Theory of Entropicity (ToE). So, Obidi wholeheartedly dedicates his Vuli-Ndlela Integral (VNI) to the legendary Brenda Fassie! 
+
+## Obidi's Indebtedness to Brenda Fassie: 
+
+Brenda Fassie s memorable song Vuli Ndlela .... ....was the inspiration for Obidi's formulation of the Vuli-Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) of the Theory of Entropicity (ToE). So, Obidi wholeheartedly dedicates his Vuli-Ndlela Integral (VNI) to the legendary Brenda Fassie! 
 
 https://youtu.be/2ZyuHEL2npo?is=1jUAEeKMP0OMYByn 
 :
@@ -110,7 +113,9 @@ https://youtu.be/2ZyuHEL2npo?is=1jUAEeKMP0OMYByn
 The dedication of the Vuli-Ndlela Integral (VNI) to South African icon Brenda Fassie ties a major cultural anthem directly to the mathematical framework of the Theory of Entropicity (ToE).
 
 The Cultural & Conceptual Connection
+
 Meaning of "Vuli Ndlela." In isiZulu, Vuli Ndlela (or Vul' indlela) translates to "Open the way," "Clear the path," or "Make way."
+
 Musical Inspiration. Released in 1997, Brenda Fassie's upbeat anthem celebrates clearing away obstacles, doubt, and gatekeeping to make room for a joyful arrival.
 
 ## Role in the Theory of Entropicity (ToE).
@@ -129,7 +134,7 @@ Join the open Q&A discussion on the Telegram Public Channel of the Theory of Ent
 
 https://t.me/Theory_of_Entropicity_ToE
 
-To read the full mathematical derivations, monographs, and technical papers and preprints of the Theory of Entropicity (ToE), visit the official repositories below:
+To read the full mathematical derivations, monographs, and technical papers and preprints [as well as essays and explanatory notes] of the Theory of Entropicity (ToE), visit the official repositories below:
 
 • Official Telegram Channel: Official channel for John Onimisi Obidi’s Theory of Entropicity (ToE), unified physics framework positing entropic field:
 
