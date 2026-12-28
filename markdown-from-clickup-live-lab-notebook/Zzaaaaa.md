@@ -65,7 +65,7 @@ The kinetic, potential, and interactive terms of the Master Entropic Action are 
 
 ---
 
-## 3. Conceptual Exposition: Orthodox Physics vs. Theory of Entropicity
+## 3. Conceptual Exposition: Orthodox Physics vs. Theory of Entropicity (ToE)
 
 | Dimension | Orthodox Physics (GR & QFT) | Emergent / Entropic Gravity (e.g., Verlinde) | Theory of Entropicity (ToE) (Obidi) |
 | :--- | :--- | :--- | :--- |
@@ -82,12 +82,14 @@ The kinetic, potential, and interactive terms of the Master Entropic Action are 
 ### Why "Self-Referential"?
 If entropy is the ultimate foundation of reality, it cannot rely on a deeper, non-entropic mechanism to govern its behavior—doing so would reintroduce an infinite regress or reinstate matter/geometry as the true foundation. Therefore, the entropic field must be **self-referential**:
 
-1. **Self-Measurement:** Quantum wave-function collapse and classical objectivity occur when local entropic interactions cross an intrinsic informational threshold (such as the Landauer/entropic threshold of $\ln 2$), allowing the field to resolve its own states without requiring an external conscious observer.
+### 1. **Self-Measurement:** 
+Quantum wave-function collapse and classical objectivity occur when local entropic interactions cross an intrinsic informational threshold (such as the Landauer/entropic threshold of $\ln 2$), allowing the field to resolve its own states without requiring an external conscious observer.
 
-2. **Self-Curving:** Just as Einstein’s gravitational field carries energy and therefore gravitates (non-linearity), Obidi’s entropic field carries entropic density and gradients that curve its own information-geometric manifold, producing what observers perceive as gravity, inertia, and mass.
+### 2. **Self-Curving:** 
+Just as Einstein’s gravitational field carries energy and therefore gravitates (non-linearity), Obidi’s entropic field carries entropic density and gradients that curve its own information-geometric manifold, producing what observers perceive as gravity, inertia, and mass.
 
 ### Summary Takeaway
-In **John Onimisi Obidi’s Theory of Entropicity**, the universe is not a machine made of matter running inside spacetime while paying a "tax" to the Second Law of Thermodynamics. Rather, **the universe is an active, self-referential entropic field**, and everything physicists call *space*, *time*, *geometry*, *matter*, and *dynamical law* is simply how that field looks and behaves from the inside.
+In **John Onimisi Obidi’s Theory of Entropicity (ToE)**, the universe is not a machine made of matter running inside spacetime while paying a "tax" to the **Second Law of Thermodynamics (SLoT)**. Rather, **the universe is an active, self-referential entropic field**, and everything physicists call *space*, *time*, *geometry*, *matter*, and *dynamical law* is simply how that field looks and behaves from the inside.
 
 
 ----
