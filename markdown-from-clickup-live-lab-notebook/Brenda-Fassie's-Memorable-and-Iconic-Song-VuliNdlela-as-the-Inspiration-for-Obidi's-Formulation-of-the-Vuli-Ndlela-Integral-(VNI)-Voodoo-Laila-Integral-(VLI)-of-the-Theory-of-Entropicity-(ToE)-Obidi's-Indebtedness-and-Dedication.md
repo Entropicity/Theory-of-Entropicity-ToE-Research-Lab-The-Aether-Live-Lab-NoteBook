@@ -1,4 +1,4 @@
-# Brenda Fassie's Memorable and Iconic Song VuliNdlela as the Inspiration for Obidi's Formulation of the Vuli-Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) of the Theory of Entropicity (ToE): Obidi's Indebtedness and Dedication 
+# Brenda Fassie's Memorable and Iconic Song "VuliNdlela" as the Inspiration for Obidi's Formulation of the Vuli-Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) of the Theory of Entropicity (ToE): Obidi's Indebtedness and Dedication 
 
 Brenda-Fassie's-Memorable-and-Iconic-Song-VuliNdlela-as-the-Inspiration-for-Obidi's-Formulation-of-the-Vuli-Ndlela-Integral-(VNI)-Voodoo-Laila-Integral-(VLI)-of-the-Theory-of-Entropicity-(ToE)-Obidi's-Indebtedness-and-Dedication.md
 
