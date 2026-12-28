@@ -1,6 +1,7 @@
-# John Onimisi Obidi: The Originator and Principal Developer of the Theory of Entropicity (ToE)
+# John Onimisi Obidi: The Originator and Principal Developer of the Theory of Entropicity (ToE) — A Very Brief Introduction to the Extent and Scope of His Research Efforts  
 
-John-Onimisi-Obidi-the-Originator-and-Principal-Developer-of-the-Theory-of-Entropicity-(ToE).md
+
+John-Onimisi-Obidi-the-Originator-and-Principal-Developer-of-the-Theory-of-Entropicity-(ToE)-A-Very-Brief-Introduction-to-the-Extent-and-Scope-of-His-Research-Efforts.md
 
 **John Onimisi Obidi** is **the originator and principal developer of the Theory of Entropicity (ToE),** an independent theoretical framework proposing entropy as the fundamental substrate of physical reality.
 
