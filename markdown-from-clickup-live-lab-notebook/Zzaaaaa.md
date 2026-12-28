@@ -15,7 +15,7 @@ Entropic-Ontology-and-the-Self-Referential-Field-the-Foundational-Philosophy-of-
 
 This statement encapsulates the core philosophical and mathematical thesis of **John Onimisi Obidi** and his **Theory of Entropicity (ToE)**. 
 
-Detailed across his foundational treatises—including the [Theory of Entropicity Monograph on GitHub](https://github.io)—Obidi challenges the orthodox view of modern theoretical physics. In classical thermodynamics, statistical mechanics, and even contemporary emergent-gravity models, entropy is treated as an **epistemic or derivative quantity**: a passive bookkeeping measure of microstate multiplicity, hidden information, or macroscopic disorder that constrains physical systems *from the outside* via statistical averages (such as the Second Law of Thermodynamics).
+Detailed across his foundational treatises—including the [Theory of Entropicity (ToE) Monograph on GitHub](https://github.io)—Obidi challenges the orthodox view of modern theoretical physics. In classical thermodynamics, statistical mechanics, and even contemporary emergent-gravity models, entropy is treated as an **epistemic or derivative quantity**: a passive bookkeeping measure of microstate multiplicity, hidden information, or macroscopic disorder that constrains physical systems *from the outside* via statistical averages (such as the Second Law of Thermodynamics).
 
 Obidi inverts this hierarchy entirely. Through what he terms **Entropic Ontology** (or **Entropology**), he asserts that entropy is neither a mere statistical afterthought nor a passive boundary condition imposed upon pre-existing matter and spacetime. Instead, entropy is elevated to the status of a **fundamental, active, and self-referential physical field**, denoted $S(x)$, which constitutes the primary ontological substrate of the universe.
 
@@ -26,8 +26,20 @@ Obidi inverts this hierarchy entirely. Through what he terms **Entropic Ontology
 To understand the full weight of the statement, it must be broken down into its three constituent claims:
 
 ### I. Rejection of External Entropic Constraints (Entropy as an Active Field)
-* **The Orthodox Paradigm:** In standard physics, particles, fields, and spacetime manifolds are assumed to exist *a priori*. Entropy is subsequently calculated as a secondary property of how those entities are arranged ($S = k_B \ln \Omega$ or $S = -\text{Tr}(\rho \ln \rho)$). Under this view, physical systems "obey" thermodynamic limits as external statistical tendencies.
-* **The ToE Paradigm:** Obidi defines the **Entropic Field $S(x)$** as an ontological primitive with its own intrinsic degrees of freedom, local density, and dynamical evolution. Rather than matter generating entropy, **entropy generates matter, energy, and interaction**. Physical evolution is driven directly by the active dynamics of this field—specifically through the **Principle of Least Entropic Resistance (PoLER)**—meaning nature does not merely tolerate entropic constraints; it is propelled into existence and motion by them.
+
+### * **The Orthodox Paradigm:** 
+In standard physics, particles, fields, and spacetime manifolds are assumed to exist *a priori*. Entropy is subsequently calculated as a secondary property of how those entities are arranged
+
+$S = k_B \ln \Omega$ 
+
+or 
+
+$S=-\text{Tr}(\rho \ln \rho)$. 
+
+Under this view, physical systems "obey" thermodynamic limits as external statistical tendencies.
+
+### * **The ToE Paradigm:** 
+Obidi defines the **Entropic Field $S(x)$** as an ontological primitive with its own intrinsic degrees of freedom, local density, and dynamical evolution. Rather than matter generating entropy, **entropy generates matter, energy, and interaction**. Physical evolution is driven directly by the active dynamics of this field—specifically through the **Principle of Least Entropic Resistance (PoLER)**—meaning nature does not merely tolerate entropic constraints; it is propelled into existence and motion by them.
 
 ### II. Physical Geometry as an Outward Expression (Emergent Spacetime)
 
