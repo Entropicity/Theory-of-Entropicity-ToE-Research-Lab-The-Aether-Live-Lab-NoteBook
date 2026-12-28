@@ -1,6 +1,5 @@
 # Brenda Fassie's Memorable and Iconic Song "VuliNdlela" as the Inspiration for Obidi's Formulation of the Vuli-Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) of the Theory of Entropicity (ToE): Obidi's Indebtedness and Dedication 
 
-# Brenda Fassie's Memorable and Iconic Song "VuliNdlela" as the Inspiration for Obidi's Formulation of the Vuli-Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) of the Theory of Entropicity (ToE): Obidi's Indebtedness and Dedication
 
 > *"Vul' indlela, memezela..."* ("Open the way, proclaim it...")  
 > — **Brenda Fassie** (1964–2004), *The Madonna of the Townships*
@@ -122,3 +121,37 @@ If you'd like to build on this dedication, let us know if you want to:
 # * Access Obidi's formal dedication note on GitHub 
 
 # * Explore the mathematical structure of the Vuli-Ndlela Integral in ToE
+
+
+## Resources for Further Reading and Expositions:
+
+Join the open Q&A discussion on the Telegram Public Channel of the Theory of Entropicity (ToE):
+
+https://t.me/Theory_of_Entropicity_ToE
+
+To read the full mathematical derivations, monographs, and technical papers and preprints of the Theory of Entropicity (ToE), visit the official repositories below:
+
+• Official Telegram Channel: Official channel for John Onimisi Obidi’s Theory of Entropicity (ToE), unified physics framework positing entropic field:
+
+https://t.me/Theory_of_Entropicity_ToE
+
+Telegram Private Direct Message:
+
+https://t.me/Theory_of_Entropicity_ToE
+
+Telegram Public Group Chat:
+
+https://t.me/Theory_of_Entropicity_ToE_Public
+
+Telegraph Bot Publication Page: [This bot can help you log in on Telegra.ph, manage your articles, and get page view statistics]:
+
+https://t.me/telegraph
+
+Telegraph Publication:
+
+https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontological-Field-of-Reality-12-28
+
+The Theory of Entropicity (ToE): Entropy as the Primary Ontological Field of Reality – Telegraph:
+https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontological-Field-of-Reality-12-28
+
+https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontological-Field-of-Reality-12-28
