@@ -53,10 +53,13 @@ In 1905, Einstein elevated the constancy of the **speed of light** ($c \approx 2
 In ToE, Obidi aims to **derive $c$** rather than assume it. Through the **No-Rush Theorem (NRT)**, physical interactions, state updates, and entropic reconfigurations cannot occur instantaneously because every physical change requires a non-zero entropic redistribution governed by fundamental thermodynamic and quantum limits (such as the **Obidi relation**, $\hbar c = k_B T_S \ell_S$). Consequently, $c$ emerges naturally as the universal upper bound on how fast entropic configurations can propagate and reconfigure across the entropic field.
 
 ### 2.4 Reframing Gravity and Motion
-* **General Relativity's Geodesics:** Where General Relativity replaces Newtonian gravitational force ($\vec{F} = -\frac{G M m}{r^2}\hat{r}$) with inertial free-fall along **spacetime geodesics**:
+
+#### * **General Relativity's Geodesics:** 
+Where General Relativity replaces Newtonian gravitational force ($\vec{F} = -\frac{G M m}{r^2}\hat{r}$) with inertial free-fall along **spacetime geodesics**:
   $$\frac{d^2 x^\mu}{d\tau^2} + \Gamma^\mu_{\alpha\beta} \frac{dx^\alpha}{d\tau} \frac{dx^\beta}{d\tau} = 0$$
 
-#### * **ToE's Entropic Gradients:** ToE reframes gravitational attraction, inertia, and dynamical evolution as physical systems following paths of steepest **entropic gradient** ($\nabla S$) in strict, universal obedience to the **Second Law of Thermodynamics (SLoT)** ($\Delta S_{\text{universe}} \ge 0$). Under the **Principle of Least Entropic Resistance (PoLER)** and the **Obidi Action**, trajectories in physical space reflect optimal pathways of entropic flow and resistance minimization.
+#### * **ToE's Entropic Gradients:** 
+ToE reframes gravitational attraction, inertia, and dynamical evolution as physical systems following paths of steepest **entropic gradient** ($\nabla S$) in strict, universal obedience to the **Second Law of Thermodynamics (SLoT)** ($\Delta S_{\text{universe}} \ge 0$). Under the **Principle of Least Entropic Resistance (PoLER)** and the **Obidi Action**, trajectories in physical space reflect optimal pathways of entropic flow and resistance minimization.
 
 ---
 
