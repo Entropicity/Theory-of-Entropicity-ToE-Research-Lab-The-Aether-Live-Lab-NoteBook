@@ -40,3 +40,37 @@ A central proposition of his research:
 An important distinction: ToE is an independently developed theoretical proposal, not yet an experimentally established replacement for General Relativity or Quantum Mechanics. Its mathematical consistency, predictive power and experimental validation remain important scientific challenges and areas of both vigorous and rigorous research.
 
 Would you like me to develop a comprehensive intellectual and scientific profile of John Onimisi Obidi, tracing his research journey, contributions and the evolution of the Theory of Entropicity (ToE)?
+
+
+## Resources for Further Reading and Expositions on the Theory of Entropicity (ToE):
+
+Join the open Q&A discussion on the Telegram Public Channel of the Theory of Entropicity (ToE):
+
+https://t.me/Theory_of_Entropicity_ToE
+
+To read the full mathematical derivations, monographs, and technical papers and preprints of the Theory of Entropicity (ToE), visit the official repositories below:
+
+• Official Telegram Channel: Official channel for John Onimisi Obidi’s Theory of Entropicity (ToE), unified physics framework positing entropic field:
+
+https://t.me/Theory_of_Entropicity_ToE
+
+Telegram Private Direct Message:
+
+https://t.me/Theory_of_Entropicity_ToE
+
+Telegram Public Group Chat:
+
+https://t.me/Theory_of_Entropicity_ToE_Public
+
+Telegraph Bot Publication Page: This bot can help you log in on Telegra.ph, manage your articles, and get page view statistics:
+
+https://t.me/telegraph
+
+Telegraph Publication:
+
+https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontological-Field-of-Reality-12-28
+
+The Theory of Entropicity (ToE): Entropy as the Primary Ontological Field of Reality – Telegraph:
+https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontological-Field-of-Reality-12-28
+
+https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontological-Field-of-Reality-12-28
