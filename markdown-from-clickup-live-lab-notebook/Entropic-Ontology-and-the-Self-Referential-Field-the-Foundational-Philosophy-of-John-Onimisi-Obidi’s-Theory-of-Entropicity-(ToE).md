@@ -72,8 +72,8 @@ The kinetic, potential, and interactive terms of the Master Entropic Action are 
 | **Ontological Primitive** | Spacetime manifold $g_{\mu\nu}$ and quantum fields $\hat{\psi}(x)$ | Quantum entanglement / holographic screen bits | **The Active Entropic Field $S(x)$** |
 | **Role of Entropy** | Derivative statistical count of microstates; passive constraint | Thermodynamic accounting tool on holographic boundaries | **Primary dynamical agent; self-referential physical substrate** |
 | **Origin of Geometry** | Fundamental geometric metric tensor $g_{\mu\nu}$ | Emergent from entanglement entropy area laws | **Outward expression of Fisher–Rao / Fubini–Study information geometry of $S(x)$** |
-| **Origin of Dynamical Law** | Postulated Lagrangians for separate forces | Thermodynamic identities ($\delta Q = T \delta S$) | **Outward expression of the Obidi Action Principle (OAP) & Master Entropic Equation** |
-| **Nature of Constraints** | External boundary/statistical limits (Second Law) | Holographic information bounds | **Internal self-referential self-regulation of the field** |
+| **Origin of Dynamical Law** | Postulated Lagrangians for separate forces | Thermodynamic identities ($\delta Q = T \delta S$) | **Outward expression of the Obidi Action Principle (OAP) & Master Entropic Equation (MEE)/Obidi Field Equations (OFE)** |
+| **Nature of Constraints** | External boundary/statistical limits (Second Law—SLoT) | Holographic information bounds | **Internal self-referential self-regulation of the field** |
 
 ---
 
