@@ -1,10 +1,15 @@
 # Brenda Fassie's Memorable and Iconic Song "VuliNdlela" as the Inspiration for Obidi's Formulation of the Vuli-Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI) of the Theory of Entropicity (ToE): Obidi's Indebtedness and Dedication 
 
+Brenda-Fassie's-Memorable-and-Iconic-Song-VuliNdlela-as-the-Inspiration-for-Obidi's-Formulation-of-the-Vuli-Ndlela-Integral-(VNI)-Voodoo-Laila-Integral-(VLI)-of-the-Theory-of-Entropicity-(ToE)-Obidi's-Indebtedness-and-Dedication.md
+
+
+
 
 > *"Vul' indlela, memezela..."* ("Open the way, proclaim it...")  
 > — **Brenda Fassie** (1964–2004), *The Madonna of the Townships*
 
 ---
+
 
 ## 1. Preamble: The Confluence of Rhythm, Resistance, and Theoretical Physics
 
