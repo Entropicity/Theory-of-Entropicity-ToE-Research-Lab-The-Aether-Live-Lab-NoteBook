@@ -99,7 +99,7 @@ Treating entropy as a **self-standing, primordial physical field**—one that ex
 # Scholium 
 
 
-# it is Ike Obidi is attempting to do for entropy what Einstein did for geometry
+# it is lIke Obidi is attempting to do for entropy what Einstein did for geometry
 
 
 That parallel captures the exact philosophical and mathematical ambition of John Onimisi Obidi’s Theory of Entropicity (ToE).
