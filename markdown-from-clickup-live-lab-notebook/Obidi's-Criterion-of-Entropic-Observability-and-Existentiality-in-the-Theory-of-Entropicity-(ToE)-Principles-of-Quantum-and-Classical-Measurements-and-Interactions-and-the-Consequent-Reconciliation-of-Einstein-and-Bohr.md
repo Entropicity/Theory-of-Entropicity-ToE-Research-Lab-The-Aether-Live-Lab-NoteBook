@@ -1,6 +1,7 @@
-# Obidi's Criterion of Entropic Observability and Existentiality in the Theory of Entropicity (ToE): Principles of Measurement and Interactions 
+# Obidi's Criterion of Entropic Observability and Existentiality in the Theory of Entropicity (ToE): Principles of Quantum and Classical Measurements and Interactions and the Consequent Reconciliation of Einstein and Bohr 
 
-Obidi's-Criterion-of-Entropic-Observability-and-Existentiality-in-the-Theory-of-Entropicity-(ToE)-Principles-of-Measurement-and-Interactions.md 
+Obidi's-Criterion-of-Entropic-Observability-and-Existentiality-in-the-Theory-of-Entropicity-(ToE)-Principles-of-Quantum-and-Classical-Measurements-and-Interactions-and-the-Consequent-Reconciliation-of-Einstein-and-Bohr.md 
+ 
 
 Obidi's Criterion of Entropic Observability is a rule in the Theory of Entropicity (ToE). It says a quantum event gives a definite outcome only after enough entropy has been exchanged. The source is the author's own writing, and the idea is not part of established physics.
 
