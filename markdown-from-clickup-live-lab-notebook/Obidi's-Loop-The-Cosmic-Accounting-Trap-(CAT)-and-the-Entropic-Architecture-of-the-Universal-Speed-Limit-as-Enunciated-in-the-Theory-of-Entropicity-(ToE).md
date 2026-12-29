@@ -3,7 +3,8 @@
 Obidi's-Loop-The-Cosmic-Accounting-Trap-(CAT)-and-the-Entropic-Architecture-of-the-Universal-Speed-Limit-as-Enunciated-in-the-Theory-of-Entropicity-(ToE).md
 
 
-> # **Abstract & Ontological Overview:** **Obidi's Loop** (also referred to as the **Cosmic Accounting Trap**) is a core mechanism in John Onimisi Obidi's **Theory of Entropicity (ToE)** that explains why no massive object can accelerate to or beyond the speed of light ($c$). Rather than treating the speed limit of the universe as a passive, pre-existing geometric artifact of spacetime—as is done in the traditional Minkowski formulation of Special Relativity—Obidi's framework models it as an active, **self-correcting entropic feedback loop** and a fundamental **resource-allocation bottleneck** within the universal entropic field.
+## **Abstract & Ontological Overview:** 
+> # **Obidi's Loop** (also referred to as the **Cosmic Accounting Trap**) is a core mechanism in John Onimisi Obidi's **Theory of Entropicity (ToE)** that explains why no massive object can accelerate to or beyond the speed of light ($c$). Rather than treating the speed limit of the universe as a passive, pre-existing geometric artifact of spacetime—as is done in the traditional Minkowski formulation of Special Relativity—Obidi's framework models it as an active, **self-correcting entropic feedback loop** and a fundamental **resource-allocation bottleneck** within the universal entropic field.
 
 ---
 
