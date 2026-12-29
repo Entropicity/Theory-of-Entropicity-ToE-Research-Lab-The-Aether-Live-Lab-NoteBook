@@ -145,7 +145,7 @@ The VLI raises deep questions:
 
 ## The Broader Theory of Entropicity (ToE)
 
-The VLI is one component of Obidi’s **Theory of Entropicity**, which proposes:
+The VLI is one component of Obidi’s **Theory of Entropicity (ToE)**, which proposes:
 
 - Entropy is a **primary physical quantity**, not emergent.
 - Quantum evolution is **biased** toward entropy‑increasing states.
