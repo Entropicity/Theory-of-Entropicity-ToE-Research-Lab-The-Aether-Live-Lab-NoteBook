@@ -5,7 +5,7 @@ Telegraph-and-Telegram-App-Publications-on-the-Theory-of-Entropicity-(ToE)-Links
 
 > On December 28, 2026, author "John Onimisi Obidi" published a Telegraph article compiling links and titles for the "Theory of Entropicity (ToE)," a physics framework proposing that entropy is the primary ontological field of reality. The post serves as a directory for further resources, including mathematical derivations and technical papers, primarily hosted on the author’s official Telegram channels and Telegraph publications.
 
-# List of Theory of Entropicity (ToE) Publications on Telegraph:
+# A List of Theory of Entropicity (ToE) Publications on Telegraph and Telegram:
 
 2)
 https://telegra.ph/Core-Concept-of-the-Voodoo-Laila-Integral-VLI-Vuli-Ndlela-Integral-VNI-of-the-Theory-of-Entropicity-ToE-12-28
