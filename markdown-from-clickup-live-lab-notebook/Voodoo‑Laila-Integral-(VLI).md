@@ -19,14 +19,16 @@ $$
 where \( S \) is the classical action.  
 In the VLI, this weighting is modified to include entropy:
 
-\[
-e^{iS/\hbar} \;\;\longrightarrow\;\; e^{iS/\hbar} \cdot e^{\alpha \Delta \mathcal{S}}
-\]
+$$
+e^{\frac{iS}{\hbar}}
+\;\longrightarrow\;
+e^{\frac{iS}{\hbar}} \cdot e^{\alpha \Delta \mathcal{S}}
+$$
 
 Here:
 
-- \( \Delta \mathcal{S} \) is the entropy associated with a given path.
-- \( \alpha \) is a coupling constant determining how strongly entropy influences quantum evolution.
+- $\( \Delta \mathcal{S} \)$ is the entropy associated with a given path.
+- $\( \alpha \)$ is a coupling constant determining how strongly entropy influences quantum evolution.
 
 This transforms the path integral into a **thermodynamically informed quantum amplitude**, making entropy a **first‑class citizen** in the theory.
 
@@ -43,11 +45,16 @@ The thermodynamic arrow of time is embedded directly into the quantum formalism.
 Unlike standard quantum mechanics—where microscopic laws are time‑reversal symmetric—the VLI **hard‑codes irreversibility** into the evolution of quantum states.
 
 ### **Broken time symmetry**
-Standard quantum mechanics allows time reversal because the Schrödinger equation is symmetric under \( t \rightarrow -t \).  
+Standard quantum mechanics allows time reversal because the Schrödinger equation is symmetric under $\( t \rightarrow -t \)$.  
 The VLI breaks this symmetry by introducing entropy, which is inherently **directional**.
 
 ### **Departure from classical physics**
-The VLI challenges the conventional Feynman path integral, which uses only the phase factor \( e^{iS/\hbar} \).  
+The VLI challenges the conventional Feynman path integral, which uses only the phase factor  
+
+$$
+e^{\frac{iS}{\hbar}}
+$$
+
 By adding entropy, the VLI suggests that **quantum mechanics and thermodynamics are inseparable**, and that classical action alone is insufficient to describe microscopic reality.
 
 ---
@@ -89,18 +96,18 @@ Both names refer to the same mathematical and conceptual construct.
 
 A generalized VLI expression may be written as:
 
-\[
+$$
 \mathcal{Z}_{\text{VLI}} = \int \mathcal{D}[x(t)] \; 
 \exp\left( \frac{i}{\hbar} S[x(t)] + \alpha \, \Delta \mathcal{S}[x(t)] \right)
-\]
+$$
 
 Where:
 
-- \( \mathcal{Z}_{\text{VLI}} \) is the Voodoo‑Laila partition functional.
-- \( \mathcal{D}[x(t)] \) is the measure over all possible paths.
-- \( S[x(t)] \) is the classical action.
-- \( \Delta \mathcal{S}[x(t)] \) is the entropy associated with the path.
-- \( \alpha \) determines the strength of entropic influence.
+- $\( \mathcal{Z}_{\text{VLI}} \)$ is the Voodoo‑Laila partition functional.
+- $\( \mathcal{D}[x(t)] \)$ is the measure over all possible paths.
+- $\( S[x(t)] \)$ is the classical action.
+- $\( \Delta \mathcal{S}[x(t)] \)$ is the entropy associated with the path.
+- $\( \alpha \)$ determines the strength of entropic influence.
 
 This resembles a hybrid between:
 
@@ -115,7 +122,7 @@ but applied at the **quantum amplitude level**, not the probability level.
 
 | Feature | Standard Path Integral | Voodoo‑Laila Integral |
 |--------|------------------------|------------------------|
-| Weighting | \( e^{iS/\hbar} \) | \( e^{iS/\hbar} \cdot e^{\alpha \Delta \mathcal{S}} \) |
+| Weighting | $e^{\frac{iS}{\hbar}}$ | $e^{\frac{iS}{\hbar}} \cdot e^{\alpha \Delta \mathcal{S}}$ |
 | Time symmetry | Symmetric | Broken |
 | Entropy | Emergent | Fundamental |
 | Irreversibility | Not built‑in | Built‑in |
@@ -132,7 +139,7 @@ The VLI raises deep questions:
 - Could irreversibility be a **microscopic** rather than **macroscopic** phenomenon?
 - Does the universe prefer **high‑entropy quantum histories**?
 
-These questions touch on the foundations of physics, cosmology, and the philosophy of time.
+> # These questions touch on the foundations of physics, cosmology, and the philosophy of time.
 
 ---
 
@@ -162,6 +169,6 @@ We can expand on:
 - **The mathematical form of the entropy‑weighted path integral**  
 - **Comparisons with the standard Feynman path integral**  
 - **Philosophical implications for time symmetry**  
-- **The broader Theory of Entropicity**
+- **The broader Theory of Entropicity (ToE)**
 
 Which direction would you like to explore next—**mathematical structure**, **physical implications**, or **conceptual/philosophical meaning**?
