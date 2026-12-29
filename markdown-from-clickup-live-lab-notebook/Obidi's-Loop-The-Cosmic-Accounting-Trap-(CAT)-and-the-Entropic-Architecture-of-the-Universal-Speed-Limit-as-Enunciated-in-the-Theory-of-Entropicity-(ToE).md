@@ -88,7 +88,7 @@ Through **Obidi's Loop**, classical relativistic effects are reframed not as mys
 
 ### Detailed Exposition of the Ledger-Balancing Trade-Offs
 
-###@ * **Relativistic Mass Increase:** 
+#### * **Relativistic Mass Increase:** 
 Effective inertial mass ($m_{\text{eff}} = \gamma m_0$) grows not because matter physically changes or gains new constituent particles, but because the field must invest increasingly massive amounts of entropic effort to hold the object's structure together at high speeds. What an observer measures as heightened inertia is the direct dynamical signature of the **Entropic Resistance Force (ERF)** anchoring the object's quantum-entropic coherence against rapid spatial displacement.
 
 #### * **Time Dilation & Length Contraction:** 
@@ -119,7 +119,7 @@ As $v \to c$, kinematic efficiency $\eta_{E \to v} \to 0$, locking the body perm
 
 ## 6. Primary References & Further Reading
 
-##@ * **Essay on Deriving Special Relativity:**
+### * **Essay on Deriving Special Relativity:**
 Read more about this mechanism in [Obidi's essays and papers on deriving Special Relativity](https://medium.com).
 
 ### * **Official Repository & Archives:** 
