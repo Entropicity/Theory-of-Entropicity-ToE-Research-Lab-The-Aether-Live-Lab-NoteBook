@@ -246,3 +246,5 @@ https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontologi
 
 Tweet /Twitter X:
 https://x.com/TheoryT32727/status/2137879150497255489?I9=lJh47-12iHz02HG08VI&s=20
+
+https://x.com/TheoryT32727
