@@ -12,9 +12,9 @@ This idea belongs to Obidi’s broader framework known as the **Theory of Entrop
 
 The VLI—also called the **Vuli‑Ndlela Integral (VNI)**—reformulates quantum mechanics by inserting an **entropic weighting factor** into the path integral. In standard quantum mechanics, the path integral sums over all possible trajectories with weights of the form:
 
-\[
-e^{iS/\hbar}
-\]
+$$
+e^{\frac{iS}{\hbar}}
+$$
 
 where \( S \) is the classical action.  
 In the VLI, this weighting is modified to include entropy:
