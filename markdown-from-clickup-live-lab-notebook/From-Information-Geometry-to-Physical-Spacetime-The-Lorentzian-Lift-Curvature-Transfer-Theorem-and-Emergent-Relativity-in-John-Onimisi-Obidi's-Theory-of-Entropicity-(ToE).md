@@ -194,7 +194,7 @@ When states become more tightly constrained by localized entropy gradients (i.e.
 
 the microscopic Fisher–Rao curvature tensor is pushed forward onto the macroscopic base manifold $M$:
    
-   $$\Pi_* \Big( \mathcal{R}_{\mu\nu}^{(F)} - \frac{1}{2} g_{\mu\nu}^{(F)} \mathcal{R}^{(F)} \Big) \quad \xrightarrow \quad [\text{coarse-graining}] \quad {\text{Lorentzian Lift}} \quad G_{\mu\nu} \equiv R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R$$
+   $$\Pi_* \Big( \mathcal{R}_{\mu\nu}^{(F)} - \frac{1}{2} g_{\mu\nu}^{(F)} \mathcal{R}^{(F)} \Big) \quad \xrightarrow \quad [\text{coarse-graining}] \quad + \quad [\text{Lorentzian Lift}] \quad \xrightarrow \quad G_{\mu\nu} \equiv R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R$$
    
    Here, the left-hand side represents the Einstein-like tensor of the lifted information metric, and the right-hand side is the **Einstein Tensor**
 
@@ -319,7 +319,7 @@ https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontologi
 
 https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontological-Field-of-Reality-12-28
 
-Tweet /Twitter X:
+Theory of Entropicity (ToE) Tweet/Twitter X:
 https://x.com/TheoryT32727/status/2137879150497255489?I9=lJh47-12iHz02HG08VI&s=20
 
 https://x.com/TheoryT32727
