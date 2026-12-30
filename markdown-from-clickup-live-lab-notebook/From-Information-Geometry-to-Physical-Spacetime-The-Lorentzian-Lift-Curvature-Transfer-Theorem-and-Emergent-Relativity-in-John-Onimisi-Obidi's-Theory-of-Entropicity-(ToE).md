@@ -34,14 +34,32 @@ To transform this timeless statistical space into dynamical physical spacetime, 
 
 ## 2. Core Moves Bridging Information Geometry and General Relativity
 
-In his essays and preprints, Obidi's equivalence claim is built on the following specific moves:
+In his essays and papers across various online platforms and repositories, Obidi's equivalence principle is built on the following specific moves:
 
 ### A. Lorentzian Lift for Causality
-Because standard information geometry is timeless and lacks light cones, ToE uses **entropy gradients** to introduce a preferred causal direction and turn the metric into a time-oriented Lorentzian structure.
+Because standard information geometry is timeless and lacks light cones, ToE uses **entropy gradients** to introduce a preferred causal direction and turn the metric into a **time-oriented Lorentzian structure.**
 
-Mathematically, Obidi operates on the tangent bundle $TM$ or cotangent bundle $T^*M$ over an emergent base manifold $M$, equipping the state space with an information distribution $f_{\text{ent}}(x, p)$ and a scalar entropic potential $S(x)$. By isolating the gradient of the entropic field $\nabla_\mu S = \partial_\mu S$, ToE splits the tangent space at every point into a one-dimensional causal direction aligned with irreversible entropic flow and an orthogonal spatial hypersurface.
+Mathematically, Obidi operates on the **tangent bundle** $TM$ or **cotangent bundle** $T^*M$ over an **emergent base manifold** $M$, equipping the state space with an **information distribution** 
 
-In its canonical disformal/conformal lift form, a positive-definite information metric $g_{\mu\nu}^{(F)}$ is converted into a Lorentzian spacetime metric $g_{\mu\nu}$ by subtracting a rank-one causal term constructed from the normalized entropic gradient $u_\mu \propto \partial_\mu S$:
+$f_{\text{ent}}(x, p)$
+
+and a scalar entropic potential $S(x)$. By isolating the gradient of the entropic field 
+
+$\nabla_\mu S = \partial_\mu S$,
+
+ToE splits the **tangent space** at every point into a one-dimensional causal direction aligned with irreversible entropic flow and an **orthogonal spatial hypersurface.**
+
+In its **canonical disformal/conformal lift form**, a positive-definite information metric 
+
+$g_{\mu\nu}^{(F)}$ 
+
+is converted into a Lorentzian spacetime metric
+
+$g_{\mu\nu}$
+
+by subtracting a rank-one causal term constructed from the normalized entropic gradient
+
+$u_\mu \propto \partial_\mu S$:
 
 $$g_{\mu\nu} = \Omega^2(S) \, g_{\mu\nu}^{(F)} - \Phi(S, \nabla S) \, \partial_\mu S \, \partial_\nu S$$
 
@@ -96,9 +114,13 @@ Setting the first variation $\delta \mathcal{A}_{\text{Obidi}} = 0$ yields the *
 $f_{\text{ent}}(x, p)$ 
 
 over the momentum fibers of the cotangent bundle $T^*M$ generates macroscopic observables:
-* **State density and rest mass:** $m_{\text{eff}}(x) \propto \int f_{\text{ent}}(x, p) \, d^4p$
+* **State density and rest mass:**
 
-* **Momentum flux and the emergent Stress–Energy Tensor:** $T_{\mu\nu}(x) = \int p_\mu p_\nu f_{\text{ent}}(x, p) \, \frac{d^4p}{\sqrt{-g}}$
+$m_{\text{eff}}(x) \propto \int f_{\text{ent}}(x, p) \, d^4p$
+
+* **Momentum flux and the emergent Stress–Energy Tensor:**
+
+$T_{\mu\nu}(x) = \int p_\mu p_\nu f_{\text{ent}}(x, p) \, \frac{d^4p}{\sqrt{-g}}$
 
 ### D. Emergent, Not "Fundamental As-Is"
 Strictly speaking, Obidi frames 4D spacetime as a coarse-grained, macroscopic projection of a deeper entropic manifold—so the equations align with physical spacetime *in the thermodynamic/large-scale limit*, while treating raw 4D spacetime itself as emergent rather than primitive.
@@ -127,20 +149,48 @@ measure the tidal distortion of free-falling geodesics in physical spacetime.
 A skeptic naturally asks: *Why should the curvature of a space of probabilities equal the gravitational curvature of physical space and time?*
 
 ### How the Curvature Transfer Theorem Works
-Obidi's Curvature Transfer Theorem formalizes a **pushforward mapping** $\Pi_*$ from the microscopic entropic bundle $(\mathcal{E}, g^{(F)}, \nabla^{(0)})$ to the macroscopic four-dimensional spacetime manifold $(M, g, \nabla^{\text{LC}})$. The theorem proceeds through three coupled stages:
+Obidi's Curvature Transfer Theorem formalizes a **pushforward mapping** $\Pi_*$ from the microscopic entropic bundle 
 
-1. **Statistical Distinguishability as Geodesic Deviation:**
-   On the information manifold, neighboring trajectories of maximal entropic efficiency (paths minimizing total entropic cost under the **Vuli–Ndlela Integral**) experience geodesic deviation governed by the information Riemann tensor $R^{(F)\rho}_{\ \ \ \ \sigma\mu\nu}$. When states become more tightly constrained by localized entropy gradients (i.e., concentrated information/mass), statistical geodesics converge.
-2. **Fiber Coarse-Graining and the Pushforward Map ($\Pi_*$):**
-   By coarse-graining over microscopic degrees of freedom (integrating out fast microstate fluctuations via a Boltzmann-like entropic weighting factor $e^{-S/k_B}$), the microscopic Fisher–Rao curvature tensor is pushed forward onto the macroscopic base manifold $M$:
+$(\mathcal{E}, g^{(F)}, \nabla^{(0)})$ 
+
+to the macroscopic four-dimensional spacetime manifold $(M, g, \nabla^{\text{LC}})$. The theorem proceeds through three coupled stages:
+
+#### 1. **Statistical Distinguishability as Geodesic Deviation:**
+   On the information manifold, neighboring trajectories of maximal entropic efficiency (paths minimizing total entropic cost under the **Vuli–Ndlela Integral**) experience geodesic deviation governed by the information Riemann tensor 
+   
+$R^{(F)\rho}_{\ \ \ \ \sigma\mu\nu}$. 
+
+When states become more tightly constrained by localized entropy gradients (i.e., concentrated information/mass), statistical geodesics converge.
+
+#### 2. **Fiber Coarse-Graining and the Pushforward Map ($\Pi_*$):**
+   By coarse-graining over microscopic degrees of freedom (integrating out fast microstate fluctuations via a Boltzmann-like entropic weighting factor
+   
+$e^{-S/k_B}$), 
+
+the microscopic Fisher–Rao curvature tensor is pushed forward onto the macroscopic base manifold $M$:
+   
    $$\Pi_* \Big( \mathcal{R}_{\mu\nu}^{(F)} - \frac{1}{2} g_{\mu\nu}^{(F)} \mathcal{R}^{(F)} \Big) \xrightarrow[\text{coarse-graining}]{\text{Lorentzian Lift}} G_{\mu\nu} \equiv R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R$$
-   Here, the left-hand side represents the Einstein-like tensor of the lifted information metric, and the right-hand side is the **Einstein Tensor** $G_{\mu\nu}$ of physical spacetime.
-3. **Curvature–Information Balance (Emergent Einstein Field Equations):**
-   Under the variational condition $\delta \mathcal{A}_{\text{Obidi}} = 0$, the geometric curvature transferred from the entropic manifold must balance the localized entropic flux (matter and energy) trapped within the region. Through the CTT, the Master Entropic Equation reduces in the macroscopic, torsion-free ($\alpha = 0$), low-gradient limit to:
+   
+   Here, the left-hand side represents the Einstein-like tensor of the lifted information metric, and the right-hand side is the **Einstein Tensor**
+
+$G_{\mu\nu}$ 
+
+of physical spacetime.
+
+#### 3. **Curvature–Information Balance (Emergent Einstein Field Equations):**
+Under the variational condition
+
+$\delta \mathcal{A}_{\text{Obidi}} = 0$, 
+
+the geometric curvature transferred from the entropic manifold must balance the localized entropic flux (matter and energy) trapped within the region. Through the CTT, the Master Entropic Equation reduces in the macroscopic, torsion-free ($\alpha = 0$), low-gradient limit to:
+   
    $$R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R + \Lambda_{\text{ent}} g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$$
+  
    where:
    * $G$ (Newton's gravitational constant) and $c$ (the speed of light) emerge as macroscopic conversion constants relating entropic capacity and maximum entropic update rates to spatial and temporal units.
+ 
    * $\Lambda_{\text{ent}}$ arises naturally as the residual background vacuum entropic tension (offering a ToE explanation for dark energy/cosmological constant).
+  
    * $T_{\mu\nu}$ is the emergent stress–energy tensor derived from the fiber integral of the entropic distribution.
 
 ---
@@ -149,7 +199,7 @@ Obidi's Curvature Transfer Theorem formalizes a **pushforward mapping** $\Pi_*$ 
 
 When Obidi declares that his final equations are "directly equivalent to physical spacetime," he is making a very specific philosophical and mathematical statement that differs sharply from earlier entropic gravity proposals (such as those by Ted Jacobson or Erik Verlinde):
 
-| Aspect | Standard General Relativity (Einstein) | Thermodynamic Entropic Gravity (Jacobson / Verlinde) | Theory of Entropicity (Obidi) |
+| Aspect | Standard General Relativity (Einstein) | Thermodynamic Entropic Gravity (Jacobson / Verlinde) | Theory of Entropicity (ToE) (Obidi) |
 | :--- | :--- | :--- | :--- |
 | **Ontological Primitive** | 4D Lorentzian Spacetime $(M, g_{\mu\nu})$ and Matter Fields | Quantum entanglement / Holographic screens + thermodynamic laws | **The Entropic Field $S$** (active, self-referential, ontological) |
 | **Role of Geometry** | Fundamental background/dynamical arena | Emergent thermodynamic equation of state ($\delta Q = T \, dS$) | **Macroscopic interior ("inside")** of the entropic field via CTT |
@@ -163,16 +213,16 @@ In Obidi's framing, physical spacetime is not a separate container sitting *outs
 
 ## 5. Critical Assessment and Open Hurdles
 
-While Obidi's synthesis of information geometry, Amari–Čencov connections, and Lorentzian geometry is conceptually ambitious, it is important to distinguish between **internal theoretical claims** and **established mainstream physics**:
+While Obidi's synthesis of information geometry, Amari–Čencov connections, and Lorentzian geometry is conceptually ambitious, it is important to distinguish between **internal theoretical consistency and appeal** and **established mainstream physics**:
 
 ### * **Theoretical Postulate vs. Established Consensus:** 
-That identification is still a **theoretical postulate** inside Obidi's own framework, not an established equivalence in mainstream physics.
+That identification is still a **theoretical postulate** inside Obidi's own framework, and not yet a universally accepted proposition and established equivalence in mainstream physics.
 
 ### * **Uniqueness of the Lorentzian Lift and Coarse-Graining:** 
-A major open mathematical hurdle is proving whether the Lorentzian lift ($\Phi(S, \nabla S)$) and the coarse-graining map ($\Pi_*$) **uniquely** reproduce the exact Einstein–Hilbert dynamics without hidden background assumptions, fine-tuning, or ghost instabilities (which commonly affect scalar-tensor and disformal gravity theories).
+A major open mathematical hurdle is proving whether the Lorentzian lift ($\Phi(S, \nabla S)$) (also known as the Obidi Transformation) and the coarse-graining map ($\Pi_*$) **uniquely** reproduce the exact Einstein–Hilbert dynamics without hidden background assumptions, fine-tuning, or ghost instabilities (which commonly affect scalar-tensor and disformal gravity theories).
 
 ### * **Empirical Falsifiability:**
-For ToE to move beyond a mathematical reformulation of General Relativity, it must yield **distinct, testable predictions** in regimes where the coarse-graining approximation breaks down—such as non-zero Amari–Čencov skewness ($\alpha \neq 0$) near black hole horizons, modifications to gravitational wave dispersion, or subtle deviations from GR in ultra-low-acceleration (galactic) regimes.
+For ToE to move beyond a mathematical reformulation of General Relativity, it must yield **distinct, testable predictions** in regimes where the coarse-graining approximation breaks down—such as non-zero **Amari–Čencov skewness** ($\alpha \neq 0$) near **black hole horizons**, modifications to gravitational wave dispersion, or subtle deviations from GR in ultra-low-acceleration (galactic) regimes.
 
 -----
 -----
