@@ -75,12 +75,29 @@ In Obidi's interpretation, while $\alpha \neq 0$ connections govern microscopic 
 ### C. Action and Curvature Transfer
 Varying the **Obidi Action** produces the **Master Entropic Equation (MEE)**, and his **Curvature Transfer Theorem** asserts that the thermodynamic/macroscopic pushforward of the entropic manifold's curvature equals the spacetime curvature of GR.
 
-In ToE, the fundamental dynamics are governed by the **Obidi Action** $\mathcal{A}_{\text{Obidi}}$, which integrates the entropic Lagrangian density $\mathcal{L}_{\text{ent}}$—incorporating information-geometric curvature $\mathcal{R}_{\text{info}}$, entropic kinetic terms $\nabla_\mu S \nabla^\mu S$, and generalized entropic potentials $V(S)$—over the manifold:
+In ToE, the fundamental dynamics are governed by the **Obidi Action** 
+
+$\mathcal{A}_{\text{Obidi}}$, 
+
+which integrates the entropic Lagrangian density 
+
+$\mathcal{L}_{\text{ent}}$
+
+—incorporating information-geometric curvature 
+
+$\mathcal{R}_{\text{info}}$, entropic kinetic terms $\nabla_\mu S \nabla^\mu S$, 
+
+and generalized entropic potentials $V(S)$—over the manifold:
 
 $$\mathcal{A}_{\text{Obidi}} = \int \mathcal{L}_{\text{ent}}\big(S, \nabla_\mu S, g_{\mu\nu}^{(F)}, \mathcal{R}_{\text{info}}\big) \sqrt{-g} \, d^4x$$
 
-Setting the first variation $\delta \mathcal{A}_{\text{Obidi}} = 0$ yields the **Master Entropic Equation (MEE)**, which dictates how the entropic field distributes itself and resists rapid change. Simultaneously, integrating the microscopic distribution $f_{\text{ent}}(x, p)$ over the momentum fibers of the cotangent bundle $T^*M$ generates macroscopic observables:
+Setting the first variation $\delta \mathcal{A}_{\text{Obidi}} = 0$ yields the **Master Entropic Equation (MEE)/Obidi Field Equations (OFE)**, which dictates how the entropic field distributes itself and resists rapid change. Simultaneously, integrating the microscopic distribution 
+
+$f_{\text{ent}}(x, p)$ 
+
+over the momentum fibers of the cotangent bundle $T^*M$ generates macroscopic observables:
 * **State density and rest mass:** $m_{\text{eff}}(x) \propto \int f_{\text{ent}}(x, p) \, d^4p$
+
 * **Momentum flux and the emergent Stress–Energy Tensor:** $T_{\mu\nu}(x) = \int p_\mu p_\nu f_{\text{ent}}(x, p) \, \frac{d^4p}{\sqrt{-g}}$
 
 ### D. Emergent, Not "Fundamental As-Is"
@@ -93,7 +110,19 @@ Strictly speaking, Obidi frames 4D spacetime as a coarse-grained, macroscopic pr
 The **Curvature Transfer Theorem (CTT)** is the mathematical linchpin of Obidi's claim that information geometry is not merely an analogy for gravity, but the literal generator of physical spacetime curvature.
 
 ### What Problem Does the CTT Solve?
-In standard information geometry, curvature—such as the Fisher–Rao scalar curvature $\mathcal{R}_{\text{info}}$—measures how rapidly the distinguishability between neighboring probability distributions changes as parameters vary. On the other hand, in General Relativity, the Riemann curvature tensor $R^\rho_{\ \sigma\mu\nu}$ and Ricci tensor $R_{\mu\nu}$ measure the tidal distortion of free-falling geodesics in physical spacetime.
+In standard information geometry, curvature—such as the Fisher–Rao scalar curvature 
+
+$\mathcal{R}_{\text{info}}$
+
+—measures how rapidly the distinguishability between neighboring probability distributions changes as parameters vary. On the other hand, in General Relativity, the Riemann curvature tensor 
+
+$R^\rho_{\ \sigma\mu\nu}$ 
+
+and Ricci tensor 
+
+$R_{\mu\nu}$ 
+
+measure the tidal distortion of free-falling geodesics in physical spacetime.
 
 A skeptic naturally asks: *Why should the curvature of a space of probabilities equal the gravitational curvature of physical space and time?*
 
