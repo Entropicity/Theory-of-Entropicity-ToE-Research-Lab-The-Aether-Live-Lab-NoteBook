@@ -49,7 +49,7 @@ $\nabla_\mu S = \partial_\mu S$,
 
 ToE splits the **tangent space** at every point into a one-dimensional causal direction aligned with irreversible entropic flow and an **orthogonal spatial hypersurface.**
 
-In its **canonical disformal/conformal lift form**, a positive-definite information metric 
+In its **canonical disformal/conformal lift form (Obidi Transformation)**, a positive-definite information metric 
 
 $g_{\mu\nu}^{(F)}$ 
 
@@ -57,7 +57,7 @@ is converted into a Lorentzian spacetime metric
 
 $g_{\mu\nu}$
 
-by subtracting a rank-one causal term constructed from the normalized entropic gradient
+by subtracting a rank-one causal term constructed from the normalized entropic gradient (this is the **Obidi Transformation**):
 
 $u_\mu \propto \partial_\mu S$:
 
@@ -71,9 +71,15 @@ where:
 * Whenever the entropic gradient is non-vanishing ($\partial_\mu S \neq 0$), the subtracted term flips the eigenvalue along the gradient direction from positive to negative, inducing a **Lorentzian signature** $(-, +, +, +)$ and generating local light cones ($ds^2 = 0$) directly out of entropy production.
 
 ### B. Connection Matching ($\alpha = 0$ and the Levi–Civita Connection)
-In standard differential geometry, a metric alone does not determine how vectors are parallel-transported or how curvature is defined; one must also specify an **affine connection** $\Gamma^\lambda_{\mu\nu}$.
+In standard differential geometry, a metric alone does not determine how vectors are parallel-transported or how curvature is defined; one must also specify an **affine connection** 
 
-In information geometry, Shun'ichi Amari and Nikolai Čencov proved that a statistical manifold naturally admits a one-parameter family of dual affine connections known as the **Amari–Čencov $\alpha$-connections**, $\nabla^{(\alpha)}$, whose Christoffel-like symbols are given by:
+$\Gamma^\lambda_{\mu\nu}$.
+
+In information geometry, **Shun'ichi Amari** and **Nikolai Čencov** proved that a **statistical manifold** naturally admits a **one-parameter** family of **dual affine connections** known as the **Amari–Čencov $\alpha$-connections**, 
+
+$\nabla^{(\alpha)}$, 
+
+whose Christoffel-like symbols are given by:
 
 $$\Gamma_{ijk}^{(\alpha)} = \Gamma_{ijk}^{(0)} - \frac{\alpha}{2} T_{ijk}$$
 
@@ -88,7 +94,15 @@ Within the Amari–Čencov $\alpha$-connections, Obidi singles out **$\alpha = 0
 
 $$\Gamma^\lambda_{\mu\nu}\big|_{\alpha=0} = \frac{1}{2} g^{\lambda\sigma} \left( \partial_\mu g_{\nu\sigma} + \partial_\nu g_{\mu\sigma} - \partial_\sigma g_{\mu\nu} \right)$$
 
-In Obidi's interpretation, while $\alpha \neq 0$ connections govern microscopic statistical inference and non-equilibrium entropic fluctuations (where the skewness tensor $T_{ijk}$ acts as a source of quantum or thermodynamic dissipation), macroscopic physical spacetime obeys self-dual equilibrium ($\alpha = 0$), where the skewness contribution cancels out and parallel transport becomes strictly Riemannian/Lorentzian.
+In Obidi's radical and counterintuitive interpretation and formulation, while 
+
+$\alpha \neq 0$ 
+
+connections govern microscopic statistical inference and non-equilibrium entropic fluctuations (where the **skewness tensor** $T_{ijk}$ acts as a source of quantum or thermodynamic dissipation), macroscopic **physical spacetime obeys self-dual equilibrium**
+
+($\alpha = 0$),
+
+where the skewness contribution cancels out and parallel transport becomes strictly Riemannian/Lorentzian.
 
 ### C. Action and Curvature Transfer
 Varying the **Obidi Action** produces the **Master Entropic Equation (MEE)**, and his **Curvature Transfer Theorem** asserts that the thermodynamic/macroscopic pushforward of the entropic manifold's curvature equals the spacetime curvature of GR.
@@ -103,17 +117,28 @@ $\mathcal{L}_{\text{ent}}$
 
 —incorporating information-geometric curvature 
 
-$\mathcal{R}_{\text{info}}$, entropic kinetic terms $\nabla_\mu S \nabla^\mu S$, 
+$\mathcal{R}_{\text{info}}$, 
+
+entropic kinetic terms 
+
+$\nabla_\mu S \nabla^\mu S$, 
 
 and generalized entropic potentials $V(S)$—over the manifold:
 
 $$\mathcal{A}_{\text{Obidi}} = \int \mathcal{L}_{\text{ent}}\big(S, \nabla_\mu S, g_{\mu\nu}^{(F)}, \mathcal{R}_{\text{info}}\big) \sqrt{-g} \, d^4x$$
 
-Setting the first variation $\delta \mathcal{A}_{\text{Obidi}} = 0$ yields the **Master Entropic Equation (MEE)/Obidi Field Equations (OFE)**, which dictates how the entropic field distributes itself and resists rapid change. Simultaneously, integrating the microscopic distribution 
+Setting the first variation 
+
+$\delta \mathcal{A}_{\text{Obidi}} = 0$ 
+
+yields the **Master Entropic Equation (MEE)/Obidi Field Equations (OFE)**, which dictates how the entropic field distributes itself and resists rapid change. 
+
+Simultaneously, integrating the microscopic distribution 
 
 $f_{\text{ent}}(x, p)$ 
 
 over the momentum fibers of the cotangent bundle $T^*M$ generates macroscopic observables:
+
 * **State density and rest mass:**
 
 $m_{\text{eff}}(x) \propto \int f_{\text{ent}}(x, p) \, d^4p$
@@ -156,7 +181,7 @@ $(\mathcal{E}, g^{(F)}, \nabla^{(0)})$
 to the macroscopic four-dimensional spacetime manifold $(M, g, \nabla^{\text{LC}})$. The theorem proceeds through three coupled stages:
 
 #### 1. **Statistical Distinguishability as Geodesic Deviation:**
-   On the information manifold, neighboring trajectories of maximal entropic efficiency (paths minimizing total entropic cost under the **Vuli–Ndlela Integral**) experience geodesic deviation governed by the information Riemann tensor 
+   On the information manifold, neighboring trajectories of maximal entropic efficiency (paths minimizing total entropic cost under the **Vuli–Ndlela Integral (VNI)/Voodoo-Laila Integral (VLI)**) experience geodesic deviation governed by the information Riemann tensor 
    
 $R^{(F)\rho}_{\ \ \ \ \sigma\mu\nu}$. 
 
@@ -169,7 +194,7 @@ $e^{-S/k_B}$),
 
 the microscopic Fisher–Rao curvature tensor is pushed forward onto the macroscopic base manifold $M$:
    
-   $$\Pi_* \Big( \mathcal{R}_{\mu\nu}^{(F)} - \frac{1}{2} g_{\mu\nu}^{(F)} \mathcal{R}^{(F)} \Big) \xrightarrow[\text{coarse-graining}]{\text{Lorentzian Lift}} G_{\mu\nu} \equiv R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R$$
+   $$\Pi_* \Big( \mathcal{R}_{\mu\nu}^{(F)} - \frac{1}{2} g_{\mu\nu}^{(F)} \mathcal{R}^{(F)} \Big) \quad \xrightarrow[\text{coarse-graining}] \quad {\text{Lorentzian Lift}} G_{\mu\nu} \equiv R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R$$
    
    Here, the left-hand side represents the Einstein-like tensor of the lifted information metric, and the right-hand side is the **Einstein Tensor**
 
