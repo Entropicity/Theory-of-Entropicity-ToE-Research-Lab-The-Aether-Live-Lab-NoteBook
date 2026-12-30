@@ -79,7 +79,7 @@ In information geometry, **Shun'ichi Amari** and **Nikolai Čencov** proved that
 
 $\nabla^{(\alpha)}$, 
 
-whose Christoffel-like symbols are given by:
+whose **Christoffel-like symbols** are given by:
 
 $$\Gamma_{ijk}^{(\alpha)} = \Gamma_{ijk}^{(0)} - \frac{\alpha}{2} T_{ijk}$$
 
@@ -90,7 +90,7 @@ where:
 
 * $\alpha \in \mathbb{R}$ parameterizes the duality between the exponential connection ($\alpha = +1$) and the mixture connection ($\alpha = -1$).
 
-Within the Amari–Čencov $\alpha$-connections, Obidi singles out **$\alpha = 0$** as the physical connection because it is **torsion-free** and **metric-compatible** ($\nabla^{(0)} g = 0$)—matching the **Levi–Civita connection** used in General Relativity:
+Within the Amari–Čencov $\alpha$-connections, Obidi singles out **$\alpha = 0$** as the physical connection because it is **torsion-free** and **metric-compatible** ($\nabla^{(0)} g = 0$)—matching the **Levi–Civita connection** used in **Einstein General Relativity (GR):**
 
 $$\Gamma^\lambda_{\mu\nu}\big|_{\alpha=0} = \frac{1}{2} g^{\lambda\sigma} \left( \partial_\mu g_{\nu\sigma} + \partial_\nu g_{\mu\sigma} - \partial_\sigma g_{\mu\nu} \right)$$
 
@@ -98,14 +98,14 @@ In Obidi's radical and counterintuitive interpretation and formulation, while
 
 $\alpha \neq 0$ 
 
-connections govern microscopic statistical inference and non-equilibrium entropic fluctuations (where the **skewness tensor** $T_{ijk}$ acts as a source of quantum or thermodynamic dissipation), macroscopic **physical spacetime obeys self-dual equilibrium**
+connections govern **microscopic statistical inference** and **non-equilibrium entropic fluctuations** (where the **skewness tensor** $T_{ijk}$ acts as a **source of quantum or thermodynamic dissipation)**, macroscopic **physical spacetime obeys self-dual equilibrium**
 
 ($\alpha = 0$),
 
 where the skewness contribution cancels out and parallel transport becomes strictly Riemannian/Lorentzian.
 
 ### C. Action and Curvature Transfer
-Varying the **Obidi Action** produces the **Master Entropic Equation (MEE)**, and his **Curvature Transfer Theorem** asserts that the thermodynamic/macroscopic pushforward of the entropic manifold's curvature equals the spacetime curvature of GR.
+Varying the **Obidi Action** produces the **Master Entropic Equation (MEE)/Obidi Field Equations (OFE)**, and his **Curvature Transfer Theorem (CTT)** asserts that the thermodynamic/macroscopic pushforward of the entropic manifold's curvature equals the spacetime curvature of GR.
 
 In ToE, the fundamental dynamics are governed by the **Obidi Action** 
 
@@ -169,12 +169,12 @@ and Ricci tensor
 
 $R_{\mu\nu}$ 
 
-measure the tidal distortion of free-falling geodesics in physical spacetime.
+**measure the tidal distortion of free-falling geodesics in physical spacetime**.
 
 A skeptic naturally asks: *Why should the curvature of a space of probabilities equal the gravitational curvature of physical space and time?*
 
 ### How the Curvature Transfer Theorem Works
-Obidi's Curvature Transfer Theorem formalizes a **pushforward mapping** $\Pi_*$ from the microscopic entropic bundle 
+Obidi's **Curvature Transfer Theorem (CTT)** formalizes a **pushforward mapping** $\Pi_*$ from the microscopic entropic bundle 
 
 $(\mathcal{E}, g^{(F)}, \nabla^{(0)})$ 
 
@@ -190,11 +190,11 @@ When states become more tightly constrained by localized entropy gradients (i.e.
 #### 2. **Fiber Coarse-Graining and the Pushforward Map ($\Pi_*$):**
    By coarse-graining over microscopic degrees of freedom (integrating out fast microstate fluctuations via a Boltzmann-like entropic weighting factor
    
-$e^{-S/k_B}$), 
+($e^{-S/k_B}$), 
 
 the microscopic Fisher–Rao curvature tensor is pushed forward onto the macroscopic base manifold $M$:
    
-   $$\Pi_* \Big( \mathcal{R}_{\mu\nu}^{(F)} - \frac{1}{2} g_{\mu\nu}^{(F)} \mathcal{R}^{(F)} \Big) \quad \xrightarrow[\text{coarse-graining}] \quad {\text{Lorentzian Lift}} G_{\mu\nu} \equiv R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R$$
+   $$\Pi_* \Big( \mathcal{R}_{\mu\nu}^{(F)} - \frac{1}{2} g_{\mu\nu}^{(F)} \mathcal{R}^{(F)} \Big) \quad \xrightarrow \quad [\text{coarse-graining}] \quad {\text{Lorentzian Lift}} \quad G_{\mu\nu} \equiv R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R$$
    
    Here, the left-hand side represents the Einstein-like tensor of the lifted information metric, and the right-hand side is the **Einstein Tensor**
 
