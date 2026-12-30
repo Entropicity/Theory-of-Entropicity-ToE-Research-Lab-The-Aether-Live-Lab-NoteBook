@@ -194,7 +194,7 @@ When states become more tightly constrained by localized entropy gradients (i.e.
 
 the microscopic Fisher–Rao curvature tensor is pushed forward onto the macroscopic base manifold $M$:
    
-   $$\Pi_* \Big( \mathcal{R}_{\mu\nu}^{(F)} - \frac{1}{2} g_{\mu\nu}^{(F)} \mathcal{R}^{(F)} \Big) \quad \xrightarrow \quad [\text{coarse-graining}] \quad + \quad [\text{Lorentzian Lift}] \quad \xrightarrow \quad G_{\mu\nu} \equiv R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R$$
+   $$\Pi_* \Big( \mathcal{R}_{\mu\nu}^{(F)} - \frac{1}{2} g_{\mu\nu}^{(F)} \mathcal{R}^{(F)} \Big) \quad \xrightarrow \quad [\text{coarse-graining}] \quad + \quad [\text{Lorentzian Lift/Obidi Transformation}] \quad \xrightarrow \quad G_{\mu\nu} \equiv R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R$$
    
    Here, the left-hand side represents the Einstein-like tensor of the lifted information metric, and the right-hand side is the **Einstein Tensor**
 
