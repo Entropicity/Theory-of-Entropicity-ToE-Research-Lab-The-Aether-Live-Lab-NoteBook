@@ -1,5 +1,6 @@
 # From Information Geometry to Physical Spacetime: The Lorentzian Lift, Curvature Transfer Theorem, and Emergent Relativity in John Onimisi Obidi's Theory of Entropicity (ToE)
 
+
  From-Information-Geometry-to-Physical-Spacetime-The-Lorentzian-Lift-Curvature-Transfer-Theorem-and-Emergent-Relativity-in-John-Onimisi-Obidi's-Theory-of-Entropicity-(ToE).md
 
 
