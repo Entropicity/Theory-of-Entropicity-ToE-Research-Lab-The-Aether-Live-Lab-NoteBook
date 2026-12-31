@@ -183,7 +183,7 @@ Applies the anisotropy deformation to move from statistical distinguishability t
 $\(g_{\mu \nu }\)$.
 
 #### • Technical Detail: 
-Operating on the $\(\alpha = 0\)$ information-geometric manifold, the Obidi Transformation injects the entropic anisotropy tensor 
+Operating on the $\(\alpha = 0\)$ information-geometric manifold, the Obidi Transformation injects the **entropic anisotropy tensor (EAT)** 
 
 $\(\mathcal{A}_{\mu \nu }\)$
 
@@ -203,7 +203,7 @@ $\(ds^2 = g_{\mu\nu} dx^\mu dx^\nu\)$.
 Variational dynamics that generate the field equations governing the emergent geometry.
 
 #### • Technical Detail:
-Rather than postulating the Einstein–Hilbert action ad hoc, ToE derives dynamical evolution from the Obidi Action 
+Rather than postulating the Einstein–Hilbert action ad hoc, ToE derives dynamical evolution from the **Obidi Action** 
 
 $\(\mathcal{S}_{\text{Obidi}}\)$,
 
@@ -230,12 +230,16 @@ Relates informational curvature to the physical Riemann curvature tensor in the 
 #### • Technical Detail: 
 The Curvature Transfer Theorem (CTT) establishes a formal homomorphism between the informational Riemann curvature tensor 
 
-$\(\mathcal{R}^{\rho}_{\ \sigma\mu\nu}(\nabla^{(0)})\)$
+$$
+\mathcal{R}^{\rho}_{\ \sigma\mu\nu}(\nabla^{(0)})\
+$$
 
 computed on the deformed statistical manifold and the physical spacetime Riemann curvature tensor 
 
-$\(R^{\rho}_{\ \sigma\mu\nu}(\mathring{\nabla})\):
-\(\lim _{\text{IR}}\mathcal{R}_{\ \sigma \mu \nu }^{\rho }\!\left[\mathcal{T}_{\text{Obidi}}(g^{\text{FR}})\right]\longmapsto R_{\ \sigma \mu \nu }^{\rho }(g)\)$
+$$
+\(R^{\rho}_{\ \sigma\mu\nu}(\mathring{\nabla})\):
+\(\lim _{\text{IR}}\mathcal{R}_{\ \sigma \mu \nu }^{\rho }\\left[\mathcal{T}_{\text{Obidi}}(g^{\text{FR}})\right]\longmapsto R_{\ \sigma \mu \nu }^{\rho }(g)\
+$$
 
 Through this mapping, **Ricci curvature** 
 
@@ -265,10 +269,12 @@ In Boltzmannian statistical mechanics, Gibbsian ensembles, and Bekenstein–Hawk
 
 $\(S_{\text{BH}} = \frac{k_B c^3 A}{4 G \hbar}\)$, 
 
-entropy is a derived state-counting functional that presupposes a phase space or a spacetime manifold with area $\(A\)$. ToE reverses the causal arrow of ontology:
+entropy is a derived state-counting functional that presupposes a phase space or a spacetime manifold with area $\(A\)$. ToE reverses the **causal arrow of ontology (CAoO)**:
 
-$\(\text{Mainstream\ Paradigm:\ }\mathcal{M}_{\text{spacetime}}\implies \text{Fields\ }\psi \implies \text{Entropy\ }S\)
-\(\text{ToE\ Paradigm:\ Entropic\ Field\ }S\implies \mathcal{T}_{\text{Obidi}}\implies \mathcal{M}_{\text{spacetime}}\text{\ \&\ }g_{\mu \nu }\)$
+$$
+\text{Mainstream\ Paradigm:\ }\mathcal{M}_{\text{spacetime}}\implies \text{Fields\ }\psi \implies \text{Entropy\ }S\) /and/
+\text{ToE\ Paradigm:\ Entropic\ Field\ }S:\implies \mathcal{T}_{\text{Obidi}}\implies \mathcal{M}_{\text{spacetime}}\text{\ \ \ }g_{\mu \nu }
+$$
 
 Asking a relativist or quantum field theorist to treat
 
@@ -281,6 +287,7 @@ $\(\nabla _{\mu }S\)$
 requires dismantling the background-manifold intuition baked into nearly every textbook in modern physics.
 
 #### • Going around a "no-go" theorem. 
+
 **Čencov’s theorem** is famous for locking in the **Fisher–Rao metric** as the unique **Riemannian metric invariant** under sufficient statistics. 
 
 **Deliberately breaking that invariance with an entropy-derived anisotropy tensor is a bold mathematical move**—and any physicist seeing it will immediately ask how uniqueness, covariance, and physical observables are preserved.
@@ -295,6 +302,7 @@ $\(\mathcal{A}_{\mu \nu }\)$,
 ### 1. Uniqueness of the Deformation: What variational or symmetry principle uniquely fixes the functional form of 
 
 $\(\mathcal{A}_{\mu \nu }\)$
+
 without introducing arbitrary free functions?
 
 ### 2. General Covariance: How does the deformed metric
@@ -312,9 +320,11 @@ Does the emergent stress–energy sector automatically satisfy the contracted Bi
 
 $\(\nabla^\mu G_{\mu\nu} = 0\)$, 
 
-guaranteeing covariant energy-momentum conservation 
+guaranteeing **covariant energy-momentum conservation** 
 
-$\(\nabla^\mu \left(T^{\text{(matter)}}_{\mu\nu} + T^{\text{(Obidi)}}_{\mu\nu}\right) = 0\)$?
+$$
+\nabla^\mu \left(T^{\text{(matter)}}_{\mu\nu} + T^{\text{(Obidi)}}_{\mu\nu}\right) = 0\
+$$
 
 #### • Getting the minus sign:
 Moving from a positive-definite statistical distance (where distances are always 
