@@ -15,7 +15,9 @@ $\(\^{\mathcal{O}}\)$
 
 or a metric map 
 
-$\(\mathcal{T}_{\text{Obidi}}: \mathcal{M}_{\text{info}} \longrightarrow \mathcal{M}_{\text{spacetime}}\)$
+$$
+\mathcal{T}_{\text{Obidi}}:\mathcal{M}_{\text{info}} \longrightarrow \mathcal{M}_{\text{spacetime}}\
+$$
 
 —abstract statistical distinguishability between microstates is transmuted into the tangible metrical, causal, and gravitational fabric of the physical universe.
 
@@ -43,7 +45,10 @@ $\(p(x; \theta + d\theta)\)$
 
 is given by the Fisher–Rao information metric:
 
-$\(g_{\mu \nu }^{\text{FR}}(\theta )=\mathbb{E}_{p}\left[\partial _{\mu }\ln p(x;\theta )\,\partial _{\nu }\ln p(x;\theta )\right]=\int _{\Omega }p(x;\theta )\frac{\partial \ln p(x;\theta )}{\partial \theta ^{\mu }}\frac{\partial \ln p(x;\theta )}{\partial \theta ^{\nu }}\,d\mu (x)\)$
+$$
+g_{\mu\nu}^{\text{FR}}(\theta) = \mathbb{E}_{p}\left[\partial_{\mu}\ln p(x;\theta)\,\partial_{\nu}\ln p(x;\theta)\right] = \int_{\Omega} p(x;\theta)\frac{\partial \ln p(x;\theta)}{\partial \theta^{\mu}}\frac{\partial \ln p(x;\theta)}{\partial \theta^{\nu}}\,d\mu(x)
+$$
+
 
 By **Čencov’s theorem**, $\(g_{\mu \nu }^{\text{FR}}\)$ is the unique Riemannian metric (up to a positive constant scale factor) invariant under congruent embeddings (**Markov morphisms / sufficient statistics**). While mathematically pristine, a purely isotropic, invariant statistical metric lacks the directional dynamics required to encode localized physical interactions, gravitational wells, and anisotropic energy-momentum flows. 
 
@@ -55,7 +60,9 @@ deforming the symmetric statistical metric into a physically active Obidi Metric
 
 $\(\~{g}_{\mu \nu }\)$:
 
-$\(\~{g}_{\mu \nu }=\Omega ^{2}(S)\,g_{\mu \nu }^{\text{FR}}+\mathcal{A}_{\mu \nu }(S,\partial _{\alpha }S,\partial _{\beta }S)\)
+$$
+\~{g}_{\mu \nu }=\Omega ^{2}(S)\,g_{\mu \nu }^{\text{FR}}+\mathcal{A}_{\mu \nu }(S,\partial _{\alpha }S,\partial _{\beta }S)\
+$$
 
 
 where 
@@ -67,7 +74,8 @@ where
 ### • Produces a Lorentzian metric: 
 It is framed as yielding the Lorentzian signature needed for causal spacetime geometry rather than a purely statistical distance.
 
-### • Extended Exposition: Standard information geometry yields a strictly positive-definite Riemannian line element 
+### • Extended Exposition: 
+Standard information geometry yields a strictly positive-definite Riemannian line element 
 
 $\(ds_{\text{info}}^2 = g^{\text{FR}}_{\mu\nu} d\theta^\mu d\theta^\nu \ge 0\)$, 
 
@@ -77,9 +85,11 @@ $\((-, +, +, +)\)$
 
 (or $\((+, -, -, -)\)$), 
 
-separating timelike, spacelike, and null intervals. Within ToE, the Obidi Transformation coupled with the **Lorentzian Lift** utilizes the directional flow of the entropic gradient $\(\nabla _{\mu }S\)$—governed by the **No-Rush Theorem (NRT)** and bounded by the maximum entropic propagation rate $\(c\)$—to invert the sign along the principal axis of irreversible entropic evolution:
+separating timelike, spacelike, and null intervals. Within ToE, the Obidi Transformation coupled with the **Lorentzian Lift** utilizes the directional flow of the entropic gradient $\(\nabla _{\mu }S\)$—governed by the **No-Rush Theorem (NRT)** and bounded by the maximum entropic propagation rate $\(c\)$—to invert the sign along the principal axis of **irreversible entropic evolution (IEE)**:
 
-$\(g_{\mu \nu }=\mathcal{T}_{\text{Obidi}}\!\left[g_{\mu \nu }^{\text{FR}},\,\partial _{\alpha }S\right]=\left(g_{\mu \nu }^{\text{FR}}+\mathcal{A}_{\mu \nu }\right)-\frac{2\,\partial _{\mu }S\,\partial _{\nu }S}{g_{\text{FR}}^{\alpha \beta }\,\partial _{\alpha }S\,\partial _{\beta }S}\quad \text{with\ signature\ }(-,+,+,+)\)$
+$$
+\(g_{\mu \nu }=\mathcal{T}_{\text{Obidi}}\!\left[g_{\mu \nu }^{\text{FR}},\,\partial _{\alpha }S\right]=\left(g_{\mu \nu }^{\text{FR}}+\mathcal{A}_{\mu \nu }\right)-\frac{2\,\partial _{\mu }S\,\partial _{\nu }S}{g_{\text{FR}}^{\alpha \beta }\,\partial _{\alpha }S\,\partial _{\beta }S}\quad \text{with\ signature\ }(-,+,+,+)\
+$$
 
 In this formulation, time is not an external parameter; causal timelike separation emerges directly from the irreversible directional gradient of the underlying entropic field, establishing light cones 
 
@@ -97,7 +107,9 @@ The resulting gravitational dynamics recover the Einstein–Hilbert structure su
 
 $\(T_{\mu \nu }^{\text{(Obidi)}}\)$:
 
-$\(G_{\mu \nu }+\Lambda _{\text{ent}}g_{\mu \nu }=\frac{8\pi G}{c^{4}}\left(T_{\mu \nu }^{\text{(matter)}}+T_{\mu \nu }^{\text{(Obidi)}}\right)\)$
+$$
+\(G_{\mu \nu }+\Lambda _{\text{ent}}g_{\mu \nu }=\frac{8\pi G}{c^{4}}\left(T_{\mu \nu }^{\text{(matter)}}+T_{\mu \nu }^{\text{(Obidi)}}\right)\
+$$
 
 where 
 
@@ -116,10 +128,10 @@ encapsulates the back-reaction of the entropic field itself on the emergent metr
 ## Core Moving Parts in the Framework
 
 ### 1. Entropic & information-geometric substrate: 
-Treats entropy as a continuous field and pairs classical/quantum distinguishability metrics (Fisher–Rao and Fubini–Study) with an $\(\alpha = 0\)$ affine connection matching Levi-Civita properties.
+Treats entropy as a continuous field and pairs classical/quantum distinguishability metrics (Fisher–Rao and Fubini–Study) with an $\(\alpha = 0\)$ affine connection matching **Levi-Civita properties**.
 
 #### • Technical Detail:
-To unify classical statistical ensembles with quantum state spaces, ToE bridges the classical Fisher–Rao metric 
+To unify classical statistical ensembles with quantum state spaces, ToE bridges the **classical Fisher–Rao metric** 
 
 $\(g_{\mu \nu }^{\text{FR}}\)$
 
@@ -127,7 +139,7 @@ with the quantum Fubini–Study metric
 
 $\(g_{\mu \nu }^{\text{FS}}\)$
 
-defined on projective Hilbert space 
+defined on **projective Hilbert space** 
 
 $\(\mathcal{P}(\mathcal{H})\)$:
 
@@ -139,11 +151,17 @@ In Amari–Čencov $\(\alpha \)$
 
 $\(\nabla ^{(\alpha )}\)$
 
-is defined via the skewness tensor 
+is defined via the **skewness tensor** 
 
-$\(T_{\mu\nu\lambda} = \mathbb{E}_p[\partial_\mu \ln p \, \partial_\nu \ln p \, \partial_\lambda \ln p]\)$:
+$$
+T_{\mu\nu\lambda} =\mathbb{E}_p[\partial_\mu \ln p \, \partial_\nu \ln p \, \partial_\lambda \ln p]
+$$
 
-$\(\Gamma _{\mu \nu ,\lambda }^{(\alpha )}=\Gamma _{\mu \nu ,\lambda }^{(0)}-\frac{\alpha }{2}T_{\mu \nu \lambda }\)$
+which is this:
+
+$$
+\Gamma _{\mu \nu ,\lambda }^{(\alpha )}=\Gamma _{\mu \nu ,\lambda }^{(0)}-\frac{\alpha }{2}T_{\mu \nu \lambda }\
+$$
 
 By selecting $\(\alpha = 0\)$, the dual connections collapse into a single self-dual connection 
 
@@ -155,11 +173,12 @@ $\(\nabla^{(0)} g = 0\)$,
 
 directly mirroring the **Levi-Civita connection**
 
-$\(\r{\nabla }\)$
+$\(r{\nabla }\)$
 
 of Riemannian and Lorentzian geometry.
 
-### 2. Obidi Transformation: Applies the anisotropy deformation to move from statistical distinguishability to a candidate spacetime metric
+### 2. Obidi Transformation:
+Applies the anisotropy deformation to move from statistical distinguishability to a candidate spacetime metric
 
 $\(g_{\mu \nu }\)$.
 
@@ -180,18 +199,24 @@ endowed with a causal line element
 
 $\(ds^2 = g_{\mu\nu} dx^\mu dx^\nu\)$.
 
-### 3. Obidi Action & Master Entropic Equation (MEE)/Obidi Field Equations (OFE): Variational dynamics that generate the field equations governing the emergent geometry.
+### 3. Obidi Action & Master Entropic Equation (MEE)/Obidi Field Equations (OFE): 
+Variational dynamics that generate the field equations governing the emergent geometry.
 
 #### • Technical Detail:
 Rather than postulating the Einstein–Hilbert action ad hoc, ToE derives dynamical evolution from the Obidi Action 
 
 $\(\mathcal{S}_{\text{Obidi}}\)$,
 
-extremized via the Principle of Least Entropic Resistance 
+extremized via the Principle of **Least Entropic Resistance (PoLER)**
 
-$\(\delta \mathcal{S}_{\text{Obidi}} = 0\)):
-\(\mathcal{S}_{\text{Obidi}}=\int _{\mathcal{M}}\sqrt{-g}\,\mathcal{L}_{\text{ent}}\!\left(S,\nabla _{\mu }S,g_{\mu \nu },\mathcal{R}_{\text{info}}\right)d^{4}x\)
-Varying \(\mathcal{S}_{\text{Obidi}}\)$
+$$
+\delta \mathcal{S}_{\text{Obidi}} = 0\)):
+\(\mathcal{S}_{\text{Obidi}}=\int _{\mathcal{M}}\sqrt{-g}\,\mathcal{L}_{\text{ent}}\!\left(S,\nabla _{\mu }S,g_{\mu \nu },\mathcal{R}_{\text{info}}\right)d^{4}x\)\
+$$
+
+Varying 
+
+$\(\mathcal{S}_{\text{Obidi}}\)$
 
 with respect to the emergent metric 
 
@@ -199,7 +224,8 @@ $\(g^{\mu \nu }\)$
 
 and the entropic field $\(S\)$ yields the Master Entropic Equation (MEE), a unified field equation from which both relativistic gravitation and quantum statistical dynamics are posited to descend as limiting regimes.
 
-### 4. Curvature Transfer Theorem (CTT): Relates informational curvature to the physical Riemann curvature tensor in the coarse-grained limit.
+### 4. Curvature Transfer Theorem (CTT): 
+Relates informational curvature to the physical Riemann curvature tensor in the coarse-grained limit.
 
 #### • Technical Detail: 
 The Curvature Transfer Theorem (CTT) establishes a formal homomorphism between the informational Riemann curvature tensor 
