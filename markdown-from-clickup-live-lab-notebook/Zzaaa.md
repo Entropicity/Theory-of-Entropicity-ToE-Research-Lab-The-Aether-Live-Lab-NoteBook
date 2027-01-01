@@ -41,19 +41,24 @@ In mainstream physics, statistical manifolds (governed by tools like the Fisher-
 ## The Core Identity: Information vs. Spacetime
 
 
-Geometric Element	Information Geometry	Einstein’s Relativity	Obidi’s Synthesis (ToE)
+### Geometric Element	
+Information Geometry	Einstein’s Relativity	Obidi’s Synthesis (ToE)
 Metric Tensor
 	
-Fisher-Rao / Fubini-Study	Spacetime Metric $\(g_{\mu \nu }\)$	Spacetime emerges from entropic distinguishability
+### Fisher-Rao / Fubini-Study	
+Spacetime Metric $\(g_{\mu \nu }\)$	Spacetime emerges from entropic distinguishability
 Connections
 	
-Amari-Čencov $\(\alpha \)$-connections	Levi-Civita connection	$\(\alpha=0\)_ self-dual connection defines metric compatibility
+### Amari-Čencov $\(\alpha \)$-connections	
+Levi-Civita connection	$\(\alpha=0\)$_ self-dual connection defines metric compatibility
 Curvature
 	
-Statistical / Entropic curvature	Riemann curvature $\(R_{\sigma \mu \nu }^{\rho }\)$	Gravity is information-geometric curvature via CTT
+### Statistical / Entropic curvature	
+Riemann curvature $\(R_{\sigma \mu \nu }^{\rho }\)$	Gravity is information-geometric curvature via CTT
 
-Causal Limit
-	Maximum info-processing rate	Speed of light $\(c\)$	$\(c\)$ is the maximum propagation speed of entropy
+### Causal Limit
+	
+Maximum info-processing rate	Speed of light $\(c\)$	$\(c\)$ is the maximum propagation speed of entropy
 
 
 ## Why Obidi Argues It Is Not a Coincidence
