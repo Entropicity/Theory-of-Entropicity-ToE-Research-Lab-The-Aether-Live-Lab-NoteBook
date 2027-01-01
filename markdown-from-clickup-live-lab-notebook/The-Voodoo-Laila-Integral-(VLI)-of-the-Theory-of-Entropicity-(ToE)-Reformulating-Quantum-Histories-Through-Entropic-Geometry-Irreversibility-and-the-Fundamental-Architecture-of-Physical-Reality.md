@@ -2,6 +2,9 @@
 
 The-Voodoo-Laila-Integral-(VLI)-of-the-Theory-of-Entropicity-(ToE)-Reformulating-Quantum-Histories-Through-Entropic-Geometry-Irreversibility-and-the-Fundamental-Architecture-of-Physical-Reality-An-Exposition-of-John-Onimisi-Obidi's-Theory-of-Entropicity-(ToE)-and-its-Proposed-Entropy-Weighted-Reformulation-of-the-Feynman-Path-Integral.md
 
+The-Voodoo-Laila-Integral-(VLI)-of-the-Theory-of-Entropicity-(ToE)-Reformulating-Quantum-Histories-Through-Entropic-Geometry-Irreversibility-and-the-Fundamental-Architecture-of-Physical-Reality.md
+
+
 ## BEYOND FEYNMAN: HOW OBIDI'S VOODOO-LAILA INTEGRAL (VLI) OPENS A NEW PATH TOWARD UNIFYING QUANTUM MECHANICS, GRAVITY, AND THE ARROW OF TIME
 
 ## An exposition of John Onimisi Obidi's Theory of Entropicity (ToE) and its proposed entropy-weighted reformulation of the Feynman path integral.
