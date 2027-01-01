@@ -50,7 +50,7 @@ Spacetime Metric $\(g_{\mu \nu }\)$	Spacetime emerges from entropic distinguisha
 Connections
 	
 ### Amari-Čencov $\(\alpha \)$-connections	
-Levi-Civita connection	$\(\alpha=0\)$_ self-dual connection defines metric compatibility
+Levi-Civita connection	$\(\alpha = 0 \)$ self-dual connection defines metric compatibility
 Curvature
 	
 ### Statistical / Entropic curvature	
