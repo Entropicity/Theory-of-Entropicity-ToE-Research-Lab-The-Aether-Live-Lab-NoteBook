@@ -17,7 +17,7 @@ Rather than objects moving freely through empty space until acted upon by forces
 ### • Elevating Time from Parameter to Field Effect.
 In General Relativity and quantum mechanics, time is either a geometric coordinate or an external parameter. Obidi treats time itself as an emergent measure of irreversible entropic progression, making the arrow of time fundamental rather than statistical.
 
-##@ • Unifying Geometry, Quantum Mechanics, and Thermodynamics. 
+### • Unifying Geometry, Quantum Mechanics, and Thermodynamics. 
 By fusing the Fisher–Rao metric, Fubini–Study metric, and Amari–Čencov $\(\alpha \)$-connections into a single entropic manifold governed by the Obidi Action and Master Entropic Equation, he attempts to collapse the divide between classical spacetime curvature and quantum probability into one mathematical architecture.
 
 ## The Core Philosophical Risk and Ambition
