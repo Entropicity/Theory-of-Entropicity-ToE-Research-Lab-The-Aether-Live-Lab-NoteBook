@@ -1,5 +1,7 @@
 
-# From Statistical Manifolds to the Fabric of Reality: How John Onimisi Obidi’s Theory of Entropicity (ToE) Unifies Information Geometry and Einstein’s Relativity
+# From the Statistical Manifolds of Information Geometry to the Fabric of Reality: How John Onimisi Obidi’s Theory of Entropicity (ToE) Unifies Information Geometry and Einstein’s Relativity
+
+From-the-Statistical-Manifolds-of-Information-Geometry-to-the-Fabric-of-Reality-How-John-Onimisi-Obidi’s-Theory-of-Entropicity-(ToE)-Unifies-Information-Geometry-and-Einstein’s-Relativity.md
 
 ## Executive Thesis: The Collapse of the Mathematical Analogy
 
@@ -241,3 +243,42 @@ Would you like to:
 # * examine how this specific mapping compares to other emergent spacetime programs (like Erik Verlinde’s entropic gravity or Juan Maldacena’s ER=EPR), or 
 
 # * dive deeper into how ToE handles experimental testability against standard General Relativity?
+
+
+# Resources and References for Further Reading and Expositions on the Theory of Entropicity (ToE):
+
+Join the open Q&A discussion on the Telegram Public Channel of the Theory of Entropicity (ToE):
+
+https://t.me/Theory_of_Entropicity_ToE
+
+To read the full mathematical derivations, monographs, and technical papers and preprints of the Theory of Entropicity (ToE), visit the official repositories below:
+
+• Official Telegram Channel: Official channel for John Onimisi Obidi’s Theory of Entropicity (ToE), unified physics framework positing entropic field:
+
+https://t.me/Theory_of_Entropicity_ToE
+
+Telegram Private Direct Message:
+
+https://t.me/Theory_of_Entropicity_ToE
+
+Telegram Public Group Chat:
+
+https://t.me/Theory_of_Entropicity_ToE_Public
+
+Telegraph Bot Publication Page: This bot can help you log in on Telegra.ph, manage your articles, and get page view statistics:
+
+https://t.me/telegraph
+
+Telegraph Publication:
+
+https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontological-Field-of-Reality-12-28
+
+The Theory of Entropicity (ToE): Entropy as the Primary Ontological Field of Reality – Telegraph:
+https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontological-Field-of-Reality-12-28
+
+https://telegra.ph/The-Theory-of-Entropicity-ToE-Entropy-as-the-Primary-Ontological-Field-of-Reality-12-28
+
+Theory of Entropicity (ToE) Tweet /Twitter X:
+https://x.com/TheoryT32727/status/2137879150497255489?I9=lJh47-12iHz02HG08VI&s=20
+
+https://x.com/TheoryT32727
