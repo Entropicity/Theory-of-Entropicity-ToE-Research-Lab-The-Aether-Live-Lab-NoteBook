@@ -23,14 +23,19 @@ The action-based architecture built around an entropic field was formulated by *
 In this framework, entropy is represented as a field $E(x)$, and the architecture introduces:
 
 - An **entropic Lagrangian** $\mathcal{L}_{\text{entropy}}$
+
 - An **entropic action functional**  
-  $$
-  S_{\text{entropy}} = \int \mathcal{L}_{\text{entropy}} \, d^4x
-  $$
-- Entropic Euler–Lagrange equations  
-  $$
-  \frac{\partial \mathcal{L}}{\partial E} - \partial_\mu\left(\frac{\partial \mathcal{L}}{\partial(\partial_\mu E)}\right) = 0
-  $$
+
+$$
+S_{\text{entropy}} = \int \mathcal{L}_{\text{entropy}} \, d^4x
+$$
+
+- **Entropic Euler–Lagrange equations**  
+
+$$
+\frac{\partial \mathcal{L}}{\partial E} - \partial_\mu\left(\frac{\partial \mathcal{L}}{\partial(\partial_\mu E)}\right) = 0
+$$
+
 
 These equations define the dynamics of the entropic field.
 
@@ -70,9 +75,9 @@ His broader research also includes the **Entropic Force-Field Hypothesis**, exte
 
 The Entropic Force-Field Hypothesis suggests that quantum behavior may emerge from fluctuations in the entropic field:
 
-$$
-F_{\text{entropy}} = -\nabla E(x)
-$$
+
+$F_{\text{entropy}} = -\nabla E(x)$
+
 
 This provides a potential bridge between classical entropic dynamics and quantum phenomena.
 
@@ -134,12 +139,12 @@ The **action-based architecture** built around an **entropic field** was **first
 ## Why this matters
 * Obidi’s formulation is the **first comprehensive theory** where entropy is elevated from a statistical descriptor to a fundamental field with:
 
-* - A defined **action**,
+  - A defined **action**,
 
-* - **Field equations**,
+  - **Field equations**,
 
-* - **Geodesic structure**, and
+  - **Geodesic structure**, and
 
-* - A unified dynamical interpretation of gravity and potentially other forces.
+  - A unified dynamical interpretation of gravity and potentially other forces.
 
 Would you like a breakdown of how **Obidi’s entropic action (OEA)** is constructed or how it compares to **Verlinde’s entropic force framework**?
