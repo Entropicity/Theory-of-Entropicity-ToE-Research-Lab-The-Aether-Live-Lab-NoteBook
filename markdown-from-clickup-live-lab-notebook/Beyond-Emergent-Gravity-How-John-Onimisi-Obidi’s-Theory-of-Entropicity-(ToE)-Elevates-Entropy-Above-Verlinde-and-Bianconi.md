@@ -76,4 +76,4 @@ Alongside John Onimisi Obidi's radical field-theoretic leap, a few other contemp
 
 ## 5. Scholarly Context and Epistemic Note
 
-*(Note: While Erik Verlinde's and Ginestra Bianconi's models are published in mainstream peer-reviewed journals such as Physical Review D and the Journal of High Energy Physics, John Onimisi Obidi's Theory of Entropicity is an independent theoretical framework circulated primarily on preprint servers and academic repositories—such as Cambridge Open Engage, Zenodo, OSF, and Arweave—that is actively developing and has not yet undergone mainstream peer-reviewed consensus.)*
+*(Note: While Erik Verlinde's and Ginestra Bianconi's models are published in mainstream peer-reviewed journals such as Physical Review D and the Journal of High Energy Physics, John Onimisi Obidi's Theory of Entropicity (ToE) is an audacious theoretical framework circulated on various online servers and academic repositories—such as Cambridge Open Engage, Zenodo, OSF, and Arweave—that is actively and rigorously developing for empirical validation and global acceptance.)*
