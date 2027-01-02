@@ -27,7 +27,7 @@ The table below details the exact correspondence between the abstract structures
 | **Fundamental Substrate** | Parametric family of probability distributions $p(x \mid \theta)$ on a statistical manifold $\mathcal{S}$ | Four-dimensional differentiable spacetime manifold $\mathcal{M}$ populated by stress-energy $T_{\mu\nu}$ | A universal, active, self-referential Entropic Field $\Phi_S$ whose states define physical reality |
 | **Metric Tensor** | Fisher–Rao Information Metric $g_{ij}^{\text{FR}}(\theta)$ (and Fubini–Study metric in quantum state space) | Physical Spacetime Metric Tensor $g_{\mu\nu}(x)$ governing intervals $ds^2 = g_{\mu\nu}dx^\mu dx^\nu$ | Spacetime distance $ds^2$ emerges directly from informational distinguishability ($ds_{\text{info}}^2 \mapsto ds_{\text{phys}}^2$) |
 | **Affine Connections** | One-parameter family of Amari–Čencov $\alpha$-connections $\nabla^{(\alpha)}$, dual under $\pm \alpha$ | Torsion-free, metric-compatible Levi-Civita connection $\Gamma^\rho_{\mu\nu}$ ($\nabla_\lambda g_{\mu\nu} = 0$) | The self-dual $\alpha = 0$ connection ($\nabla^{(0)}$) enforces metric compatibility and recovers Levi-Civita geometry |
-| **Curvature Tensor** | Statistical / Entropic Riemann Curvature $R^{(\alpha)\rho}_{\sigma\mu\nu}$ and scalar curvature $\mathcal{R}_{\text{info}}$ | Physical Riemann Curvature $R^\rho_{\sigma\mu\nu}$, Ricci tensor $R_{\mu\nu}$, and Ricci scalar $R$ | Gravity *is* information-geometric curvature mapped onto spacetime via the **Obidi Curvature Transfer Theorem (CTT)** |
+| **Curvature Tensor** | Statistical / Entropic Riemann Curvature $`{R^{(\alpha)\rho}}_{\sigma\mu\nu}`$ and scalar curvature $`\mathcal{R}_{\text{info}}`$| Physical Riemann Curvature $R^\rho_{\sigma\mu\nu}$, Ricci tensor $R_{\mu\nu}$, and Ricci scalar $R$ | Gravity *is* information-geometric curvature mapped onto spacetime via the **Obidi Curvature Transfer Theorem (CTT)** |
 | **Geodesics & Dynamics** | Paths of minimal informational divergence (least statistical distinguishability) | Free-fall trajectories of test particles obeying $\frac{d^2 x^\rho}{d\tau^2} + \Gamma^\rho_{\mu\nu}\frac{dx^\mu}{d\tau}\frac{dx^\nu}{d\tau} = 0$ | Motion follows the **Principle of Least Entropic Resistance (PoLER)** along entropic geodesics |
 | **Causal & Speed Limit** | Maximum rate of informational state update and distinguishability transfer | Universal invariant speed of light $c$ bounding causal signals ($ds^2 \le 0$) | $c$ is derived as the maximum propagation velocity of entropic interactions (**No-Rush Theorem**) |
 | **Metric Signature** | Strictly positive-definite Riemannian signature $(+, +, +, \dots, +)$ | Indefinite Lorentzian signature $(-, +, +, +)$ or $(+, -, -, -)$ separating time from space | Irreversible entropic flow (Second Law) breaks symmetry via the **Lorentzian Lift**, generating causal time |
@@ -38,9 +38,9 @@ The table below details the exact correspondence between the abstract structures
 ## Deep-Dive Exposition: Why Obidi Argues the Resemblance Is a Physical Identity
 
 ### 1. Ontological Elevation: Completing Einstein’s Geometric Revolution
-To understand Obidi’s philosophical and mathematical move, one must look at what Albert Einstein accomplished in 1915:
+To understand Obidi’s philosophical and mathematical move, one must look at what **Albert Einstein** accomplished in 1915:
 
-* Prior to Einstein, **non-Euclidean Riemannian geometry** (developed by Bernhard Riemann, Gregorio Ricci-Curbastro, and Tullio Levi-Civita) was viewed as a purely abstract branch of pure mathematics—an intellectual exercise with no bearing on physical space, which was assumed to be flat and Euclidean.
+* Prior to Einstein, **non-Euclidean Riemannian geometry** (developed by **Bernhard Riemann, Gregorio Ricci-Curbastro,** and **Tullio Levi-Civita)** was viewed as a purely abstract branch of pure mathematics—an intellectual exercise with no bearing on physical space, which was assumed to be flat and Euclidean.
 
 * Einstein’s revolutionary insight was **ontological elevation**: he declared that Riemannian geometry is not a mathematical curiosity, nor merely a map *of* gravity—it *is* the physical reality of the gravitational field itself.
 
@@ -57,12 +57,12 @@ $$g_{ij}^{\text{FR}}(\theta) = \int p(x \mid \theta) \, \frac{\partial \ln p(x \
 ---
 
 ### 2. The Obidi Curvature Transfer Theorem (CTT): How Informational Curvature Becomes Gravity
-In standard statistical mechanics, curvature in a parameter space (such as the Ruppeiner or Weinhold thermodynamic metrics) indicates phase transitions or inter-particle correlations, remaining confined to an abstract thermodynamic state space.
+In standard statistical mechanics, curvature in a parameter space (such as the **Ruppeiner** or **Weinhold thermodynamic metrics**) indicates phase transitions or inter-particle correlations, remaining confined to an abstract thermodynamic state space.
 
 Obidi’s **Curvature Transfer Theorem (CTT)** provides the rigorous mathematical bridge showing how curvature in the informational manifold transfers directly into the physical curvature of spacetime:
 
 ## 1. **Informational Distinguishability as Physical Separation:** 
-Let $\mathcal{S}$ be the statistical manifold of entropic field configurations parameterized by coordinates $\theta^\mu$. An infinitesimal change in parameters $d\theta^\mu$ produces an infinitesimal informational distance $ds_{\text{info}}^2 = g_{\mu\nu}^{\text{FR}}(\theta) \, d\theta^\mu d\theta^\nu$.
+Let $\mathcal{S}$ be the statistical manifold of entropic field configurations parameterized by coordinates $\theta^\mu.$ An infinitesimal change in parameters $d\theta^\mu$ produces an infinitesimal informational distance $ds_{\text{info}}^2 = g_{\mu\nu}^{\text{FR}}(\theta) \, d\theta^\mu d\theta^\nu$.
 
 ## 2. **Calibration to Physical Units:** 
 Through fundamental entropic constants—specifically Boltzmann’s constant $k_B$, Planck’s constant $\hbar$, and the universal entropic speed $c$—this dimensionless informational interval scales into a physical spacetime interval:
@@ -81,9 +81,10 @@ where $\Gamma_{ijk}^{(0)}$ is the metric-compatible **Levi-Civita connection** (
 ## 4. **Curvature Equivalence:** 
 Under the CTT mapping, the Riemann curvature tensor computed from the Fisher–Rao metric and its $\alpha = 0$ connection maps onto the physical Riemann curvature tensor of General Relativity:
 
-$$R^{(\text{info})\rho}_{\sigma\mu\nu} \xrightarrow{\text{CTT}} R^{(\text{phys})\rho}_{\sigma\mu\nu}$$
+$$R^{(\text{info})\rho}_{\sigma\mu\nu} \xrightarrow{\text{CTT}} \quad R^{(\text{phys})\rho}_{\sigma\mu\nu}$$
 
-> # Consequently, in Obidi's Theory of Entropicity (ToE),** gravitational attraction is not an external force pulling masses together across a pre-existing void; it is the geometric manifestation of gradients in informational distinguishability**. Where entropy and information density cluster, the statistical manifold curves—and observers embedded within that manifold experience that curvature as gravity.
+> # Consequently, in Obidi's Theory of Entropicity (ToE), **gravitational attraction is not an external force pulling masses together across a pre-existing void; it is the geometric manifestation of gradients in informational distinguishability**.
+> # Hence, where entropy and information density cluster, the statistical manifold curves—and observers embedded within that manifold experience that [curvature] as gravity.
 
 ---
 
@@ -92,9 +93,9 @@ A classic technical objection to equating information geometry with spacetime ge
 
 * Standard information geometry (Fisher–Rao and Fubini–Study metrics) is **strictly positive-definite (Riemannian)**, possessing a signature of $(+, +, +, +)$. Every direction in parameter space is treated symmetrically like a spatial dimension.
 
-* Physical spacetime in Special and General Relativity is **pseudo-Riemannian (Lorentzian)**, possessing an indefinite signature of $(-, +, +, +)$ (or $(+, -, -, -)$), which strictly separates timelike intervals from spacelike intervals and enforces relativistic causality.
+* Physical spacetime in Special and General Relativity is **pseudo-Riemannian (Lorentzian)**, possessing an indefinite signature of $(-, +, +, +)$ [or $(+, -, -, -)$], which strictly separates timelike intervals from spacelike intervals and enforces relativistic causality.
 
-Obidi resolves this through what ToE terms the **Lorentzian Lift** driven by irreversible entropic flow:
+Obidi resolves this through what ToE terms the **Lorentzian Lift (via the Obidi Metric and Obidi Transformation)** driven by irreversible entropic flow:
 
 * Unlike static **probability distributions**, the universal entropic field $\Phi_S$ is inherently **active and directional**, governed by the fundamental asymmetry of entropy production ($\delta S \ge 0$).
 
@@ -109,7 +110,7 @@ $$g_{\mu\nu}^{\text{Lorentz}} = g_{\mu\nu}^{\text{FR}} - 2 \, u_\mu u_\nu$$
 ---
 
 ### 4. The Speed of Light ($c$) and the No-Rush Theorem
-In Einstein’s Special Relativity, the constancy and finiteness of the speed of light $c$ is introduced as an empirical postulate. In Obidi’s Theory of Entropicity, $c$ is **derived** as a thermodynamic and information-geometric necessity via the **No-Rush Theorem**:
+In Einstein’s Special Relativity, the constancy and finiteness of the speed of light $c$ is introduced as an empirical postulate. In Obidi’s Theory of Entropicity, $c$ is **derived** as a thermodynamic and information-geometric necessity via the **No-Rush Theorem (NRT)**:
 
 * Changing a physical state requires updating its informational distinguishability, which carries an unavoidable entropic cost (related to Landauer’s principle and quantum speed limits such as the Margolus–Levitin and Mandelstam–Tamm bounds).
 
@@ -129,13 +130,16 @@ Finally, Obidi demonstrates that the dynamical laws of General Relativity are no
 $$\mathcal{S}_{\text{Obidi}}[\Phi_S, g_{\mu\nu}] = \int_{\mathcal{M}} \mathcal{L}_{\text{ent}}\left(\Phi_S, \nabla_\mu \Phi_S, \mathcal{R}_{\text{info}}\right) \sqrt{-g} \, d^4x$$
 
 * When one applies the **Principle of Least Entropic Resistance (PoLER)**—requiring that the variation of the total entropic action vanish ($\delta \mathcal{S}_{\text{Obidi}} = 0$)—the system seeks a configuration of optimal entropic equilibrium.
+
 * Under the correspondence limit (macroscopic, low-gradient, $\alpha = 0$ self-dual regime), the Euler–Lagrange equations of the Obidi Action reduce directly to **Einstein’s Field Equations**:
 
 $$R_{\mu\nu} - \frac{1}{2} R g_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}^{\text{(ent)}}$$
 
 where:
 * The geometric left-hand side ($G_{\mu\nu} = R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu}$) encodes the **Curvature Transfer** of the Fisher–Rao informational metric.
+
 * The cosmological constant $\Lambda$ emerges naturally from the baseline self-referential vacuum entropy of the field.
+
 * The stress-energy tensor $T_{\mu\nu}^{\text{(ent)}}$ represents the localized flux, tension, and density of entropic resistance—meaning **matter and energy are condensed, high-resistance knots within the entropic field**.
 
 ---
@@ -144,8 +148,11 @@ where:
 
 In John Onimisi Obidi’s **Theory of Entropicity**, the deep mathematical kinship between information geometry and Einstein’s relativity is the ultimate clue to the architecture of the cosmos:
 1. **Information geometry is not an analogy for spacetime; it is the pre-geometric blueprint of spacetime.**
+
 2. **Spacetime distance is informational distinguishability** measured by the Fisher–Rao metric and scaled to physical units.
+
 3. **Time and Lorentzian causality are born from irreversible entropic flow** breaking the positive-definite symmetry of statistical manifolds.
+
 4. **Gravity is entropic curvature**, seamlessly translated from probability space to physical spacetime via the Curvature Transfer Theorem and governed by the Obidi Action.
 
 ----
