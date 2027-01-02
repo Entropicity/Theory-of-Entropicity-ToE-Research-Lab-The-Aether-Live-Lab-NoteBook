@@ -58,7 +58,6 @@ In his November 2025 paper, [*On the Theory of Entropicity (ToE) and Ginestra Bi
 $$\mathcal{A}_{\text{Obidi}}[S, g_{\mu\nu}, \Psi] \xrightarrow[\text{Near-Equilibrium}]{\text{Weak-Gradient Limit}} \quad \int d^4x \sqrt{-g} \, \mathrm{Tr}\left(\mathbf{G}\ln\mathbf{G} - \mathbf{G}\ln g\right) + \mathcal{O}\left((\nabla S)^4\right)$$
 
 
-
 Furthermore, Obidi reinterprets Bianconi's auxiliary **G-field**—which Bianconi introduces to couple matter fields to spacetime geometry—as natural **modular operator excitations** ($\Delta_{\Omega} = e^{-K}$) arising directly within ToE's spectral and Tomita–Takesaki modular framework.
 
 ### * **Explicit Entropic Dynamics and Geodesics.**
